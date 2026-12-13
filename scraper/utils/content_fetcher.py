@@ -22,7 +22,7 @@ import yaml
 from bs4 import BeautifulSoup
 
 from scraper.constants import DEFAULT_REQUEST_TIMEOUT, DEFAULT_USER_AGENT, LOG_FORMAT, MAX_FILENAME_LENGTH
-from scraper.utils.datetime_utils import get_date_folder, get_timestamp
+from scraper.utils.datetime_utils import get_date_folder
 from scraper.utils.mixins import SessionManagerMixin
 from scraper.utils.text_utils import create_content_slug
 from scraper.utils.url_registry import get_url_registry
@@ -150,7 +150,35 @@ class ContentFetcher(SessionManagerMixin):
             return metadata
 
         # Skip non-HTML URLs (PDFs, images, videos, etc.) based on URL extension
-        _skip_extensions = {".pdf", ".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".mp4", ".mp3", ".wav", ".zip", ".tar", ".gz", ".bz2", ".xz", ".rar", ".7z", ".exe", ".dmg", ".iso", ".bin", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx"}
+        _skip_extensions = {
+            ".pdf",
+            ".png",
+            ".jpg",
+            ".jpeg",
+            ".gif",
+            ".svg",
+            ".webp",
+            ".mp4",
+            ".mp3",
+            ".wav",
+            ".zip",
+            ".tar",
+            ".gz",
+            ".bz2",
+            ".xz",
+            ".rar",
+            ".7z",
+            ".exe",
+            ".dmg",
+            ".iso",
+            ".bin",
+            ".doc",
+            ".docx",
+            ".xls",
+            ".xlsx",
+            ".ppt",
+            ".pptx",
+        }
         parsed_url = urlparse(url)
         url_ext = os.path.splitext(parsed_url.path)[1].lower()
         if url_ext in _skip_extensions:

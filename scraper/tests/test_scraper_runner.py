@@ -211,6 +211,7 @@ class TestFetchContentForResults(unittest.TestCase):
     @patch("scraper.core.scraper_runner.get_config")
     def test_returns_empty_for_no_results(self, mock_cfg, mock_org, mock_cf, mock_metrics, mock_registry):
         from scraper.core.scraper_runner import fetch_content_for_results
+
         mock_cfg.return_value.project_root = "/tmp"
         mock_org.return_value.ensure_directory.return_value = "/tmp/content"
         mock_registry.return_value.is_processed.return_value = False
@@ -226,6 +227,7 @@ class TestFetchContentForResults(unittest.TestCase):
     @patch("scraper.core.scraper_runner.get_config")
     def test_skips_already_processed_urls(self, mock_cfg, mock_org, mock_cf, mock_metrics, mock_registry):
         from scraper.core.scraper_runner import fetch_content_for_results
+
         mock_cfg.return_value.project_root = "/tmp"
         mock_org.return_value.ensure_directory.return_value = "/tmp/content"
         registry = MagicMock()
@@ -244,6 +246,7 @@ class TestFetchContentForResults(unittest.TestCase):
     @patch("scraper.core.scraper_runner.get_config")
     def test_sorts_by_stars(self, mock_cfg, mock_org, mock_cf, mock_metrics, mock_registry):
         from scraper.core.scraper_runner import fetch_content_for_results
+
         mock_cfg.return_value.project_root = "/tmp"
         mock_org.return_value.ensure_directory.return_value = "/tmp/content"
         mock_registry.return_value.is_processed.return_value = False
@@ -264,6 +267,7 @@ class TestFetchContentForResults(unittest.TestCase):
     @patch("scraper.core.scraper_runner.get_config")
     def test_sorts_by_score(self, mock_cfg, mock_org, mock_cf, mock_metrics, mock_registry):
         from scraper.core.scraper_runner import fetch_content_for_results
+
         mock_cfg.return_value.project_root = "/tmp"
         mock_org.return_value.ensure_directory.return_value = "/tmp/content"
         mock_registry.return_value.is_processed.return_value = False
@@ -283,6 +287,7 @@ class TestFetchContentForResults(unittest.TestCase):
     @patch("scraper.core.scraper_runner.get_config")
     def test_max_articles_limits_fetching(self, mock_cfg, mock_org, mock_cf, mock_metrics, mock_registry):
         from scraper.core.scraper_runner import fetch_content_for_results
+
         mock_cfg.return_value.project_root = "/tmp"
         mock_org.return_value.ensure_directory.return_value = "/tmp/content"
         mock_registry.return_value.is_processed.return_value = False
@@ -302,6 +307,7 @@ class TestFetchContentForResults(unittest.TestCase):
     @patch("scraper.core.scraper_runner.get_config")
     def test_skips_items_without_url(self, mock_cfg, mock_org, mock_cf, mock_metrics, mock_registry):
         from scraper.core.scraper_runner import fetch_content_for_results
+
         mock_cfg.return_value.project_root = "/tmp"
         mock_org.return_value.ensure_directory.return_value = "/tmp/content"
         mock_registry.return_value.is_processed.return_value = False

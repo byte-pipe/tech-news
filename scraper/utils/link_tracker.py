@@ -142,7 +142,7 @@ class LinkTracker:
             date_scraped = datetime.now().strftime("%Y-%m-%d")
 
         existing = self._load_existing_keys()
-        file_exists = os.path.exists(self.csv_path)
+        os.path.exists(self.csv_path)
 
         new_rows = []
         for item in items:

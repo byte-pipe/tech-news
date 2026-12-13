@@ -62,6 +62,7 @@ class TestEnsureDataDirectory(unittest.TestCase):
 
     def test_creates_directory_with_valid_date(self):
         import tempfile
+
         with tempfile.TemporaryDirectory() as tmp:
             with patch("scraper.utils.paths.get_project_root", return_value=tmp):
                 result = ensure_data_directory("2026-04-20")
@@ -70,6 +71,7 @@ class TestEnsureDataDirectory(unittest.TestCase):
 
     def test_creates_directory_with_subdir(self):
         import tempfile
+
         with tempfile.TemporaryDirectory() as tmp:
             with patch("scraper.utils.paths.get_project_root", return_value=tmp):
                 result = ensure_data_directory("2026-04-20", "content")
@@ -84,6 +86,7 @@ class TestEnsureDataDirectory(unittest.TestCase):
 class TestBuildDataFilePath(unittest.TestCase):
     def test_builds_path_without_subdir(self):
         import tempfile
+
         with tempfile.TemporaryDirectory() as tmp:
             with patch("scraper.utils.paths.get_project_root", return_value=tmp):
                 result = build_data_file_path("2026-04-20", "github.json")
@@ -92,6 +95,7 @@ class TestBuildDataFilePath(unittest.TestCase):
 
     def test_builds_path_with_subdir(self):
         import tempfile
+
         with tempfile.TemporaryDirectory() as tmp:
             with patch("scraper.utils.paths.get_project_root", return_value=tmp):
                 result = build_data_file_path("2026-04-20", "article.md", "content")
@@ -115,3 +119,18 @@ class TestGetDataDirectoryPath(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_find_date_dir_supports_all_layouts(tmp_path):
+    from scraper.utils.paths import find_date_dir, list_date_dirs
+
+    (tmp_path / "2026-12-11").mkdir()
+    (tmp_path / "2026-01" / "2026-01-05").mkdir(parents=True)
+    (tmp_path / "2025" / "2025-06" / "2025-06-20").mkdir(parents=True)
+
+    assert find_date_dir(tmp_path, "2026-12-11") == tmp_path / "2026-12-11"
+    assert find_date_dir(tmp_path, "2026-01-05") == tmp_path / "2026-01" / "2026-01-05"
+    assert find_date_dir(tmp_path, "2025-06-20") == tmp_path / "2025" / "2025-06" / "2025-06-20"
+    # Unknown dates resolve to the flat layout (where new data is written)
+    assert find_date_dir(tmp_path, "2026-12-13") == tmp_path / "2026-12-13"
+    assert set(list_date_dirs(tmp_path)) == {"2026-12-11", "2026-01-05", "2025-06-20"}

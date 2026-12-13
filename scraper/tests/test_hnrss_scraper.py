@@ -21,7 +21,14 @@ class TestHNRSSScraper(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.test_output_dir, ignore_errors=True)
 
-    def _make_entry(self, title="Test Story", link="https://example.com/article", comments="https://news.ycombinator.com/item?id=12345", description="<p>Points: 139</p><p># Comments: 63</p>", published_parsed=(2026, 2, 8, 12, 0, 0, 5, 39, 0)):  # noqa: E501
+    def _make_entry(
+        self,
+        title="Test Story",
+        link="https://example.com/article",
+        comments="https://news.ycombinator.com/item?id=12345",
+        description="<p>Points: 139</p><p># Comments: 63</p>",
+        published_parsed=(2026, 2, 8, 12, 0, 0, 5, 39, 0),
+    ):  # noqa: E501
         """Create a mock feedparser entry."""
         entry = MagicMock()
         entry.title = title
@@ -201,8 +208,10 @@ class TestHNRSSScraper(unittest.TestCase):
     def test_scrape_non_test_mode_uses_project_root(self, mock_parse):
         """Test scraping in non-test mode uses project root path (line 147)."""
         import tempfile
+
         tmp = tempfile.mkdtemp()
         from scraper.scrapers.hnrss import HNRSSScraper
+
         # Instantiate without test_mode
         scraper = HNRSSScraper(test_mode=False)
         scraper.project_root = tmp  # Override to avoid creating files in real project
@@ -216,6 +225,7 @@ class TestHNRSSScraper(unittest.TestCase):
         self.assertIsNotNone(result)
 
         import shutil
+
         shutil.rmtree(tmp, ignore_errors=True)
 
 

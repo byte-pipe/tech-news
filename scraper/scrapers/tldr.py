@@ -6,9 +6,8 @@ Extracts articles with their external URLs and TLDR summaries.
 import json
 import logging
 import os
-import re
 from datetime import datetime
-from typing import Dict, List, Optional
+from typing import Dict, List
 from urllib.parse import parse_qs, urlencode, urlparse, urlunparse
 
 from bs4 import BeautifulSoup

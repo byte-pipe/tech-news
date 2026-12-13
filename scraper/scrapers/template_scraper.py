@@ -16,7 +16,6 @@ The template includes examples for both HTML and JSON-based scrapers.
 import logging
 import os
 import re
-from datetime import datetime
 from typing import Any, Dict, List
 
 from bs4 import BeautifulSoup

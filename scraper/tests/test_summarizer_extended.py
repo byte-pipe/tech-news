@@ -11,6 +11,7 @@ class TestArticleSummarizerInit(unittest.TestCase):
     @patch("scraper.utils.summarizer.OpenAI")
     def test_fast_mode(self, mock_openai, mock_config):
         from scraper.utils.summarizer import ArticleSummarizer
+
         mock_config.return_value.get_model_for_mode.return_value = "tinyllama:latest"
         summarizer = ArticleSummarizer(mode="fast")
         assert summarizer.mode == "fast"
@@ -19,6 +20,7 @@ class TestArticleSummarizerInit(unittest.TestCase):
     @patch("scraper.utils.summarizer.OpenAI")
     def test_quality_mode(self, mock_openai, mock_config):
         from scraper.utils.summarizer import ArticleSummarizer
+
         mock_config.return_value.get_model_for_mode.return_value = "llama3.2:1b"
         summarizer = ArticleSummarizer(mode="quality")
         assert summarizer.mode == "quality"
@@ -26,6 +28,7 @@ class TestArticleSummarizerInit(unittest.TestCase):
     @patch("scraper.utils.summarizer.get_model_config")
     def test_invalid_mode_raises(self, mock_config):
         from scraper.utils.summarizer import ArticleSummarizer
+
         with self.assertRaises(ValueError):
             ArticleSummarizer(mode="invalid")
 
@@ -33,6 +36,7 @@ class TestArticleSummarizerInit(unittest.TestCase):
     @patch("scraper.utils.summarizer.OpenAI")
     def test_custom_model_name(self, mock_openai, mock_config):
         from scraper.utils.summarizer import ArticleSummarizer
+
         mock_config.return_value.get_model_for_mode.return_value = "default"
         summarizer = ArticleSummarizer(model_name="custom-model")
         assert summarizer.model_name == "custom-model"
@@ -41,6 +45,7 @@ class TestArticleSummarizerInit(unittest.TestCase):
     @patch("scraper.utils.summarizer.OpenAI")
     def test_custom_timeout(self, mock_openai, mock_config):
         from scraper.utils.summarizer import ArticleSummarizer
+
         mock_config.return_value.get_model_for_mode.return_value = "tinyllama"
         summarizer = ArticleSummarizer(timeout=42.0)
         assert summarizer.timeout == 42.0
@@ -49,6 +54,7 @@ class TestArticleSummarizerInit(unittest.TestCase):
     @patch("scraper.utils.summarizer.OpenAI")
     def test_anthropic_mode(self, mock_openai, mock_config):
         from scraper.utils.summarizer import ArticleSummarizer
+
         mock_config.return_value.get_model_for_mode.return_value = "claude"
         summarizer = ArticleSummarizer(use_anthropic=True, anthropic_api_key="test-key")
         assert summarizer.use_anthropic is True
@@ -57,6 +63,7 @@ class TestArticleSummarizerInit(unittest.TestCase):
     @patch("scraper.utils.summarizer.get_model_config")
     def test_anthropic_no_api_key(self, mock_config):
         from scraper.utils.summarizer import ArticleSummarizer
+
         mock_config.return_value.get_model_for_mode.return_value = "claude"
         with patch.dict(os.environ, {}, clear=True):
             os.environ.pop("ANTHROPIC_API_KEY", None)
@@ -67,6 +74,7 @@ class TestArticleSummarizerInit(unittest.TestCase):
     @patch("scraper.utils.summarizer.OpenAI", side_effect=Exception("init failed"))
     def test_openai_init_error(self, mock_openai, mock_config):
         from scraper.utils.summarizer import ArticleSummarizer
+
         mock_config.return_value.get_model_for_mode.return_value = "tinyllama"
         summarizer = ArticleSummarizer()
         assert summarizer.client is None
@@ -75,9 +83,10 @@ class TestArticleSummarizerInit(unittest.TestCase):
 class TestArticleSummarizerSummarize(unittest.TestCase):
     def _make_summarizer(self, mode="fast"):
         with patch("scraper.utils.summarizer.get_model_config") as mock_config:
-            with patch("scraper.utils.summarizer.OpenAI") as mock_openai:
+            with patch("scraper.utils.summarizer.OpenAI"):
                 mock_config.return_value.get_model_for_mode.return_value = "tinyllama"
                 from scraper.utils.summarizer import ArticleSummarizer
+
                 s = ArticleSummarizer(mode=mode)
                 s.client = MagicMock()
                 return s
@@ -87,6 +96,7 @@ class TestArticleSummarizerSummarize(unittest.TestCase):
             with patch("scraper.utils.summarizer.OpenAI"):
                 mock_config.return_value.get_model_for_mode.return_value = "tinyllama"
                 from scraper.utils.summarizer import ArticleSummarizer
+
                 s = ArticleSummarizer()
                 s.client = None
                 result = s.summarize("content")
@@ -168,6 +178,7 @@ class TestCleanSummary(unittest.TestCase):
             with patch("scraper.utils.summarizer.OpenAI"):
                 mock_config.return_value.get_model_for_mode.return_value = "tinyllama"
                 from scraper.utils.summarizer import ArticleSummarizer
+
                 return ArticleSummarizer()
 
     def test_clean_summary_basic(self):
@@ -189,6 +200,7 @@ class TestSaveSummary(unittest.TestCase):
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def _make_summarizer(self):
@@ -196,6 +208,7 @@ class TestSaveSummary(unittest.TestCase):
             with patch("scraper.utils.summarizer.OpenAI"):
                 mock_config.return_value.get_model_for_mode.return_value = "tinyllama"
                 from scraper.utils.summarizer import ArticleSummarizer
+
                 return ArticleSummarizer()
 
     def test_save_summary_creates_file(self):
@@ -241,6 +254,7 @@ class TestSummarizeArticleFromFile(unittest.TestCase):
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def _make_md_file(self, content="Article content", title="Test"):
@@ -252,6 +266,7 @@ class TestSummarizeArticleFromFile(unittest.TestCase):
     @patch("scraper.utils.summarizer.ArticleSummarizer")
     def test_success(self, mock_class):
         from scraper.utils.summarizer import summarize_article_from_file
+
         mock_summarizer = MagicMock()
         mock_summarizer.summarize.return_value = "Summary"
         mock_summarizer.save_summary.return_value = "/path/summary.md"
@@ -264,6 +279,7 @@ class TestSummarizeArticleFromFile(unittest.TestCase):
     @patch("scraper.utils.summarizer.ArticleSummarizer")
     def test_no_summary_returns_none(self, mock_class):
         from scraper.utils.summarizer import summarize_article_from_file
+
         mock_summarizer = MagicMock()
         mock_summarizer.summarize.return_value = None
         mock_class.return_value = mock_summarizer
@@ -274,12 +290,14 @@ class TestSummarizeArticleFromFile(unittest.TestCase):
 
     def test_missing_file_returns_none(self):
         from scraper.utils.summarizer import summarize_article_from_file
+
         result = summarize_article_from_file("/nonexistent/file.md", self.tmp)
         assert result is None
 
     @patch("scraper.utils.summarizer.ArticleSummarizer")
     def test_no_frontmatter(self, mock_class):
         from scraper.utils.summarizer import summarize_article_from_file
+
         mock_summarizer = MagicMock()
         mock_summarizer.summarize.return_value = "Summary"
         mock_summarizer.save_summary.return_value = "/path/summary.md"
@@ -303,6 +321,7 @@ class TestBatchSummarize(unittest.TestCase):
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def _make_md_files(self, n=3):
@@ -314,6 +333,7 @@ class TestBatchSummarize(unittest.TestCase):
     @patch("scraper.utils.summarizer.summarize_article_from_file")
     def test_batch_summarize_empty_dir(self, mock_summarize):
         from scraper.utils.summarizer import batch_summarize_directory
+
         result = batch_summarize_directory(self.content_dir, self.output_dir)
         assert result == []
         mock_summarize.assert_not_called()
@@ -321,6 +341,7 @@ class TestBatchSummarize(unittest.TestCase):
     @patch("scraper.utils.summarizer.summarize_article_from_file")
     def test_batch_summarize_multiple_files(self, mock_summarize):
         from scraper.utils.summarizer import batch_summarize_directory
+
         self._make_md_files(3)
         mock_summarize.return_value = "/path/summary.md"
         result = batch_summarize_directory(self.content_dir, self.output_dir)
@@ -329,6 +350,7 @@ class TestBatchSummarize(unittest.TestCase):
     @patch("scraper.utils.summarizer.summarize_article_from_file")
     def test_batch_summarize_max_files(self, mock_summarize):
         from scraper.utils.summarizer import batch_summarize_directory
+
         self._make_md_files(5)
         mock_summarize.return_value = "/path/summary.md"
         result = batch_summarize_directory(self.content_dir, self.output_dir, max_files=2)
@@ -337,6 +359,7 @@ class TestBatchSummarize(unittest.TestCase):
     @patch("scraper.utils.summarizer.summarize_article_from_file")
     def test_batch_summarize_with_progress_callback(self, mock_summarize):
         from scraper.utils.summarizer import batch_summarize_directory
+
         self._make_md_files(2)
         mock_summarize.return_value = "/path/summary.md"
         calls = []
@@ -346,6 +369,7 @@ class TestBatchSummarize(unittest.TestCase):
     @patch("scraper.utils.summarizer.summarize_article_from_file")
     def test_batch_summarize_skips_none_results(self, mock_summarize):
         from scraper.utils.summarizer import batch_summarize_directory
+
         self._make_md_files(3)
         mock_summarize.side_effect = ["/path/s1.md", None, "/path/s3.md"]
         result = batch_summarize_directory(self.content_dir, self.output_dir)
@@ -354,6 +378,7 @@ class TestBatchSummarize(unittest.TestCase):
     @patch("scraper.utils.summarizer.batch_summarize_directory")
     def test_batch_summarize_local_model(self, mock_batch):
         from scraper.utils.summarizer import batch_summarize_local_model
+
         mock_batch.return_value = ["/path/s.md"]
         result = batch_summarize_local_model(self.content_dir, self.output_dir, model_name="gemma3n:latest")
         mock_batch.assert_called_once()
@@ -362,11 +387,12 @@ class TestBatchSummarize(unittest.TestCase):
     @patch("scraper.utils.summarizer.summarize_article_from_file")
     def test_batch_summarize_local_wrapper(self, mock_summarize):
         from scraper.utils.summarizer import summarize_article_from_file_local
+
         mock_summarize.return_value = "/path/s.md"
         path = os.path.join(self.content_dir, "article.md")
         with open(path, "w") as f:
             f.write("content")
-        result = summarize_article_from_file_local(path, self.output_dir)
+        summarize_article_from_file_local(path, self.output_dir)
         mock_summarize.assert_called_once()
 
 

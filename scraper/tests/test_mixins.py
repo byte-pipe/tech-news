@@ -44,6 +44,7 @@ class TestResourceManagerMixin(unittest.TestCase):
 
     def test_close_not_implemented_raises(self):
         from scraper.utils.mixins import ResourceManagerMixin
+
         obj = ResourceManagerMixin()
         with self.assertRaises(NotImplementedError):
             obj.close()

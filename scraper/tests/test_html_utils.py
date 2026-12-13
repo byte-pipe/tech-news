@@ -152,12 +152,14 @@ class TestExceptionPaths(unittest.TestCase):
 
     def test_create_soup_exception_returns_none(self):
         from unittest.mock import patch
+
         with patch("scraper.utils.html_utils.BeautifulSoup", side_effect=Exception("parse error")):
             result = create_soup("<html>test</html>")
         assert result is None
 
     def test_select_elements_exception_returns_empty(self):
         from unittest.mock import MagicMock
+
         soup = MagicMock()
         soup.select.side_effect = Exception("select error")
         result = select_elements(soup, "div")
@@ -165,6 +167,7 @@ class TestExceptionPaths(unittest.TestCase):
 
     def test_select_one_element_exception_returns_none(self):
         from unittest.mock import MagicMock
+
         soup = MagicMock()
         soup.select_one.side_effect = Exception("select error")
         result = select_one_element(soup, "div")
@@ -172,6 +175,7 @@ class TestExceptionPaths(unittest.TestCase):
 
     def test_safe_get_text_exception_returns_default(self):
         from unittest.mock import MagicMock
+
         el = MagicMock()
         el.get_text.side_effect = Exception("text error")
         result = safe_get_text(el, default="fallback")
@@ -179,6 +183,7 @@ class TestExceptionPaths(unittest.TestCase):
 
     def test_safe_get_attribute_exception_returns_default(self):
         from unittest.mock import MagicMock
+
         el = MagicMock()
         el.has_attr.side_effect = Exception("attr error")
         result = safe_get_attribute(el, "href", default="none")
@@ -186,6 +191,7 @@ class TestExceptionPaths(unittest.TestCase):
 
     def test_remove_unwanted_elements_exception_returns_soup(self):
         from unittest.mock import MagicMock
+
         soup = MagicMock()
         soup.find_all.side_effect = Exception("find_all error")
         result = remove_unwanted_elements(soup)

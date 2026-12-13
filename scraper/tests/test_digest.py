@@ -2,7 +2,6 @@
 
 import tempfile
 import unittest
-from datetime import datetime
 from pathlib import Path
 from unittest.mock import MagicMock, patch  # noqa: F401
 
@@ -627,7 +626,7 @@ class TestGeneratePeriodic(unittest.TestCase):
     @patch("scraper.core.digest.OPENAI_AVAILABLE", True)
     def test_correct_prompt_used_per_period(self):
         """Verify the right system prompt is used for each period."""
-        from scraper.core.digest import MONTHLY_DIGEST_PROMPT, WEEKLY_DIGEST_PROMPT, YEARLY_DIGEST_PROMPT
+        from scraper.core.digest import MONTHLY_DIGEST_PROMPT, WEEKLY_DIGEST_PROMPT
 
         with tempfile.TemporaryDirectory() as tmp:
             gen = self._make_generator(tmp)

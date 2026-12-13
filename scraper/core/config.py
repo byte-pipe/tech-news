@@ -9,6 +9,8 @@ from datetime import datetime
 from pathlib import Path
 from typing import Dict, Optional
 
+from scraper.utils.paths import find_date_dir
+
 logger = logging.getLogger(__name__)
 
 
@@ -155,7 +157,7 @@ class ScraperConfig:
         if date_str is None:
             date_str = datetime.now().strftime("%Y-%m-%d")
 
-        date_dir = self.data_dir / date_str
+        date_dir = find_date_dir(self.data_dir, date_str)
 
         return {
             "base": date_dir,

@@ -124,7 +124,6 @@ class TestSummarizer(unittest.TestCase):
                 self.assertIn("- Key point 3", content)
                 self.assertIn("summarized_at:", content)
 
-
     @patch("scraper.utils.summarizer.OPENAI_AVAILABLE", True)
     @patch("scraper.utils.summarizer.ArticleSummarizer.summarize")
     def test_save_summary_uses_content_file(self, mock_summarize):

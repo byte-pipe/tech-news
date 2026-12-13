@@ -10,50 +10,55 @@ This is a Market Intelligence Scraper project designed to collect, analyze, and 
 
 ```bash
 # Get help on all commands
-poetry run scraper --help
+uv run scraper --help
 
 # Scrape content
-poetry run scraper scrape           # Scrape all 8 sources (~45 seconds)
+uv run scraper scrape           # Scrape the default sources (~45 seconds)
 
 # Summarize content
-poetry run scraper summarize --list-dates                    # List available dates
-poetry run scraper summarize                                 # Summarize today with default model from config
-poetry run scraper summarize --date 2025-06-01               # Summarize specific date
-poetry run scraper summarize --days-back 3                   # Summarize 3 days ago
-poetry run scraper summarize --model tinyllama:latest         # Use fast/small model
-poetry run scraper summarize --force                         # Force re-summarization
-poetry run scraper summarize --dry-run                       # Preview what would be done
-poetry run scraper summarize --quiet                         # No output (errors only)
+uv run scraper summarize --list-dates                    # List available dates
+uv run scraper summarize                                 # Summarize today with default model from config
+uv run scraper summarize --date 2025-06-01               # Summarize specific date
+uv run scraper summarize --days-back 3                   # Summarize 3 days ago
+uv run scraper summarize --model tinyllama:latest         # Use fast/small model
+uv run scraper summarize --force                         # Force re-summarization
+uv run scraper summarize --dry-run                       # Preview what would be done
+uv run scraper summarize --quiet                         # No output (errors only)
 
 # Batch summarize multiple dates
-poetry run scraper summarize-batch                           # Last 7 days with default model
-poetry run scraper summarize-batch --days-back 14            # Last 14 days
-poetry run scraper summarize-batch --start-date 2025-05-20 --end-date 2025-05-25
-poetry run scraper summarize-batch --model tinyllama:latest   # Use fast model for batch
-poetry run scraper summarize-batch --skip-existing           # Skip dates that already have summaries
+uv run scraper summarize-batch                           # Last 7 days with default model
+uv run scraper summarize-batch --days-back 14            # Last 14 days
+uv run scraper summarize-batch --start-date 2025-05-20 --end-date 2025-05-25
+uv run scraper summarize-batch --model tinyllama:latest   # Use fast model for batch
+uv run scraper summarize-batch --skip-existing           # Skip dates that already have summaries
 
 # Summarize with Anthropic Claude API
-poetry run scraper summarize-anthropic                      # Summarize today's content
-poetry run scraper summarize-anthropic --api-key YOUR_KEY   # Provide API key directly
-poetry run scraper summarize-anthropic --model claude-3-opus-20240229  # Use different model
+uv run scraper summarize-anthropic                      # Summarize today's content
+uv run scraper summarize-anthropic --api-key YOUR_KEY   # Provide API key directly
+uv run scraper summarize-anthropic --model claude-3-opus-20240229  # Use different model
+
+# Daily digest, morning workflow, analytics
+uv run scraper digest
+uv run scraper morning
+uv run scraper analytics
 
 # Check system health
-poetry run scraper health           # Basic health check
-poetry run scraper health -v        # Verbose health check
-poetry run scraper health --json    # JSON output
+uv run scraper health           # Basic health check
+uv run scraper health -v        # Verbose health check
+uv run scraper health --json    # JSON output
 ```
 
 ### Testing
 
 ```bash
 # Run specific test files (recommended for speed)
-poetry run pytest scraper/tests/test_base_scraper.py scraper/tests/test_data_models.py scraper/tests/test_circuit_breaker.py -v
+uv run pytest scraper/tests/test_base_scraper.py scraper/tests/test_circuit_breaker.py scraper/tests/test_scraper_runner.py -v
 
 # Run all tests (slower)
-poetry run pytest
+uv run pytest
 
 # Run tests with coverage
-poetry run pytest --cov=scraper --cov-report=html
+uv run pytest --cov=scraper --cov-report=html
 ```
 
 ## Architecture
@@ -76,18 +81,18 @@ poetry run pytest --cov=scraper --cov-report=html
 
 ### Data Flow
 
-1. User runs `poetry run scraper scrape`
+1. User runs `uv run scraper scrape`
 2. System scrapes 3-6 sources based on mode selected
 3. Data is extracted and normalized
-4. Results are saved to date-based directories (`data/YYYY-MM-DD/`)
+4. Results are saved to date-based directories (`data/YYYY-MM-DD/`; archived days may live in `data/YYYY-MM/` or `data/YYYY/YYYY-MM/` and are resolved by `utils/paths.find_date_dir`)
 5. Content is fetched and saved as markdown files in `content/` subdirectory
-6. Summaries can be generated using `poetry run scraper summarize`
+6. Summaries can be generated using `uv run scraper summarize`
 7. Summaries are stored in `summaries/` or `summaries_anthropic/` directories
 
 ## Key Design Patterns
 
 1. **Inheritance Model**: Site scrapers inherit from a base class to promote code reuse and standardization.
-2. **Configuration-Driven Development**: Site-specific settings are defined in YAML rather than hardcoded.
+2. **Configuration**: Model, category and preference settings live in `scraper/config/*.yaml`. `sites.yaml` is only read by the health check; scrapers are registered in `core/scraper_registry.py`.
 3. **Sequential Execution**: Scrapers run sequentially for stability (removed threading due to issues).
 4. **Time-Based Organization**: Data files are organized in date-based directories with standardized naming.
 5. **Multiple Output Formats**: The system supports markdown, JSON, and CSV formats with appropriate handling for each.
@@ -96,7 +101,7 @@ poetry run pytest --cov=scraper --cov-report=html
 
 ## Scraper Sources
 
-Default scrape runs 8 sources: GitHub, HackerNews API, Dev.to, Reddit, Reddit Optimized, TLDR, hnrss, NewsFeed (multi-source RSS)
+Default scrape runs 7 sources: GitHub, HackerNews API, Dev.to, Reddit (via `reddit_optimized`), TLDR, hnrss, NewsFeed (multi-source RSS)
 
 Available but not in default: HackerNoon
 
@@ -106,10 +111,10 @@ Available but not in default: HackerNoon
 
 ```bash
 # 1. Quick test to verify basic functionality
-poetry run pytest scraper/tests/test_base_scraper.py scraper/tests/test_data_models.py scraper/tests/test_circuit_breaker.py -v
+uv run pytest scraper/tests/test_base_scraper.py scraper/tests/test_circuit_breaker.py scraper/tests/test_scraper_runner.py -v
 
 # 2. Type checking
-poetry run mypy .
+uv run mypy .
 
 # 3. Run ALL pre-commit hooks (includes black, isort, flake8, etc.)
 pre-commit run --all-files
@@ -121,13 +126,12 @@ If any of these fail, fix the issues before proceeding.
 
 ```bash
 # Full test suite (may take time)
-poetry run pytest
+uv run pytest
 
 # Individual quality checks
-poetry run flake8 scraper/
-poetry run black scraper/ --check
-poetry run isort scraper/ --check-only
-poetry run bandit -c pyproject.toml scraper/
+uv run flake8 scraper/
+uv run black scraper/ --check
+uv run isort scraper/ --check-only
 ```
 
 ## Code Style and Preferences
@@ -141,7 +145,7 @@ poetry run bandit -c pyproject.toml scraper/
 
 ## Configuration Files
 
-- **pyproject.toml**: Poetry dependencies, tool configurations (black, isort, mypy, pytest)
+- **pyproject.toml**: uv/PEP 621 dependencies (`uv.lock`), tool configurations (black, isort, mypy, coverage)
 - **.pre-commit-config.yaml**: Automated code quality checks
 - **.flake8**: Linting configuration
 - **scraper/config/sites.yaml**: Site-specific scraper configurations

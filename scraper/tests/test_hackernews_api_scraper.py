@@ -1,7 +1,6 @@
 """Tests for HackerNewsAPIScraper."""
 
 import unittest
-from datetime import datetime
 from unittest.mock import MagicMock, patch
 
 
@@ -9,6 +8,7 @@ class TestHackerNewsAPIScraper(unittest.TestCase):
     def setUp(self):
         with patch("scraper.scrapers.hackernews_api.requests.Session"):
             from scraper.scrapers.hackernews_api import HackerNewsAPIScraper
+
             self.scraper = HackerNewsAPIScraper(test_mode=True, test_output_dir="/tmp")
 
     def test_extract_data_returns_empty(self):

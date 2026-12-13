@@ -18,6 +18,7 @@ from typing import Any, Dict, List, Optional
 import yaml
 
 from scraper.config.model_config import get_model_config
+from scraper.utils.paths import date_dir_candidates, find_date_dir
 from scraper.utils.url_registry import get_url_registry
 
 try:
@@ -140,14 +141,14 @@ class DigestGenerator:
         Returns:
             Path to saved digest file, or None on failure.
         """
-        digest_path = self.project_root / "data" / date_str / "digest.md"
+        digest_path = find_date_dir(self.project_root / "data", date_str) / "digest.md"
 
         if digest_path.exists() and not force:
             logger.info(f"Digest already exists: {digest_path}")
             return str(digest_path)
 
         # Find summaries directory
-        summary_dir = self.project_root / "data" / date_str / "summaries"
+        summary_dir = find_date_dir(self.project_root / "data", date_str) / "summaries"
         if not summary_dir.exists():
             logger.error(f"No summaries directory for {date_str}")
             return None
@@ -477,7 +478,7 @@ class DigestGenerator:
 
     def _save_digest(self, date_str: str, content: str) -> str:
         """Save digest with YAML frontmatter."""
-        digest_dir = self.project_root / "data" / date_str
+        digest_dir = find_date_dir(self.project_root / "data", date_str)
         digest_dir.mkdir(parents=True, exist_ok=True)
         digest_path = digest_dir / "digest.md"
 
@@ -516,11 +517,8 @@ class DigestGenerator:
         current = start
         while current <= end:
             date_str = current.strftime("%Y-%m-%d")
-            # Check both directory layouts
-            candidates = [
-                self.project_root / "data" / date_str / "digest.md",
-                self.project_root / "data" / current.strftime("%Y-%m") / date_str / "digest.md",
-            ]
+            # Check every supported directory layout
+            candidates = [d / "digest.md" for d in date_dir_candidates(self.project_root / "data", date_str)]
             for path in candidates:
                 if path.exists():
                     content = path.read_text(encoding="utf-8")

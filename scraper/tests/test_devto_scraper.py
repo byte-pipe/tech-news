@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 class TestDevToScraper(unittest.TestCase):
     def setUp(self):
         from scraper.scrapers.devto import DevToScraper
+
         self.scraper = DevToScraper(test_mode=True, test_output_dir="/tmp")
 
     def _make_item(self, title="Test Article", url_path="/user/test", author="testuser", tags=None):

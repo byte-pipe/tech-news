@@ -7,6 +7,7 @@ import os
 import re
 
 from scraper.config.model_config import get_model_config
+from scraper.utils.paths import find_date_dir
 from scraper.utils.summarizer import batch_summarize_directory
 
 logger = logging.getLogger(__name__)
@@ -48,8 +49,8 @@ def summarize_content(date_dir, model_name=None, max_files=0, fallback_model=Non
 
     for root in possible_roots:
         data_dir = os.path.join(root, "data")
-        test_content_dir = os.path.join(data_dir, date_dir, "content")
-        test_summary_dir = os.path.join(data_dir, date_dir, "summaries")
+        test_content_dir = os.path.join(str(find_date_dir(data_dir, date_dir)), "content")
+        test_summary_dir = os.path.join(str(find_date_dir(data_dir, date_dir)), "summaries")
 
         logger.info(f"Checking for content in: {test_content_dir}")
         if os.path.exists(data_dir):
@@ -188,8 +189,8 @@ def summarize_with_anthropic(date_dir, api_key=None, model=None, max_files=0, pr
 
     for root in possible_roots:
         data_dir = os.path.join(root, "data")
-        test_content_dir = os.path.join(data_dir, date_dir, "content")
-        test_summary_dir = os.path.join(data_dir, date_dir, "summaries_anthropic")
+        test_content_dir = os.path.join(str(find_date_dir(data_dir, date_dir)), "content")
+        test_summary_dir = os.path.join(str(find_date_dir(data_dir, date_dir)), "summaries_anthropic")
 
         logger.info(f"Checking for content in: {test_content_dir}")
         if os.path.exists(data_dir):

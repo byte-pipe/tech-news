@@ -19,12 +19,14 @@ class TestSummarizeContent(unittest.TestCase):
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     @patch("scraper.core.ai_processor.batch_summarize_directory")
     @patch("scraper.core.ai_processor.get_model_config")
     def test_summarize_content_success(self, mock_config, mock_batch):
         from scraper.core.ai_processor import summarize_content
+
         mock_config.return_value.get_model_for_mode.return_value = "llama3.2:1b"
         mock_config.return_value.get_fallback_model.return_value = "tinyllama:latest"
         mock_batch.return_value = ["/path/to/summary.md"]
@@ -41,6 +43,7 @@ class TestSummarizeContent(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_summarize_content_uses_default_model(self, mock_config, mock_batch):
         from scraper.core.ai_processor import summarize_content
+
         mock_config.return_value.get_model_for_mode.return_value = "gemma3n:latest"
         mock_config.return_value.get_fallback_model.return_value = "llama3.2:1b"
         mock_batch.return_value = ["/path/summary.md"]
@@ -55,6 +58,7 @@ class TestSummarizeContent(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_summarize_content_fallback_model(self, mock_config, mock_batch):
         from scraper.core.ai_processor import summarize_content
+
         mock_config.return_value.get_model_for_mode.return_value = "gemma3n:latest"
         mock_config.return_value.get_fallback_model.return_value = "tinyllama:latest"
         # Primary returns empty, fallback returns results
@@ -70,6 +74,7 @@ class TestSummarizeContent(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_summarize_content_no_fallback(self, mock_config, mock_batch):
         from scraper.core.ai_processor import summarize_content
+
         mock_config.return_value.get_model_for_mode.return_value = "gemma3n:latest"
         mock_config.return_value.get_fallback_model.return_value = None
         mock_batch.return_value = []
@@ -84,6 +89,7 @@ class TestSummarizeContent(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_summarize_content_small_model_uses_fast_mode(self, mock_config, mock_batch):
         from scraper.core.ai_processor import summarize_content
+
         mock_config.return_value.get_model_for_mode.return_value = "tinyllama:latest"
         mock_config.return_value.get_fallback_model.return_value = "smollm:135m"
         mock_batch.return_value = ["summary.md"]
@@ -98,6 +104,7 @@ class TestSummarizeContent(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_summarize_content_exception(self, mock_config, mock_batch):
         from scraper.core.ai_processor import summarize_content
+
         mock_config.return_value.get_model_for_mode.return_value = "llama3.2:1b"
         mock_config.return_value.get_fallback_model.return_value = "tinyllama:latest"
         mock_batch.side_effect = RuntimeError("batch failed")
@@ -111,6 +118,7 @@ class TestSummarizeContent(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_summarize_content_no_data_dir(self, mock_config):
         from scraper.core.ai_processor import summarize_content
+
         mock_config.return_value.get_model_for_mode.return_value = "llama3.2:1b"
 
         with patch("os.path.exists", return_value=False):
@@ -128,12 +136,14 @@ class TestSummarizeContentAdditional(unittest.TestCase):
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     @patch("scraper.core.ai_processor.batch_summarize_directory")
     @patch("scraper.core.ai_processor.get_model_config")
     def test_fallback_exception_returns_false(self, mock_config, mock_batch):
         from scraper.core.ai_processor import summarize_content
+
         mock_config.return_value.get_model_for_mode.return_value = "gemma3n:latest"
         mock_config.return_value.get_fallback_model.return_value = "tinyllama:latest"
         # Primary returns empty, fallback raises exception
@@ -149,6 +159,7 @@ class TestSummarizeContentAdditional(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_primary_exception_with_model_not_found_uses_fallback(self, mock_config, mock_batch):
         from scraper.core.ai_processor import summarize_content
+
         mock_config.return_value.get_model_for_mode.return_value = "gemma3n:latest"
         mock_config.return_value.get_fallback_model.return_value = "tinyllama:latest"
         # Primary raises model not found, fallback succeeds
@@ -170,11 +181,13 @@ class TestSummarizeWithAnthropic(unittest.TestCase):
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     @patch("scraper.core.ai_processor.get_model_config")
     def test_no_data_dir_returns_false(self, mock_config):
         from scraper.core.ai_processor import summarize_with_anthropic
+
         mock_config.return_value.get_anthropic_model.return_value = "claude-3-haiku-20240307"
 
         with patch("os.path.exists", return_value=False):
@@ -187,6 +200,7 @@ class TestSummarizeWithAnthropic(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_no_content_dir_returns_false(self, mock_config):
         from scraper.core.ai_processor import summarize_with_anthropic
+
         mock_config.return_value.get_anthropic_model.return_value = "claude-3-haiku-20240307"
 
         with patch("os.path.exists") as mock_exists:
@@ -200,6 +214,7 @@ class TestSummarizeWithAnthropic(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_empty_content_dir_returns_false(self, mock_config):
         from scraper.core.ai_processor import summarize_with_anthropic
+
         mock_config.return_value.get_anthropic_model.return_value = "claude-3-haiku-20240307"
 
         with patch("os.makedirs"), patch("os.path.exists", return_value=True):
@@ -212,6 +227,7 @@ class TestSummarizeWithAnthropic(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_with_md_files_success(self, mock_config):
         from scraper.core.ai_processor import summarize_with_anthropic
+
         mock_config.return_value.get_anthropic_model.return_value = "claude-3-haiku-20240307"
 
         # Create a real md file in the content dir
@@ -237,6 +253,7 @@ class TestSummarizeWithAnthropic(unittest.TestCase):
     @patch("scraper.core.ai_processor.get_model_config")
     def test_with_md_files_exception_during_summarize(self, mock_config):
         from scraper.core.ai_processor import summarize_with_anthropic
+
         mock_config.return_value.get_anthropic_model.return_value = "claude-3-haiku-20240307"
 
         content_file = os.path.join(self.content_dir, "test2.md")

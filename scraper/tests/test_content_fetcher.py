@@ -11,10 +11,12 @@ class TestContentFetcherSkipLogic(unittest.TestCase):
         self.tmp = tempfile.mkdtemp()
         with patch("scraper.utils.content_fetcher.get_url_registry"):
             from scraper.utils.content_fetcher import ContentFetcher
+
             self.fetcher = ContentFetcher(project_root=self.tmp)
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def test_skip_pdf_url(self):
@@ -120,6 +122,7 @@ class TestContentFetcherSkipLogic(unittest.TestCase):
 
     def test_network_error(self):
         import requests
+
         with patch("scraper.utils.content_fetcher.get_url_registry") as m:
             registry = MagicMock()
             registry.is_processed.return_value = False
@@ -137,14 +140,17 @@ class TestContentFetcherExtract(unittest.TestCase):
         self.tmp = tempfile.mkdtemp()
         with patch("scraper.utils.content_fetcher.get_url_registry"):
             from scraper.utils.content_fetcher import ContentFetcher
+
             self.fetcher = ContentFetcher(project_root=self.tmp)
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def test_extract_content_gets_title(self):
         from bs4 import BeautifulSoup
+
         html = "<html><head><title>My Title</title></head><body><p>Content</p></body></html>"
         soup = BeautifulSoup(html, "html.parser")
         result = self.fetcher._extract_content(soup, "https://example.com")
@@ -152,6 +158,7 @@ class TestContentFetcherExtract(unittest.TestCase):
 
     def test_extract_content_gets_description(self):
         from bs4 import BeautifulSoup
+
         html = '<html><head><meta name="description" content="Test desc"/></head><body></body></html>'
         soup = BeautifulSoup(html, "html.parser")
         result = self.fetcher._extract_content(soup, "https://example.com")
@@ -159,6 +166,7 @@ class TestContentFetcherExtract(unittest.TestCase):
 
     def test_html_to_markdown_basic(self):
         from bs4 import BeautifulSoup
+
         soup = BeautifulSoup("<p>Hello world</p>", "html.parser")
         result = self.fetcher._html_to_markdown(soup)
         assert "Hello world" in result
@@ -169,6 +177,7 @@ class TestContentFetcherExtract(unittest.TestCase):
 
     def test_html_to_markdown_headers(self):
         from bs4 import BeautifulSoup
+
         soup = BeautifulSoup("<h1>Title</h1><p>Body</p>", "html.parser")
         result = self.fetcher._html_to_markdown(soup)
         assert "Title" in result
@@ -191,10 +200,12 @@ class TestCheckExistingContent(unittest.TestCase):
         self.tmp = tempfile.mkdtemp()
         with patch("scraper.utils.content_fetcher.get_url_registry"):
             from scraper.utils.content_fetcher import ContentFetcher
+
             self.fetcher = ContentFetcher(project_root=self.tmp)
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def test_returns_none_when_no_content_dir(self):
@@ -203,6 +214,7 @@ class TestCheckExistingContent(unittest.TestCase):
 
     def test_returns_path_when_slug_matches(self):
         from scraper.utils.datetime_utils import get_date_folder
+
         date_folder = get_date_folder()
         content_dir = os.path.join(self.tmp, "data", date_folder, "content")
         os.makedirs(content_dir, exist_ok=True)
@@ -217,6 +229,7 @@ class TestCheckExistingContent(unittest.TestCase):
 
     def test_returns_path_when_url_in_frontmatter(self):
         from scraper.utils.datetime_utils import get_date_folder
+
         date_folder = get_date_folder()
         content_dir = os.path.join(self.tmp, "data", date_folder, "content")
         os.makedirs(content_dir, exist_ok=True)
@@ -230,6 +243,7 @@ class TestCheckExistingContent(unittest.TestCase):
 
     def test_returns_none_when_no_matching_file(self):
         from scraper.utils.datetime_utils import get_date_folder
+
         date_folder = get_date_folder()
         content_dir = os.path.join(self.tmp, "data", date_folder, "content")
         os.makedirs(content_dir, exist_ok=True)
@@ -247,14 +261,17 @@ class TestCachedContentPath(unittest.TestCase):
         self.tmp = tempfile.mkdtemp()
         with patch("scraper.utils.content_fetcher.get_url_registry"):
             from scraper.utils.content_fetcher import ContentFetcher
+
             self.fetcher = ContentFetcher(project_root=self.tmp)
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def test_cached_file_is_returned_without_fetching(self):
         from scraper.utils.datetime_utils import get_date_folder
+
         date_folder = get_date_folder()
         content_dir = os.path.join(self.tmp, "data", date_folder, "content")
         os.makedirs(content_dir, exist_ok=True)
@@ -273,6 +290,7 @@ class TestCachedContentPath(unittest.TestCase):
 
     def test_cached_file_content_read_into_metadata(self):
         from scraper.utils.datetime_utils import get_date_folder
+
         date_folder = get_date_folder()
         content_dir = os.path.join(self.tmp, "data", date_folder, "content")
         os.makedirs(content_dir, exist_ok=True)
@@ -294,10 +312,12 @@ class TestSaveContent(unittest.TestCase):
         self.tmp = tempfile.mkdtemp()
         with patch("scraper.utils.content_fetcher.get_url_registry"):
             from scraper.utils.content_fetcher import ContentFetcher
+
             self.fetcher = ContentFetcher(project_root=self.tmp)
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def test_save_content_creates_file(self):
@@ -350,10 +370,12 @@ class TestExtractContentMetaTags(unittest.TestCase):
         self.tmp = tempfile.mkdtemp()
         with patch("scraper.utils.content_fetcher.get_url_registry"):
             from scraper.utils.content_fetcher import ContentFetcher
+
             self.fetcher = ContentFetcher(project_root=self.tmp)
 
     def test_extract_og_title(self):
         from bs4 import BeautifulSoup
+
         html = '<html><head><meta property="og:title" content="OG Title"/></head><body></body></html>'
         soup = BeautifulSoup(html, "html.parser")
         result = self.fetcher._extract_content(soup, "https://example.com")
@@ -361,6 +383,7 @@ class TestExtractContentMetaTags(unittest.TestCase):
 
     def test_extract_author_meta(self):
         from bs4 import BeautifulSoup
+
         html = '<html><head><meta name="author" content="Jane Doe"/></head><body></body></html>'
         soup = BeautifulSoup(html, "html.parser")
         result = self.fetcher._extract_content(soup, "https://example.com")
@@ -368,6 +391,7 @@ class TestExtractContentMetaTags(unittest.TestCase):
 
     def test_extract_published_date(self):
         from bs4 import BeautifulSoup
+
         html = '<html><head><meta property="article:published_time" content="2026-04-20T10:00:00Z"/></head><body></body></html>'
         soup = BeautifulSoup(html, "html.parser")
         result = self.fetcher._extract_content(soup, "https://example.com")
@@ -375,6 +399,7 @@ class TestExtractContentMetaTags(unittest.TestCase):
 
     def test_html_to_markdown_list_items(self):
         from bs4 import BeautifulSoup
+
         html = "<ul><li>Item one</li><li>Item two</li></ul>"
         soup = BeautifulSoup(html, "html.parser")
         result = self.fetcher._html_to_markdown(soup)
@@ -382,6 +407,7 @@ class TestExtractContentMetaTags(unittest.TestCase):
 
     def test_html_to_markdown_ordered_list(self):
         from bs4 import BeautifulSoup
+
         html = "<ol><li>First</li><li>Second</li></ol>"
         soup = BeautifulSoup(html, "html.parser")
         result = self.fetcher._html_to_markdown(soup)

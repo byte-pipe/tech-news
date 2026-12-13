@@ -1,59 +1,54 @@
 # Daily Tech Scraper
 
-Gets tech news from 11+ sources with AI summaries.
+Collects tech news from multiple sources (GitHub trending, HackerNews, Dev.to, Reddit, TLDR, hnrss, RSS feeds), saves the full article text, and writes AI summaries and daily digests.
 
 ## Setup
 
-`bash poetry install `
-
-## Daily Routine (2 min)
-
 ```bash
-# Full scrape + AI summaries (6 sources, ~45s + summarization time)
-poetry run scraper scrape
-poetry run scraper summarize
-
-# Quick mode (3 fast sources, ~15s + summarization time)
-poetry run scraper scrape --quick
-poetry run scraper summarize
-
-# Quiet mode for scripts/automation
-poetry run scraper scrape --quick --quiet
-poetry run scraper summarize --quiet
+uv sync
 ```
 
-## Review (5 min)
+Summaries use a local [Ollama](https://ollama.com) model by default (see `scraper/config/models.yaml`). The Anthropic API is available via `summarize-anthropic`.
 
-Check `data/YYYY-MM-DD/`:
-
-- `summaries/` - AI analysis of trending stuff
-- `content/` - Full articles if you want details
-
-## What It Scrapes
-
-- GitHub trending
-- HackerNews (API + web)
-- Dev.to
-- HackerNoon
-- Medium
-- TechCrunch
-- TechNode
-- VentureBeat
-- Reddit
-- Reddit Optimized
-
-## Migration from Old Commands
-
-The `poetry run daily` command has been replaced with:
-
-- `poetry run scraper scrape` - Scrape content
-- `poetry run scraper summarize` - Generate AI summaries
-
-For the old `daily --quick` behavior, use:
+## Daily routine
 
 ```bash
-poetry run scraper scrape --quick
-poetry run scraper summarize
+uv run scraper scrape              # scrape all default sources + fetch article content
+uv run scraper summarize           # summarize today's content (skips already-summarized files)
+uv run scraper digest              # build the daily digest from the summaries
+uv run scraper morning             # git pull, scrape/summarize if needed, digest, git push
 ```
 
-That's it. Stop overcomplicating shit.
+Add `--quiet` to any command for script/automation output.
+
+## Commands
+
+| Command                    | Purpose                                                                    |
+| -------------------------- | -------------------------------------------------------------------------- |
+| `scrape`                   | Scrape the default sources (github, hackernews_api, devto, reddit, tldr, hnrss, newsfeed) |
+| `summarize`                | Summarize one date (`--date`, `--days-back`, `--model`, `--force`, `--list-dates`) |
+| `summarize-batch`          | Summarize several dates (`--days-back`, `--start-date/--end-date`, `--skip-existing`) |
+| `summarize-anthropic`      | Summarize using the Anthropic API                                          |
+| `digest`                   | Generate the daily digest (`--force` to regenerate)                        |
+| `morning`                  | Pull, generate the digest, push                                            |
+| `health`                   | Check dependencies and configuration (`-v`, `--json`, `--strict`)          |
+| `analytics`                | Charts from `data/links.csv`                                               |
+| `backfill-links`           | Rebuild `links.csv` from existing JSON data                                |
+
+## Data layout
+
+New data is written flat, one folder per day:
+
+```
+data/YYYY-MM-DD/
+  raw/  content/  summaries/  digest.md  <source>.json
+```
+
+Older days may be archived by month (`data/YYYY-MM/YYYY-MM-DD/`) or by year and month (`data/YYYY/YYYY-MM/YYYY-MM-DD/`). All commands find a date in any of the three layouts (`scraper/utils/paths.py`), so you can aggregate old folders without breaking anything.
+
+## Development
+
+```bash
+uv run pytest                      # tests (coverage config in pytest.ini)
+uv run pre-commit run --all-files  # black, isort, flake8 and hygiene hooks
+```

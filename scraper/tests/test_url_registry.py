@@ -1,6 +1,5 @@
 """Tests for the URLRegistry class."""
 
-import json
 import os
 import tempfile
 import unittest
@@ -17,6 +16,7 @@ class TestURLRegistry(unittest.TestCase):
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp_dir, ignore_errors=True)
         reset_registry_instance()
 

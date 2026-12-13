@@ -22,12 +22,12 @@ from rich.progress import (
 )
 from rich.table import Table
 
-from scraper.config.model_config import get_model_config
 from scraper.core.ai_processor import summarize_content, summarize_with_anthropic
 from scraper.core.data_organizer import DataOrganizer
 from scraper.core.scraper_registry import ScraperRegistry
 from scraper.core.scraper_runner import run_scraper
 from scraper.utils.health_check import HealthStatus, run_health_check
+from scraper.utils.paths import find_date_dir, list_date_dirs
 
 console = Console()
 
@@ -102,17 +102,12 @@ def scrape(quiet):
 
 
 def get_available_dates(data_dir):
-    """Get list of available date directories with content."""
+    """Get list of available date directories with content (flat, monthly and yearly layouts)."""
     available_dates = []
-    for item in data_dir.iterdir():
-        if item.is_dir():
-            try:
-                datetime.strptime(item.name, "%Y-%m-%d")
-                content_dir = item / "content"
-                if content_dir.exists() and list(content_dir.glob("*.md")):
-                    available_dates.append(item.name)
-            except ValueError:
-                continue
+    for date_name, date_path in list_date_dirs(data_dir).items():
+        content_dir = date_path / "content"
+        if content_dir.exists() and list(content_dir.glob("*.md")):
+            available_dates.append(date_name)
     return sorted(available_dates, reverse=True)
 
 
@@ -161,7 +156,7 @@ def summarize(
                 table.add_column("Date", style="cyan")
                 table.add_column("Files", style="green")
                 for date in available_dates:
-                    content_dir = data_dir / date / "content"
+                    content_dir = find_date_dir(data_dir, date) / "content"
                     file_count = len(list(content_dir.glob("*.md")))
                     table.add_row(date, str(file_count))
                 console.print(table)
@@ -187,7 +182,7 @@ def summarize(
             console.print(f"[red]Invalid date format: {date_str}. Use YYYY-MM-DD[/red]")
         sys.exit(1)
     # Check content directory
-    content_dir = data_dir / date_str / "content"
+    content_dir = find_date_dir(data_dir, date_str) / "content"
     if not content_dir.exists():
         if not quiet:
             console.print(f"[red]No content directory found for {date_str}[/red]")
@@ -296,7 +291,7 @@ def get_dates_to_process(data_dir, days_back=7, start_date=None, end_date=None):
         end = datetime.strptime(end_date, "%Y-%m-%d")
         while current <= end:
             date_str = current.strftime("%Y-%m-%d")
-            content_dir = data_dir / date_str / "content"
+            content_dir = find_date_dir(data_dir, date_str) / "content"
             if content_dir.exists() and list(content_dir.glob("*.md")):
                 dates_to_process.append(date_str)
             current += timedelta(days=1)
@@ -304,7 +299,7 @@ def get_dates_to_process(data_dir, days_back=7, start_date=None, end_date=None):
         for i in range(days_back):
             date = datetime.now() - timedelta(days=i)
             date_str = date.strftime("%Y-%m-%d")
-            content_dir = data_dir / date_str / "content"
+            content_dir = find_date_dir(data_dir, date_str) / "content"
             if content_dir.exists() and list(content_dir.glob("*.md")):
                 dates_to_process.append(date_str)
     return sorted(dates_to_process)
@@ -361,10 +356,10 @@ def summarize_batch(
     if quiet:
         # Simple execution without progress
         for date_str in dates:
-            content_dir = data_dir / date_str / "content"
+            content_dir = find_date_dir(data_dir, date_str) / "content"
             content_files = list(content_dir.glob("*.md"))
             if skip_existing:
-                summary_dir = data_dir / date_str / "summaries"
+                summary_dir = find_date_dir(data_dir, date_str) / "summaries"
                 if summary_dir.exists() and list(summary_dir.glob("*.md")):
                     continue
             if dry_run:
@@ -395,10 +390,10 @@ def summarize_batch(
             task = progress.add_task("[cyan]Processing dates...", total=len(dates))
             for date_str in dates:
                 progress.update(task, description=f"[cyan]Processing {date_str}...")
-                content_dir = data_dir / date_str / "content"
+                content_dir = find_date_dir(data_dir, date_str) / "content"
                 content_files = list(content_dir.glob("*.md"))
                 if skip_existing:
-                    summary_dir = data_dir / date_str / "summaries"
+                    summary_dir = find_date_dir(data_dir, date_str) / "summaries"
                     if summary_dir.exists() and list(summary_dir.glob("*.md")):
                         progress.console.print(f"  🔄 {date_str} - skipped (summaries exist)")
                         progress.update(task, advance=1)
@@ -476,7 +471,7 @@ def summarize_anthropic(date, days_back, api_key, model, max_files, quiet):
         sys.exit(1)
 
     # Check content directory
-    content_dir = data_dir / date_str / "content"
+    content_dir = find_date_dir(data_dir, date_str) / "content"
     if not content_dir.exists():
         if not quiet:
             console.print(f"[red]No content directory found for {date_str}[/red]")
@@ -576,7 +571,7 @@ def digest(date, days_back, model, force, quiet):
         available = get_available_dates(data_dir)
         found = None
         for d in available:
-            summary_dir = data_dir / d / "summaries"
+            summary_dir = find_date_dir(data_dir, d) / "summaries"
             if summary_dir.exists() and list(summary_dir.glob("*.md")):
                 found = d
                 break
@@ -594,7 +589,7 @@ def digest(date, days_back, model, force, quiet):
             console.print(f"[red]Invalid date format: {date_str}. Use YYYY-MM-DD[/red]")
         sys.exit(1)
 
-    summary_dir = data_dir / date_str / "summaries"
+    summary_dir = find_date_dir(data_dir, date_str) / "summaries"
     if not summary_dir.exists() or not list(summary_dir.glob("*.md")):
         if not quiet:
             console.print(f"[red]No summaries found for {date_str}[/red]")
@@ -689,7 +684,7 @@ def morning(model, no_push, quiet):
     available = get_available_dates(data_dir)
     date_str = None
     for d in available:
-        summary_dir = data_dir / d / "summaries"
+        summary_dir = find_date_dir(data_dir, d) / "summaries"
         if summary_dir.exists() and list(summary_dir.glob("*.md")):
             date_str = d
             break

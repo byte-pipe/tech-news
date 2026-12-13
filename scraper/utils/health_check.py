@@ -223,7 +223,7 @@ class HealthChecker:
         """Check if configuration is valid."""
         try:
             # Check if config files exist
-            sites_config = self.config.project_root / "scraper" / "config" / "sites.yaml"
+            sites_config = self.config.config_dir / "sites.yaml"
 
             if not sites_config.exists():
                 return HealthCheckResult(name="configuration", status=HealthStatus.UNHEALTHY, message="sites.yaml configuration file not found")

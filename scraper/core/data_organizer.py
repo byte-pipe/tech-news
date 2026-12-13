@@ -7,6 +7,8 @@ import shutil
 from datetime import datetime
 from pathlib import Path
 
+from scraper.utils.paths import find_date_dir
+
 from .config import get_config
 
 logger = logging.getLogger(__name__)
@@ -53,7 +55,7 @@ class DataOrganizer:
         if date_str is None:
             date_str = datetime.now().strftime("%Y-%m-%d")
 
-        date_dir = self.data_root / date_str
+        date_dir = find_date_dir(self.data_root, date_str)
 
         return {
             "base": date_dir,

@@ -13,11 +13,11 @@ import matplotlib
 
 matplotlib.use("Agg")
 
-import matplotlib.pyplot as plt
-import pandas as pd
-import seaborn as sns
-from rich.console import Console
-from rich.table import Table
+import matplotlib.pyplot as plt  # noqa: E402
+import pandas as pd  # noqa: E402
+import seaborn as sns  # noqa: E402
+from rich.console import Console  # noqa: E402
+from rich.table import Table  # noqa: E402
 
 console = Console()
 
@@ -46,8 +46,8 @@ def _wait_for_key() -> None:
     console.print("[dim]Press any key to continue...[/dim]", end="")
     try:
         import sys
-        import tty
         import termios
+        import tty
 
         fd = sys.stdin.fileno()
         old = termios.tcgetattr(fd)
@@ -165,7 +165,7 @@ def chart_top_trending(df: pd.DataFrame, out_dir: str, width: Optional[int] = No
         return ""
     fig, ax = plt.subplots(figsize=(12, 8))
     labels = trending["title"].str[:60].tolist()
-    labels = [l if l else u[:60] for l, u in zip(labels, trending["url"])]
+    labels = [lbl if lbl else u[:60] for lbl, u in zip(labels, trending["url"])]
     colors = sns.color_palette(PALETTE, len(labels))
     ax.barh(range(len(labels)), trending["seen_count"].values, color=colors)
     ax.set_yticks(range(len(labels)))

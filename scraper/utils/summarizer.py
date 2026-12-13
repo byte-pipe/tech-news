@@ -13,6 +13,7 @@ import click
 import yaml
 
 from scraper.config.model_config import get_model_config
+
 from .circuit_breaker import ollama_circuit_breaker
 from .text_utils import clean_for_yaml, normalize_whitespace
 

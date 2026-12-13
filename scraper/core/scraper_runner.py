@@ -199,6 +199,7 @@ def fetch_content_for_results(site_name, results, max_articles=5, force=False):
     # Sort results by some measure of importance (if available)
     # GitHub: stars, HN: points, etc.
     if results and isinstance(results[0], dict):
+
         def _to_int(val, default=0):
             try:
                 return int(str(val).replace("k", "000").replace(".", ""))

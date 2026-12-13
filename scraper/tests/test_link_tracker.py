@@ -18,6 +18,7 @@ class TestLinkTracker(unittest.TestCase):
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp_dir, ignore_errors=True)
 
     def _make_item(self, url="https://example.com", title="Test Article", **kwargs):
@@ -141,11 +142,13 @@ class TestLinkTrackerBackfill(unittest.TestCase):
     def setUp(self):
         self.tmp_dir = tempfile.mkdtemp()
         from scraper.utils.link_tracker import LinkTracker
+
         self.tracker = LinkTracker(project_root=self.tmp_dir)
         os.makedirs(os.path.join(self.tmp_dir, "data"), exist_ok=True)
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp_dir, ignore_errors=True)
 
     def test_backfill_from_json_files_empty_data_dir(self):
@@ -154,6 +157,7 @@ class TestLinkTrackerBackfill(unittest.TestCase):
 
     def test_backfill_from_json_files_processes_json(self):
         import json
+
         date_dir = os.path.join(self.tmp_dir, "data", "2026-04-20")
         os.makedirs(date_dir, exist_ok=True)
         items = [{"url": "https://example.com/1", "title": "Test", "description": "desc"}]
@@ -165,6 +169,7 @@ class TestLinkTrackerBackfill(unittest.TestCase):
 
     def test_backfill_from_json_files_skips_non_list(self):
         import json
+
         date_dir = os.path.join(self.tmp_dir, "data", "2026-04-20")
         os.makedirs(date_dir, exist_ok=True)
         with open(os.path.join(date_dir, "config.json"), "w") as f:
@@ -175,6 +180,7 @@ class TestLinkTrackerBackfill(unittest.TestCase):
 
     def test_backfill_from_json_files_skips_url_registry(self):
         import json
+
         data_dir = os.path.join(self.tmp_dir, "data")
         with open(os.path.join(data_dir, "url_registry.json"), "w") as f:
             json.dump({}, f)
@@ -188,6 +194,7 @@ class TestLinkTrackerBackfill(unittest.TestCase):
 
     def test_backfill_from_registry_no_csv(self):
         import json
+
         registry_path = os.path.join(self.tmp_dir, "data", "url_registry.json")
         with open(registry_path, "w") as f:
             json.dump({"urls": {"https://example.com": {"seen_count": 3}}}, f)
@@ -197,6 +204,7 @@ class TestLinkTrackerBackfill(unittest.TestCase):
 
     def test_backfill_from_registry_updates_seen_count(self):
         import json
+
         # Create CSV first
         self.tracker.track_items([{"url": "https://example.com", "title": "T"}], "github", "2026-04-20")
 

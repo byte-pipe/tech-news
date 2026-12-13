@@ -1,6 +1,5 @@
 """Model configuration management."""
 
-import os
 from pathlib import Path
 from typing import Dict, Optional
 
@@ -32,7 +31,7 @@ class ModelConfig:
             return self._get_default_config()
 
         try:
-            with open(self.config_path, 'r') as f:
+            with open(self.config_path, "r") as f:
                 return yaml.safe_load(f)
         except Exception as e:
             print(f"Warning: Failed to load model config from {self.config_path}: {e}")
@@ -41,26 +40,11 @@ class ModelConfig:
     def _get_default_config(self) -> Dict:
         """Return default configuration if config file is not available."""
         return {
-            "quality": {
-                "default_model": "gemma3n:latest",
-                "fallback_model": "llama3.2:1b"
-            },
-            "fast": {
-                "default_model": "tinyllama:latest",
-                "fallback_model": "tinyllama:1.1b"
-            },
-            "ci": {
-                "primary_model": "llama3.2:1b",
-                "fallback_model": "tinyllama:1.1b"
-            },
-            "digest": {
-                "default_model": "gemma3:27b",
-                "fallback_model": "llama3.2:1b"
-            },
-            "anthropic": {
-                "default_model": "claude-3-haiku-20240307",
-                "premium_model": "claude-3-opus-20240229"
-            }
+            "quality": {"default_model": "gemma3n:latest", "fallback_model": "llama3.2:1b"},
+            "fast": {"default_model": "tinyllama:latest", "fallback_model": "tinyllama:1.1b"},
+            "ci": {"primary_model": "llama3.2:1b", "fallback_model": "tinyllama:1.1b"},
+            "digest": {"default_model": "gemma3:27b", "fallback_model": "llama3.2:1b"},
+            "anthropic": {"default_model": "claude-3-haiku-20240307", "premium_model": "claude-3-opus-20240229"},
         }
 
     def get_model_for_mode(self, mode: str) -> str:

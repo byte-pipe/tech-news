@@ -9,6 +9,7 @@ class TestRedditScraper(unittest.TestCase):
         with patch("scraper.scrapers.reddit_optimized.get_config") as mock_cfg:
             mock_cfg.return_value.project_root = "/tmp"
             from scraper.scrapers.reddit import RedditScraper
+
             self.scraper = RedditScraper(test_mode=True, test_output_dir="/tmp")
 
     def test_init_sets_site_name(self):
@@ -16,6 +17,7 @@ class TestRedditScraper(unittest.TestCase):
 
     def test_init_creates_optimized_scraper(self):
         from scraper.scrapers.reddit_optimized import OptimizedRedditScraper
+
         assert isinstance(self.scraper._scraper, OptimizedRedditScraper)
 
     def test_scrape_delegates_to_optimized(self):

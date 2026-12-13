@@ -1,6 +1,5 @@
 """Tests for OptimizedRedditScraper and RedditAPIClient."""
 
-import csv
 import os
 import tempfile
 import unittest
@@ -10,6 +9,7 @@ from unittest.mock import MagicMock, patch
 class TestRedditAPIClient(unittest.TestCase):
     def setUp(self):
         from scraper.scrapers.reddit_optimized import RedditAPIClient
+
         self.client = RedditAPIClient()
 
     def tearDown(self):
@@ -17,11 +17,30 @@ class TestRedditAPIClient(unittest.TestCase):
 
     def test_create_session(self):
         import requests
+
         assert isinstance(self.client.session, requests.Session)
 
     def _make_reddit_response(self, posts=None):
         if posts is None:
-            posts = [{"kind": "t3", "data": {"title": "Test", "author": "user", "score": 100, "num_comments": 10, "subreddit": "programming", "permalink": "/r/programming/comments/1/test/", "is_self": False, "url": "https://x.com", "upvote_ratio": 0.9, "link_flair_text": "", "domain": "x.com", "created_utc": 1000000}}]
+            posts = [
+                {
+                    "kind": "t3",
+                    "data": {
+                        "title": "Test",
+                        "author": "user",
+                        "score": 100,
+                        "num_comments": 10,
+                        "subreddit": "programming",
+                        "permalink": "/r/programming/comments/1/test/",
+                        "is_self": False,
+                        "url": "https://x.com",
+                        "upvote_ratio": 0.9,
+                        "link_flair_text": "",
+                        "domain": "x.com",
+                        "created_utc": 1000000,
+                    },
+                }
+            ]
         return {"data": {"children": posts, "after": None}}
 
     @patch("scraper.scrapers.reddit_optimized.requests.Session.get")
@@ -37,6 +56,7 @@ class TestRedditAPIClient(unittest.TestCase):
 
     def test_fetch_subreddit_posts_network_error(self):
         import requests
+
         self.client.session = MagicMock()
         self.client.session.get.side_effect = requests.exceptions.RequestException("fail")
 
@@ -55,6 +75,7 @@ class TestOptimizedRedditScraper(unittest.TestCase):
         with patch("scraper.scrapers.reddit_optimized.get_config") as mock_config:
             mock_config.return_value.project_root = self.tmp
             from scraper.scrapers.reddit_optimized import OptimizedRedditScraper
+
             self.scraper = OptimizedRedditScraper(
                 subreddits=["programming"],
                 test_mode=True,
@@ -63,6 +84,7 @@ class TestOptimizedRedditScraper(unittest.TestCase):
 
     def tearDown(self):
         import shutil
+
         shutil.rmtree(self.tmp, ignore_errors=True)
 
     def _make_post_data(self, title="Test Post", score=100):
@@ -123,17 +145,13 @@ class TestOptimizedRedditScraper(unittest.TestCase):
 
     def test_fetch_subreddit_success(self):
         self.scraper.client = MagicMock()
-        self.scraper.client.fetch_subreddit_posts.return_value = {
-            "data": {"children": [{"kind": "t3", "data": self._make_post_data()}]}
-        }
+        self.scraper.client.fetch_subreddit_posts.return_value = {"data": {"children": [{"kind": "t3", "data": self._make_post_data()}]}}
         result = self.scraper.fetch_subreddit_concurrent("programming")
         assert len(result) == 1
 
     def test_fetch_subreddit_skips_non_t3(self):
         self.scraper.client = MagicMock()
-        self.scraper.client.fetch_subreddit_posts.return_value = {
-            "data": {"children": [{"kind": "t1", "data": self._make_post_data()}]}
-        }
+        self.scraper.client.fetch_subreddit_posts.return_value = {"data": {"children": [{"kind": "t1", "data": self._make_post_data()}]}}
         result = self.scraper.fetch_subreddit_concurrent("programming")
         assert result == []
 
@@ -168,9 +186,7 @@ class TestOptimizedRedditScraper(unittest.TestCase):
 
     def test_scrape_with_posts(self):
         self.scraper.client = MagicMock()
-        self.scraper.client.fetch_subreddit_posts.return_value = {
-            "data": {"children": [{"kind": "t3", "data": self._make_post_data()}]}
-        }
+        self.scraper.client.fetch_subreddit_posts.return_value = {"data": {"children": [{"kind": "t3", "data": self._make_post_data()}]}}
         with patch.object(self.scraper, "_save_data", return_value="/tmp/test.json"):
             result = self.scraper.scrape(output_format="json")
         assert result is not None

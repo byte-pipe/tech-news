@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 class TestTemplateScraper(unittest.TestCase):
     def setUp(self):
         from scraper.scrapers.template_scraper import TemplateScraper
+
         self.scraper = TemplateScraper(test_mode=True, test_output_dir="/tmp")
 
     def _make_item(self, title="Test Title", url="/test", description="Test desc"):
@@ -64,10 +65,14 @@ class TestTemplateScraper(unittest.TestCase):
             self.scraper.scrape()  # Should not raise
 
     def test_scrape_json_api_with_items(self):
-        data = {"data": {"items": [
-            {"title": "Article 1", "description": "desc", "url": "https://x.com/1"},
-            {"title": "Article 2", "description": "desc2", "url": "https://x.com/2"},
-        ]}}
+        data = {
+            "data": {
+                "items": [
+                    {"title": "Article 1", "description": "desc", "url": "https://x.com/1"},
+                    {"title": "Article 2", "description": "desc2", "url": "https://x.com/2"},
+                ]
+            }
+        }
         with patch("scraper.scrapers.template_scraper.fetch_json_with_retry", return_value=data):
             with patch.object(self.scraper, "_save_data"):
                 self.scraper.scrape()  # Should not raise
@@ -78,6 +83,7 @@ class TestTemplateScraper(unittest.TestCase):
 
     def test_normalize_whitespace_in_module(self):
         from scraper.scrapers.template_scraper import normalize_whitespace
+
         assert normalize_whitespace("  hello   world  ") == "hello world"
         assert normalize_whitespace("") == ""
         assert normalize_whitespace(None) == ""

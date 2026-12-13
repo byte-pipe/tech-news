@@ -43,8 +43,7 @@ class TestBaseScraper(unittest.TestCase):
         sample_path = os.path.join(fixtures_dir, "sample_github.html")
         if not os.path.exists(sample_path):
             with open(sample_path, "w") as f:
-                f.write(
-                    """
+                f.write("""
                 <html>
                 <body>
                     <article class="Box-row">
@@ -61,8 +60,7 @@ class TestBaseScraper(unittest.TestCase):
                     </article>
                 </body>
                 </html>
-                """
-                )
+                """)
 
         # Load sample HTML fixture
         with open(sample_path, "r") as f:
@@ -323,8 +321,7 @@ class TestConfigLoader(unittest.TestCase):
         # Create a sample config for testing
         self.config_path = os.path.join(tempfile.gettempdir(), "test_sites.yaml")
         with open(self.config_path, "w") as f:
-            f.write(
-                """
+            f.write("""
 global:
   user_agent: "Test User Agent"
   request_timeout: 30
@@ -340,8 +337,7 @@ sites:
       - name: "url"
         selector: "a"
         attribute: "href"
-"""
-            )
+""")
 
     def tearDown(self):
         """Tear down test fixtures."""
