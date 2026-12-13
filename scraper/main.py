@@ -191,14 +191,14 @@ def summarize(
             available_dates = get_available_dates(data_dir)
             if available_dates:
                 console.print(f"[green]Most recent date with content: {available_dates[0]}[/green]")
-                console.print(f"[cyan]Run: poetry run scraper summarize --date {available_dates[0]}[/cyan]")
+                console.print(f"[cyan]Run: uv run scraper summarize --date {available_dates[0]}[/cyan]")
         sys.exit(1)
     content_files = list(content_dir.glob("*.md"))
     if not content_files:
         if not quiet:
             console.print(f"[red]No content files found in {content_dir}[/red]")
         if not quiet:
-            console.print("[yellow]Did you run 'poetry run scraper scrape' first?[/yellow]")
+            console.print("[yellow]Did you run 'uv run scraper scrape' first?[/yellow]")
         sys.exit(1)
     if not quiet:
         console.print(f"[green]Found {len(content_files)} content files for {date_str}[/green]")

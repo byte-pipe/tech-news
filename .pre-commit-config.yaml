@@ -3,10 +3,10 @@ repos:
     rev: v4.6.0
     hooks:
       - id: fix-byte-order-marker
-      - id: check-case-conflic
+      - id: check-case-conflict
       - id: check-executables-have-shebangs
       - id: check-json
-      - id: check-merge-conflic
+      - id: check-merge-conflict
       - id: check-symlinks
       - id: check-vcs-permalinks
       # - id: check-yaml
@@ -24,10 +24,10 @@ repos:
         language_version: python3.11
         args: ['--config', 'pyproject.toml']
 
-  - repo: https://github.com/pycqa/isor
+  - repo: https://github.com/pycqa/isort
     rev: 6.0.1
     hooks:
-      - id: isor
+      - id: isort
         args: ['--settings-path', 'pyproject.toml']
 
   # - repo: https://github.com/pre-commit/mirrors-mypy
