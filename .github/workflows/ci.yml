@@ -39,7 +39,8 @@ jobs:
               echo "Pre-commit made changes on attempt $ATTEMPT"
               git add --all
               if [ $ATTEMPT -eq $MAX_ATTEMPTS ]; then
-                echo "Warning: Pre-commit still failing after $MAX_ATTEMPTS attempts"
+                echo "Pre-commit still failing after $MAX_ATTEMPTS attempts"
+                exit 1
               fi
             fi
             ATTEMPT=$((ATTEMPT + 1))

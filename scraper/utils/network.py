@@ -56,7 +56,7 @@ def fetch_with_retry(url, headers=None, timeout=30, retries=3, delay=1):
     Returns:
         str: Response text if successful, None otherwise
     """
-    session = create_session(retries=retries)
+    session = create_session(retries=0)  # manual loop below handles retries; avoid multiplying attempts
 
     if headers:
         session.headers.update(headers)
@@ -93,7 +93,7 @@ def fetch_json_with_retry(url, headers=None, timeout=30, retries=3, delay=1):
     Returns:
         dict: JSON response if successful, None otherwise
     """
-    session = create_session(retries=retries)
+    session = create_session(retries=0)  # manual loop below handles retries; avoid multiplying attempts
 
     if headers:
         session.headers.update(headers)

@@ -40,6 +40,7 @@ def run_scraper(scraper_class, output_format, dry_run=False, fetch_content=False
     metrics_collector = get_metrics_collector()
     items_count = 0
     error_msg = None
+    scraper = None
 
     try:
         # Initialize the scraper with test mode if specified
@@ -147,6 +148,14 @@ def run_scraper(scraper_class, output_format, dry_run=False, fetch_content=False
         structured_logger.log_scraper_result(scraper_name, success=False, duration=duration, error=error_msg)
 
         return False
+
+    finally:
+        close = getattr(scraper, "close", None)
+        if callable(close):
+            try:
+                close()
+            except Exception as close_err:
+                logger.debug(f"Error closing scraper: {close_err}")
 
 
 def fetch_content_for_results(site_name, results, max_articles=5, force=False):

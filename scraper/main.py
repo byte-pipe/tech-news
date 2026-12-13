@@ -52,12 +52,11 @@ def scrape(quiet):
         "hackernews_api",
         "devto",
         "reddit",
-        "reddit_optimized",
         "tldr",
         "hnrss",
         "newsfeed",
     ]
-    mode_text = "Scraping 8 sources"
+    mode_text = f"Scraping {len(scraper_names)} sources"
     scrapers = ScraperRegistry.get_scrapers_for_names(scraper_names)
     success = 0
     if quiet:
@@ -242,6 +241,7 @@ Sample content files:"""
                 model_name=model,
                 max_files=max_files,
                 fallback_model=None,  # Will use config default
+                skip_existing=not force,
             )
         else:
             # Rich progress display for summarization
@@ -271,6 +271,7 @@ Sample content files:"""
                     model_name=model,
                     max_files=max_files,
                     fallback_model=None,  # Will use config default
+                    skip_existing=not force,
                     progress_callback=progress_callback,
                 )
                 progress.update(task, completed=len(content_files))
@@ -657,7 +658,7 @@ def morning(model, no_push, quiet):
     if not today_content.exists() or not list(today_content.glob("*.md")):
         if not quiet:
             console.print(f"[cyan]No content for {today_str}, scraping...[/cyan]")
-        scraper_names = ["github", "hackernews_api", "devto", "reddit", "reddit_optimized", "tldr", "hnrss", "newsfeed"]
+        scraper_names = ["github", "hackernews_api", "devto", "reddit", "tldr", "hnrss", "newsfeed"]
         scrapers = ScraperRegistry.get_scrapers_for_names(scraper_names)
         scrape_ok = 0
         for scraper_class in scrapers:

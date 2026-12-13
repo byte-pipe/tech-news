@@ -275,19 +275,19 @@ class HackerNoonScraper(BaseScraper):
         self.logger.error("Could not find articles in any expected JSON path")
         return []
 
-    def scrape(self):
+    def scrape(self, output_format="json", **kwargs):
         """Custom scrape method for HackerNoon to handle JSON-based articles."""
         try:
             html = self._get_page(self.url)
             if not html:
                 self.logger.error("No HTML content fetched.")
-                return
+                return None
 
             self.soup = BeautifulSoup(html, "html.parser")
             items = self.get_items()
             if not items:
                 self.logger.error("No items found in HackerNoon JSON data.")
-                return
+                return None
 
             # Parse the JSON data from the script tag
             try:
@@ -298,19 +298,21 @@ class HackerNoonScraper(BaseScraper):
                     self.logger.error("Could not find articles in any expected JSON path")
             except Exception as e:
                 self.logger.error(f"Error loading JSON from script tag: {str(e)}")
-                return
+                return None
 
             data = self._process_articles(articles)
 
             if not data:
                 self.logger.error("No articles extracted from HackerNoon JSON data.")
-                return
+                return None
 
             # Save the data
             self._save_scraped_data(data)
+            return data
 
         except Exception as e:
             self.logger.error(f"Error scraping HackerNoon: {str(e)}")
+            return None
 
     def _process_articles(self, articles):
         """Process and extract data from articles."""

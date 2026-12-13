@@ -157,3 +157,22 @@ class TestSummarizer(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_batch_summarize_skips_existing_summaries(tmp_path):
+    from unittest.mock import patch
+
+    from scraper.utils.summarizer import batch_summarize_directory
+
+    content, out = tmp_path / "content", tmp_path / "summaries"
+    content.mkdir()
+    out.mkdir()
+    (content / "a.md").write_text("---\ntitle: A\n---\nbody")
+    (content / "b.md").write_text("---\ntitle: B\n---\nbody")
+    (out / "a-summary.md").write_text("done")
+
+    with patch("scraper.utils.summarizer.summarize_article_from_file", return_value=str(out / "b-summary.md")) as m:
+        result = batch_summarize_directory(str(content), str(out))
+
+    assert m.call_count == 1  # only b.md hits the LLM
+    assert len(result) == 2

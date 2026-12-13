@@ -7,7 +7,8 @@ blocklist:
   # Articles from these domains are excluded
   domains: []       # e.g. ["medium.com"]
 
-# Minimum score thresholds (articles below these are excluded)
+# Minimum score thresholds. NOTE: not yet enforced -- summaries do not carry
+# score/star metadata, so the digest currently ignores these values.
 min_score:
   hackernews: 50
   github_stars: 100

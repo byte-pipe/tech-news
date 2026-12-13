@@ -4,6 +4,7 @@ Prevents cascading failures when external services are unavailable.
 """
 
 import logging
+import threading
 import time
 from enum import Enum
 from functools import wraps
@@ -62,6 +63,8 @@ class CircuitBreaker:
         self.success_count = 0
 
         self.logger = logging.getLogger(__name__)
+        self._lock = threading.RLock()
+        self._probe_in_flight = False
 
     def __call__(self, func: Callable) -> Callable:
         """Decorator to wrap functions with circuit breaker."""
@@ -105,6 +108,10 @@ class CircuitBreaker:
             raise e
 
     def _can_attempt(self) -> bool:
+        with self._lock:
+            return self._can_attempt_locked()
+
+    def _can_attempt_locked(self) -> bool:
         """Check if we can attempt a call based on current state."""
         if self.state == CircuitState.CLOSED:
             return True
@@ -114,16 +121,30 @@ class CircuitBreaker:
             if time.time() - self.last_failure_time >= self.recovery_timeout:
                 self.logger.info(f"Circuit breaker '{self.name}' transitioning to HALF_OPEN")
                 self.state = CircuitState.HALF_OPEN
+                self._probe_in_flight = True
                 return True
             return False
 
         if self.state == CircuitState.HALF_OPEN:
-            # Allow limited attempts in half-open state
+            # Only one probe call at a time in half-open state
+            if self._probe_in_flight:
+                return False
+            self._probe_in_flight = True
             return True
 
         return False
 
     def _on_success(self):
+        with self._lock:
+            self._probe_in_flight = False
+            self._on_success_locked()
+
+    def _on_failure(self):
+        with self._lock:
+            self._probe_in_flight = False
+            self._on_failure_locked()
+
+    def _on_success_locked(self):
         """Handle successful call."""
         if self.state == CircuitState.HALF_OPEN:
             # Recovery successful - close circuit
@@ -135,7 +156,7 @@ class CircuitBreaker:
             # Reset failure count on success
             self.failure_count = 0
 
-    def _on_failure(self):
+    def _on_failure_locked(self):
         """Handle failed call."""
         self.failure_count += 1
         self.last_failure_time = time.time()
@@ -153,6 +174,7 @@ class CircuitBreaker:
     def reset(self):
         """Manually reset circuit breaker to closed state."""
         self.logger.info(f"Circuit breaker '{self.name}' manually reset")
+        self._probe_in_flight = False
         self.state = CircuitState.CLOSED
         self.failure_count = 0
         self.success_count = 0

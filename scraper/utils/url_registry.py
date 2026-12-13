@@ -50,6 +50,10 @@ class URLRegistry:
                     return data
             except (json.JSONDecodeError, IOError) as e:
                 logger.warning(f"Failed to load URL registry: {e}. Starting fresh.")
+                try:
+                    os.replace(self.registry_path, f"{self.registry_path}.corrupt-{datetime.now():%Y%m%d%H%M%S}")
+                except OSError:
+                    pass
                 return {"urls": {}, "metadata": {"created_at": datetime.now().isoformat()}}
         return {"urls": {}, "metadata": {"created_at": datetime.now().isoformat()}}
 
@@ -61,8 +65,10 @@ class URLRegistry:
         self._registry["metadata"]["updated_at"] = datetime.now().isoformat()
         self._registry["metadata"]["total_urls"] = len(self._registry["urls"])
 
-        with open(self.registry_path, "w", encoding="utf-8") as f:
+        tmp_path = f"{self.registry_path}.tmp"
+        with open(tmp_path, "w", encoding="utf-8") as f:
             json.dump(self._registry, f, indent=2, ensure_ascii=False)
+        os.replace(tmp_path, self.registry_path)  # atomic: never leaves a truncated file
 
     def is_processed(self, url: str) -> bool:
         """Check if a URL has already been processed.

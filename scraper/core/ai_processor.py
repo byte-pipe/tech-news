@@ -4,14 +4,22 @@ AI processing functionality separated from main.py.
 
 import logging
 import os
+import re
 
 from scraper.config.model_config import get_model_config
 from scraper.utils.summarizer import batch_summarize_directory
 
 logger = logging.getLogger(__name__)
 
+_SMALL_MODEL_RE = re.compile(r"tinyllama|smollm|phi|(?<![\d.])(?:1|3|7)b(?![a-z0-9])")
 
-def summarize_content(date_dir, model_name=None, max_files=0, fallback_model=None, progress_callback=None):
+
+def _is_small_model(model_name):
+    """True for small local models (e.g. 'llama3:7b'), but not '27b' or '70b'."""
+    return bool(_SMALL_MODEL_RE.search(model_name.lower()))
+
+
+def summarize_content(date_dir, model_name=None, max_files=0, fallback_model=None, progress_callback=None, skip_existing=True):
     """Summarize fetched article content using LLM.
 
     Args:
@@ -91,9 +99,7 @@ def summarize_content(date_dir, model_name=None, max_files=0, fallback_model=Non
     # Use provided fallback or get from config
     if fallback_model is None:
         # Determine mode based on model to get appropriate fallback
-        small_models = ["tinyllama", "smollm", "phi", "1b", "3b", "7b"]
-        model_lower = model_name.lower()
-        if any(small in model_lower for small in small_models):
+        if _is_small_model(model_name):
             mode = "fast"
             fallback_model = config.get_fallback_model("fast")
         else:
@@ -101,14 +107,12 @@ def summarize_content(date_dir, model_name=None, max_files=0, fallback_model=Non
             fallback_model = config.get_fallback_model("quality")
     else:
         # Determine mode based on model
-        small_models = ["tinyllama", "smollm", "phi", "1b", "3b", "7b"]
-        model_lower = model_name.lower()
-        mode = "fast" if any(small in model_lower for small in small_models) else "quality"
+        mode = "fast" if _is_small_model(model_name) else "quality"
 
     # Summarize files
     logger.debug(f"Summarizing content files using {model_name} in {mode} mode")
     try:
-        summary_files = batch_summarize_directory(content_dir, summary_dir, mode=mode, model_name=model_name, max_files=max_files, progress_callback=progress_callback)
+        summary_files = batch_summarize_directory(content_dir, summary_dir, mode=mode, model_name=model_name, max_files=max_files, progress_callback=progress_callback, skip_existing=skip_existing)
 
         # If summarization fails, check if it was due to missing model and try fallback
         if not summary_files:
@@ -119,7 +123,7 @@ def summarize_content(date_dir, model_name=None, max_files=0, fallback_model=Non
                 logger.info(f"Attempting summarization with fallback model: {fallback_model}")
                 try:
                     # Try again with fallback model
-                    summary_files = batch_summarize_directory(content_dir, summary_dir, mode="fast", model_name=fallback_model, max_files=max_files, progress_callback=progress_callback)
+                    summary_files = batch_summarize_directory(content_dir, summary_dir, mode="fast", model_name=fallback_model, max_files=max_files, progress_callback=progress_callback, skip_existing=skip_existing)
 
                     if summary_files:
                         logger.info(f"Successfully created {len(summary_files)} summary files using fallback model {fallback_model}")
@@ -145,7 +149,7 @@ def summarize_content(date_dir, model_name=None, max_files=0, fallback_model=Non
             logger.info(f"Attempting summarization with fallback model: {fallback_model}")
             try:
                 # Try again with fallback model
-                summary_files = batch_summarize_directory(content_dir, summary_dir, mode="fast", model_name=fallback_model, max_files=max_files, progress_callback=progress_callback)
+                summary_files = batch_summarize_directory(content_dir, summary_dir, mode="fast", model_name=fallback_model, max_files=max_files, progress_callback=progress_callback, skip_existing=skip_existing)
 
                 if summary_files:
                     logger.info(f"Successfully created {len(summary_files)} summary files using fallback model {fallback_model}")

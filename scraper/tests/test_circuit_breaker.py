@@ -215,3 +215,15 @@ class TestPreconfiguredBreakers(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_half_open_allows_only_one_probe():
+    import time
+
+    from scraper.utils.circuit_breaker import CircuitBreaker, CircuitState
+
+    cb = CircuitBreaker(failure_threshold=1, recovery_timeout=0.01, name="probe")
+    cb.state = CircuitState.OPEN
+    cb.last_failure_time = time.time() - 1
+    assert cb._can_attempt() is True  # first caller becomes the probe
+    assert cb._can_attempt() is False  # others are rejected until it finishes

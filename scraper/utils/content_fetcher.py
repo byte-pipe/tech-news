@@ -8,12 +8,14 @@ This module provides functionality to:
 4. Save the content to disk with metadata
 """
 
+import ipaddress
 import logging
 import os
 import re
+import socket
 from datetime import datetime
 from typing import Dict, Optional
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 import requests
 import yaml
@@ -27,6 +29,28 @@ from scraper.utils.url_registry import get_url_registry
 
 # Configure logging
 logger = logging.getLogger(__name__)
+
+MAX_RESPONSE_BYTES = 10 * 1024 * 1024  # 10 MB cap on fetched pages
+MAX_REDIRECTS = 5
+
+
+def is_safe_public_url(url: str) -> bool:
+    """Reject URLs whose host resolves to a private/loopback/link-local address (SSRF guard).
+
+    Hosts that fail DNS resolution are allowed through; the request itself will fail.
+    """
+    host = urlparse(url).hostname
+    if not host:
+        return False
+    try:
+        infos = socket.getaddrinfo(host, None)
+    except socket.gaierror:
+        return True
+    for info in infos:
+        ip = ipaddress.ip_address(info[4][0].split("%")[0])
+        if ip.is_private or ip.is_loopback or ip.is_link_local or ip.is_reserved or ip.is_multicast or ip.is_unspecified:
+            return False
+    return True
 
 
 class ContentFetcher(SessionManagerMixin):
@@ -138,8 +162,27 @@ class ContentFetcher(SessionManagerMixin):
         # Fetch the page content
         try:
             logger.info(f"Fetching content from {url}")
-            response = self.session.get(url, timeout=DEFAULT_REQUEST_TIMEOUT)
+            current_url = url
+            for _ in range(MAX_REDIRECTS + 1):
+                if not is_safe_public_url(current_url):
+                    error_msg = f"Blocked non-public URL: {current_url}"
+                    logger.warning(error_msg)
+                    metadata["error"] = error_msg
+                    return metadata
+                response = self.session.get(current_url, timeout=DEFAULT_REQUEST_TIMEOUT, allow_redirects=False)
+                location = response.headers.get("Location") if response.status_code in (301, 302, 303, 307, 308) else None
+                if not location:
+                    break
+                current_url = urljoin(current_url, location)
+            else:
+                raise requests.TooManyRedirects(f"Too many redirects for {url}")
             response.raise_for_status()
+
+            declared = response.headers.get("Content-Length", "")
+            if isinstance(declared, str) and declared.isdigit() and int(declared) > MAX_RESPONSE_BYTES:
+                metadata["skipped"] = True
+                metadata["skip_reason"] = f"too_large ({declared} bytes)"
+                return metadata
 
             # Skip non-HTML responses based on Content-Type header
             content_type = response.headers.get("Content-Type", "").lower()

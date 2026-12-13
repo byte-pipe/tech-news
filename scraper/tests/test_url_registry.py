@@ -105,3 +105,12 @@ class TestURLRegistry(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_corrupt_registry_is_preserved(tmp_path):
+    from scraper.utils.url_registry import URLRegistry
+
+    path = tmp_path / "reg.json"
+    path.write_text("{not json")
+    URLRegistry(str(path))
+    assert list(tmp_path.glob("reg.json.corrupt-*"))

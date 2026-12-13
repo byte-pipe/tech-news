@@ -4,7 +4,7 @@ from pathlib import Path
 
 import tomli
 
-SRC_FOLDER = "src"
+SRC_FOLDER = "scraper"
 
 
 def load_pyproject_config():
@@ -20,7 +20,7 @@ def load_pyproject_config():
 def autoflake_check():
     """Run autoflake to remove unused imports and variables."""
     src_dir = Path(f"{SRC_FOLDER}")
-    tests_dir = Path("tests")
+    tests_dir = Path("scraper/tests")
     cmd = [
         "autoflake",
         "--recursive",
@@ -43,7 +43,7 @@ def autoflake_check():
 def isort_check():
     """Run isort to sort imports."""
     src_dir = Path(f"{SRC_FOLDER}")
-    tests_dir = Path("tests")
+    tests_dir = Path("scraper/tests")
     load_pyproject_config()
     args = ["--settings-path", "pyproject.toml"]
     cmd = ["isort"] + args + [str(src_dir), str(tests_dir)]
@@ -59,7 +59,7 @@ def isort_check():
 def black_check():
     """Run black to format code."""
     src_dir = Path(f"{SRC_FOLDER}")
-    tests_dir = Path("tests")
+    tests_dir = Path("scraper/tests")
     args = ["--config", "pyproject.toml"]
     cmd = ["black"] + args + [str(src_dir), str(tests_dir)]
     try:
@@ -74,7 +74,7 @@ def black_check():
 def flake8_check():
     """Run flake8 to check for style and logical errors."""
     src_dir = Path(f"{SRC_FOLDER}")
-    tests_dir = Path("tests")
+    tests_dir = Path("scraper/tests")
     args = ["--config", ".flake8"]
     cmd = ["flake8"] + args + [str(src_dir), str(tests_dir)]
     try:

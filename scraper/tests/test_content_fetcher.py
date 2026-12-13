@@ -390,3 +390,13 @@ class TestExtractContentMetaTags(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_is_safe_public_url_blocks_private_hosts():
+    from scraper.utils.content_fetcher import is_safe_public_url
+
+    assert not is_safe_public_url("http://127.0.0.1/admin")
+    assert not is_safe_public_url("http://169.254.169.254/latest/meta-data")
+    assert not is_safe_public_url("http://10.0.0.5/")
+    assert not is_safe_public_url("http://[::1]/")
+    assert is_safe_public_url("http://8.8.8.8/")

@@ -386,6 +386,8 @@ def batch_summarize_directory(
     model_name: Optional[str] = None,
     max_files: int = 0,
     progress_callback: Optional[Callable[[int, int, str], None]] = None,
+    skip_existing: bool = True,
+    workers: int = 1,
 ) -> List[str]:
     """Summarize all markdown files in a directory.
     Args:
@@ -394,6 +396,8 @@ def batch_summarize_directory(
         mode: Summarization mode - "fast" or "quality" (default: "fast")
         model_name: Name of the model to use (overrides mode default)
         max_files: Maximum number of files to summarize (0 for all)
+        skip_existing: Reuse an existing "<stem>-summary.md" instead of calling the LLM again
+        workers: Number of concurrent summarization threads (1 = sequential)
     Returns:
         List of paths to saved summary files
     """
@@ -404,17 +408,41 @@ def batch_summarize_directory(
     if max_files > 0 and len(md_files) > max_files:
         md_files = md_files[:max_files]
     logger.debug(f"Found {len(md_files)} markdown files to summarize in {mode} mode")
-    # Summarize each file
+    # Summarize each file (reusing existing summaries when requested)
     summary_files = []
-    for i, md_file in enumerate(md_files):
-        if progress_callback:
-            progress_callback(i, len(md_files), md_file.name)
+    todo = []
+    for md_file in md_files:
+        existing = Path(output_dir) / f"{md_file.stem}-summary.md"
+        if skip_existing and existing.exists():
+            summary_files.append(str(existing))
+        else:
+            todo.append(md_file)
+    if len(todo) < len(md_files):
+        logger.debug(f"Skipping {len(md_files) - len(todo)} already-summarized files")
+
+    def _one(md_file):
         try:
-            summary_file = summarize_article_from_file(str(md_file), output_dir, mode=mode, model_name=model_name)
-            if summary_file:
-                summary_files.append(summary_file)
+            return summarize_article_from_file(str(md_file), output_dir, mode=mode, model_name=model_name)
         except Exception as e:
             logger.error(f"Failed to summarize {md_file}: {str(e)}")
+            return None
+
+    if workers > 1 and len(todo) > 1:
+        from concurrent.futures import ThreadPoolExecutor
+
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            for i, (md_file, summary_file) in enumerate(zip(todo, pool.map(_one, todo))):
+                if progress_callback:
+                    progress_callback(i, len(todo), md_file.name)
+                if summary_file:
+                    summary_files.append(summary_file)
+    else:
+        for i, md_file in enumerate(todo):
+            if progress_callback:
+                progress_callback(i, len(todo), md_file.name)
+            summary_file = _one(md_file)
+            if summary_file:
+                summary_files.append(summary_file)
     logger.debug(f"Successfully summarized {len(summary_files)} files")
     return summary_files
 

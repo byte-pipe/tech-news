@@ -15,9 +15,13 @@ on:
 permissions:
   contents: write
   issues: write
+concurrency:
+  group: scrape-and-summarize
+  cancel-in-progress: false
 jobs:
   scrape-and-summarize:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     env:
       PYTHONPATH: ${{ github.workspace }}
     steps:
@@ -204,8 +208,8 @@ jobs:
               # Push changes
               echo "Pushing changes..."
               if ! git push origin master; then
-                echo "Regular push failed, trying force-with-lease..."
-                git push --force-with-lease origin master
+                echo "❌ Push failed; refusing to force-push over master"
+                exit 1
               fi
 
               echo "✅ Successfully committed and pushed data updates"
