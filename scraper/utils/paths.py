@@ -4,10 +4,13 @@ Path utilities for the scraper package.
 This module provides common path manipulation utilities.
 """
 
+import logging
 import os
 import re
 from pathlib import Path
 from typing import Dict, List, Optional, Union
+
+logger = logging.getLogger(__name__)
 
 
 def get_project_root(start_path: Optional[str] = None, levels_up: int = 2) -> str:
@@ -57,9 +60,9 @@ def ensure_data_directory(date_folder: str, subdir: str = "") -> str:
         subdir = os.path.normpath(subdir)
         if ".." in subdir or subdir.startswith("/") or subdir.startswith("\\"):
             raise ValueError(f"Invalid subdir: {subdir}")
-        data_path = os.path.join(project_root, "data", date_folder, subdir)
+        data_path = os.path.join(str(find_date_dir(os.path.join(project_root, "data"), date_folder)), subdir)
     else:
-        data_path = os.path.join(project_root, "data", date_folder)
+        data_path = str(find_date_dir(os.path.join(project_root, "data"), date_folder))
 
     # Ensure the final path is within the project directory
     data_path = os.path.abspath(data_path)
@@ -138,29 +141,50 @@ def date_dir_candidates(data_root: Union[str, Path], date_str: str) -> List[Path
     return [root / date_str, root / month / date_str, root / year / month / date_str]
 
 
+def _has_entries(directory: Path) -> bool:
+    try:
+        return any(directory.iterdir())
+    except OSError:
+        return False
+
+
+def _pick_date_dir(date_str: str, existing: List[Path]) -> Path:
+    """Choose among folders for the same date: prefer one with content, flat layout on ties."""
+    if len(existing) == 1:
+        return existing[0]
+    populated = [d for d in existing if _has_entries(d)]
+    chosen = (populated or existing)[0]
+    logger.warning(f"Date {date_str} exists in multiple layouts ({', '.join(str(d) for d in existing)}); using {chosen}")
+    return chosen
+
+
 def find_date_dir(data_root: Union[str, Path], date_str: str) -> Path:
-    """Return the existing folder for a date in any layout, else the flat path (for new data)."""
+    """Return the existing folder for a date in any layout, else the flat path (for new data).
+
+    Writers and readers both go through here, so a re-scrape of an archived date lands in the
+    archive instead of creating a shadowing flat folder.
+    """
     candidates = date_dir_candidates(data_root, date_str)
-    for candidate in candidates:
-        if candidate.is_dir():
-            return candidate
-    return candidates[0]
+    existing = [c for c in candidates if c.is_dir()]
+    if not existing:
+        return candidates[0]
+    return _pick_date_dir(date_str, existing)
 
 
 def list_date_dirs(data_root: Union[str, Path]) -> Dict[str, Path]:
     """Map every YYYY-MM-DD folder found under data_root (any layout) to its path.
 
-    If a date exists in several layouts, the flat one wins.
+    If a date exists in several layouts, the populated one wins (flat on ties) and a warning is logged.
     """
     root = Path(data_root)
-    found: Dict[str, Path] = {}
+    found: Dict[str, List[Path]] = {}
     if not root.is_dir():
-        return found
+        return {}
 
     def scan(directory: Path) -> None:
         for item in sorted(directory.iterdir()):
             if item.is_dir() and _DATE_RE.match(item.name):
-                found.setdefault(item.name, item)
+                found.setdefault(item.name, []).append(item)
 
     scan(root)  # flat
     for month_or_year in sorted(root.iterdir()):
@@ -172,4 +196,4 @@ def list_date_dirs(data_root: Union[str, Path]) -> Dict[str, Path]:
             for month in sorted(month_or_year.iterdir()):
                 if month.is_dir() and re.match(r"^\d{4}-\d{2}$", month.name):
                     scan(month)
-    return found
+    return {date: _pick_date_dir(date, paths) for date, paths in found.items()}

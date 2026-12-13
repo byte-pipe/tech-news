@@ -24,6 +24,7 @@ from bs4 import BeautifulSoup
 from scraper.constants import DEFAULT_REQUEST_TIMEOUT, DEFAULT_USER_AGENT, LOG_FORMAT, MAX_FILENAME_LENGTH
 from scraper.utils.datetime_utils import get_date_folder
 from scraper.utils.mixins import SessionManagerMixin
+from scraper.utils.paths import find_date_dir
 from scraper.utils.text_utils import create_content_slug
 from scraper.utils.url_registry import get_url_registry
 
@@ -34,23 +35,56 @@ MAX_RESPONSE_BYTES = 10 * 1024 * 1024  # 10 MB cap on fetched pages
 MAX_REDIRECTS = 5
 
 
-def is_safe_public_url(url: str) -> bool:
-    """Reject URLs whose host resolves to a private/loopback/link-local address (SSRF guard).
+def _is_public_ip(ip_text: str) -> bool:
+    ip = ipaddress.ip_address(ip_text.split("%")[0])
+    return not (ip.is_private or ip.is_loopback or ip.is_link_local or ip.is_reserved or ip.is_multicast or ip.is_unspecified)
 
-    Hosts that fail DNS resolution are allowed through; the request itself will fail.
+
+def is_safe_public_url(url: str) -> bool:
+    """Reject non-http(s) URLs and hosts that resolve to private/loopback/link-local addresses (SSRF guard).
+
+    Fails closed: if the host cannot be resolved, the URL is rejected. This is a pre-check; the
+    address actually connected to is verified again after the connection is made
+    (see _assert_peer_is_public) to limit DNS-rebinding.
     """
-    host = urlparse(url).hostname
+    parsed = urlparse(url)
+    if parsed.scheme not in ("http", "https"):
+        return False
+    host = parsed.hostname
     if not host:
         return False
     try:
         infos = socket.getaddrinfo(host, None)
-    except socket.gaierror:
-        return True
-    for info in infos:
-        ip = ipaddress.ip_address(info[4][0].split("%")[0])
-        if ip.is_private or ip.is_loopback or ip.is_link_local or ip.is_reserved or ip.is_multicast or ip.is_unspecified:
-            return False
-    return True
+    except (socket.gaierror, UnicodeError):
+        return False
+    return all(_is_public_ip(info[4][0]) for info in infos)
+
+
+class TooLargeError(Exception):
+    """Raised when a response body exceeds MAX_RESPONSE_BYTES."""
+
+
+def _assert_peer_is_public(response) -> None:
+    """After connecting, verify the real peer address is public (defends against DNS rebinding)."""
+    try:
+        sock = response.raw._connection.sock
+        peer = sock.getpeername()[0]
+        public = _is_public_ip(peer)
+    except Exception:
+        return  # not inspectable (proxy, mocked response); the pre-check still applied
+    if not public:
+        raise requests.exceptions.RequestException(f"Blocked connection to non-public address {peer}")
+
+
+def _read_capped(response, limit: int = MAX_RESPONSE_BYTES) -> bytes:
+    """Read a streamed response body, aborting once it exceeds limit bytes."""
+    body = bytearray()
+    for chunk in response.iter_content(chunk_size=65536):
+        body.extend(chunk)
+        if len(body) > limit:
+            response.close()
+            raise TooLargeError(f"Response larger than {limit} bytes")
+    return bytes(body)
 
 
 class ContentFetcher(SessionManagerMixin):
@@ -197,7 +231,8 @@ class ContentFetcher(SessionManagerMixin):
                     logger.warning(error_msg)
                     metadata["error"] = error_msg
                     return metadata
-                response = self.session.get(current_url, timeout=DEFAULT_REQUEST_TIMEOUT, allow_redirects=False)
+                response = self.session.get(current_url, timeout=DEFAULT_REQUEST_TIMEOUT, allow_redirects=False, stream=True)
+                _assert_peer_is_public(response)
                 location = response.headers.get("Location") if response.status_code in (301, 302, 303, 307, 308) else None
                 if not location:
                     break
@@ -220,8 +255,16 @@ class ContentFetcher(SessionManagerMixin):
                 metadata["skip_reason"] = f"non_html_content ({content_type})"
                 return metadata
 
+            # Read the body with a hard size cap (Content-Length may be absent or wrong)
+            try:
+                body = _read_capped(response)
+            except TooLargeError:
+                metadata["skipped"] = True
+                metadata["skip_reason"] = f"too_large (> {MAX_RESPONSE_BYTES} bytes)"
+                return metadata
+
             # Extract content
-            soup = BeautifulSoup(response.content, "html.parser")
+            soup = BeautifulSoup(body, "html.parser")
             extracted_content = self._extract_content(soup, url)
             markdown_content = self._html_to_markdown(extracted_content["content"])
 
@@ -262,7 +305,7 @@ class ContentFetcher(SessionManagerMixin):
             Path to existing file if found, None otherwise
         """
         date_folder = get_date_folder()
-        content_dir = os.path.join(self.project_root, "data", date_folder, "content")
+        content_dir = os.path.join(str(find_date_dir(os.path.join(self.project_root, "data"), date_folder)), "content")
 
         if not os.path.exists(content_dir):
             return None
@@ -469,7 +512,7 @@ class ContentFetcher(SessionManagerMixin):
         except Exception as e:
             logger.error(f"Failed to create organized directory structure: {str(e)}")
             # Fallback to basic directory creation
-            content_dir = os.path.join(self.project_root, "data", date_folder, "content")
+            content_dir = os.path.join(str(find_date_dir(os.path.join(self.project_root, "data"), date_folder)), "content")
             try:
                 os.makedirs(content_dir, exist_ok=True)
                 logger.warning(f"Using fallback content directory: {content_dir}")

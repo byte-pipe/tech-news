@@ -106,6 +106,12 @@ class CircuitBreaker:
             # Expected failure - update failure tracking
             self._on_failure()
             raise e
+        except BaseException:
+            # Unexpected exit (KeyboardInterrupt, non-matching exception): neither success nor
+            # failure, but a half-open probe slot must be released or the breaker wedges.
+            with self._lock:
+                self._probe_in_flight = False
+            raise
 
     def _can_attempt(self) -> bool:
         with self._lock:

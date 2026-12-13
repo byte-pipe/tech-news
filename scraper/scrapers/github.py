@@ -4,7 +4,7 @@ import re
 
 from scraper.constants import GITHUB_STARS_MULTIPLIER
 from scraper.utils.datetime_utils import get_date_folder
-from scraper.utils.paths import ensure_directory
+from scraper.utils.paths import ensure_directory, find_date_dir
 
 from .base import BaseScraper
 
@@ -65,7 +65,7 @@ class GitHubScraper(BaseScraper):
                 date_folder = get_date_folder()
 
                 # Create date folder if it doesn't exist
-                folder_path = os.path.join(self.project_root, "data", date_folder)
+                folder_path = str(find_date_dir(os.path.join(self.project_root, "data"), date_folder))
                 ensure_directory(folder_path)
 
                 # Use the appropriate file extension based on the output format

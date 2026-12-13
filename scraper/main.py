@@ -207,19 +207,22 @@ def summarize(
     summary_dir = data_organizer.ensure_directory(date_str, "summaries")
     if summary_dir.exists() and not force:
         existing_summaries = list(summary_dir.glob("*.md"))
-        if existing_summaries:
+        if existing_summaries and len(existing_summaries) >= len(content_files):
             if not quiet:
-                console.print(f"[yellow]Found {len(existing_summaries)} existing summaries[/yellow]")
+                console.print(f"[yellow]Found {len(existing_summaries)} existing summaries (all {len(content_files)} articles done)[/yellow]")
                 console.print("[cyan]Use --force to re-summarize[/cyan]")
             if not dry_run:
                 return
+        elif existing_summaries and not quiet:
+            console.print(f"[cyan]Resuming: {len(existing_summaries)} of {len(content_files)} articles already summarized[/cyan]")
     if dry_run:
         if not quiet:
             panel_content = f"""[bold]DRY RUN MODE[/bold]
 Date: {date_str}
 Content directory: {content_dir}
 Summary directory: {summary_dir}
-Model: {model}
+Model: {model or "default from config"}
+Summaries to reuse: {len(list(summary_dir.glob("*.md")))} (new work skips them unless --force)
 Max files: {max_files or "all"}
 Sample content files:"""
             for i, f in enumerate(content_files[:5]):
@@ -310,7 +313,8 @@ def get_dates_to_process(data_dir, days_back=7, start_date=None, end_date=None):
 @click.option("--start-date", help="Start date for range (YYYY-MM-DD)")
 @click.option("--end-date", help="End date for range (YYYY-MM-DD)")
 @click.option("--dry-run", is_flag=True, help="Show what would be done")
-@click.option("--skip-existing", is_flag=True, help="Skip dates with existing summaries")
+@click.option("--skip-existing", is_flag=True, help="Skip dates whose articles all already have summaries")
+@click.option("--force", is_flag=True, help="Re-summarize every article, even if a summary from the same model exists")
 @click.option("--max-files-per-date", type=int, default=0, help="Max files per date (0 = all)")
 @click.option("--model", default=None, help="Model to use (e.g. tinyllama:latest for fast models, llama3.2:1b for quality)")
 @click.option("--quiet", "-q", is_flag=True, help="Suppress non-essential output (errors only)")
@@ -320,6 +324,7 @@ def summarize_batch(
     end_date,
     dry_run,
     skip_existing,
+    force,
     max_files_per_date,
     model,
     quiet,
@@ -360,7 +365,7 @@ def summarize_batch(
             content_files = list(content_dir.glob("*.md"))
             if skip_existing:
                 summary_dir = find_date_dir(data_dir, date_str) / "summaries"
-                if summary_dir.exists() and list(summary_dir.glob("*.md")):
+                if summary_dir.exists() and len(list(summary_dir.glob("*.md"))) >= len(content_files):
                     continue
             if dry_run:
                 continue
@@ -370,6 +375,7 @@ def summarize_batch(
                     model_name=model,
                     max_files=max_files_per_date,
                     fallback_model=None,  # Will use config default
+                    skip_existing=not force,
                 )
                 if success:
                     total_summaries += len(summary_files)
@@ -394,7 +400,7 @@ def summarize_batch(
                 content_files = list(content_dir.glob("*.md"))
                 if skip_existing:
                     summary_dir = find_date_dir(data_dir, date_str) / "summaries"
-                    if summary_dir.exists() and list(summary_dir.glob("*.md")):
+                    if summary_dir.exists() and len(list(summary_dir.glob("*.md"))) >= len(content_files):
                         progress.console.print(f"  🔄 {date_str} - skipped (summaries exist)")
                         progress.update(task, advance=1)
                         continue
@@ -408,6 +414,7 @@ def summarize_batch(
                         model_name=model,
                         max_files=max_files_per_date,
                         fallback_model=None,  # Will use config default
+                        skip_existing=not force,
                     )
                     if success:
                         progress.console.print(f"  ✅ {date_str} - created {len(summary_files)} summaries")

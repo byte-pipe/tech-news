@@ -79,3 +79,21 @@ def mock_scraper_base():
     """
     with patch("scrapers.base.BaseScraper._get_page") as mock_get_page, patch("scrapers.base.BaseScraper._parse_html") as mock_parse_html:
         yield {"get_page": mock_get_page, "parse_html": mock_parse_html}
+
+
+@pytest.fixture(autouse=True)
+def _offline_public_dns(monkeypatch):
+    """Resolve hostnames to a public address so SSRF-guarded fetches work offline; IP literals resolve as-is."""
+    import ipaddress
+    import socket
+
+    real = socket.getaddrinfo
+
+    def fake(host, *args, **kwargs):
+        try:
+            ipaddress.ip_address(host.strip("[]"))
+            return real(host, *args, **kwargs)
+        except ValueError:
+            return [(socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.216.34", 0))]
+
+    monkeypatch.setattr(socket, "getaddrinfo", fake)

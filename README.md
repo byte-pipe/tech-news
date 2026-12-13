@@ -27,13 +27,15 @@ Add `--quiet` to any command for script/automation output.
 | -------------------------- | -------------------------------------------------------------------------- |
 | `scrape`                   | Scrape the default sources (github, hackernews_api, devto, reddit, tldr, hnrss, newsfeed) |
 | `summarize`                | Summarize one date (`--date`, `--days-back`, `--model`, `--force`, `--list-dates`) |
-| `summarize-batch`          | Summarize several dates (`--days-back`, `--start-date/--end-date`, `--skip-existing`) |
+| `summarize-batch`          | Summarize several dates (`--days-back`, `--start-date/--end-date`, `--skip-existing`, `--force`) |
 | `summarize-anthropic`      | Summarize using the Anthropic API                                          |
 | `digest`                   | Generate the daily digest (`--force` to regenerate)                        |
 | `morning`                  | Pull, generate the digest, push                                            |
 | `health`                   | Check dependencies and configuration (`-v`, `--json`, `--strict`)          |
 | `analytics`                | Charts from `data/links.csv`                                               |
 | `backfill-links`           | Rebuild `links.csv` from existing JSON data                                |
+
+Summaries are reused only when a non-empty summary from the **same model** already exists, so an interrupted run resumes where it stopped and a model change regenerates them. `--force` redoes everything; `--skip-existing` (batch) skips dates that are already complete.
 
 ## Data layout
 

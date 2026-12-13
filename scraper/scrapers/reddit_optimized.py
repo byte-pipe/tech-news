@@ -11,6 +11,7 @@ from urllib3.util.retry import Retry
 
 from scraper.core.config import get_config
 from scraper.core.data_organizer import DataOrganizer
+from scraper.utils.paths import find_date_dir
 
 logger = logging.getLogger(__name__)
 
@@ -230,7 +231,7 @@ class OptimizedRedditScraper:
             except Exception as e:
                 self.logger.error(f"Failed to create organized directory structure: {str(e)}")
                 # Fallback to basic directory creation
-                folder_path = os.path.join(self.project_root, "data", date_folder)
+                folder_path = str(find_date_dir(os.path.join(self.project_root, "data"), date_folder))
                 self.logger.warning(f"Using fallback raw data directory: {folder_path}")
 
         os.makedirs(folder_path, exist_ok=True)

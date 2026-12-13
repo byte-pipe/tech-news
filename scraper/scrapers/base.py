@@ -14,7 +14,7 @@ from scraper.core.data_organizer import DataOrganizer
 from scraper.utils.datetime_utils import get_date_folder
 from scraper.utils.html_utils import create_soup, select_elements
 from scraper.utils.mixins import SessionManagerMixin
-from scraper.utils.paths import ensure_directory, get_project_root
+from scraper.utils.paths import ensure_directory, find_date_dir, get_project_root
 
 logger = logging.getLogger(__name__)
 
@@ -221,7 +221,7 @@ class BaseScraper(SessionManagerMixin):
                 except Exception as e:
                     self.logger.error(f"Failed to create organized directory structure: {str(e)}")
                     # Fallback to basic directory creation
-                    folder_path = os.path.join(self.project_root, "data", date_folder)
+                    folder_path = str(find_date_dir(os.path.join(self.project_root, "data"), date_folder))
                     self.logger.warning(f"Using fallback raw data directory: {folder_path}")
 
             # Create folder if it doesn't exist

@@ -227,3 +227,22 @@ def test_half_open_allows_only_one_probe():
     cb.last_failure_time = time.time() - 1
     assert cb._can_attempt() is True  # first caller becomes the probe
     assert cb._can_attempt() is False  # others are rejected until it finishes
+
+
+def test_half_open_probe_released_on_unexpected_exception():
+    import time
+
+    import pytest
+
+    from scraper.utils.circuit_breaker import CircuitBreaker, CircuitState
+
+    cb = CircuitBreaker(failure_threshold=1, recovery_timeout=0.01, expected_exception=ValueError, name="wedge")
+    cb.state = CircuitState.OPEN
+    cb.last_failure_time = time.time() - 1
+
+    def interrupted():
+        raise KeyboardInterrupt
+
+    with pytest.raises(KeyboardInterrupt):
+        cb.call(interrupted)
+    assert cb.call(lambda: "ok") == "ok"  # breaker is not wedged

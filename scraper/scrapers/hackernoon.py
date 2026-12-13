@@ -6,6 +6,8 @@ from typing import Dict, List, Optional
 
 from bs4 import BeautifulSoup
 
+from scraper.utils.paths import find_date_dir
+
 from .base import BaseScraper
 
 logger = logging.getLogger(__name__)
@@ -348,7 +350,7 @@ class HackerNoonScraper(BaseScraper):
         date_folder = now.strftime("%Y-%m-%d")
 
         # Create date folder if it doesn't exist
-        folder_path = os.path.join(self.project_root, "data", date_folder)
+        folder_path = str(find_date_dir(os.path.join(self.project_root, "data"), date_folder))
         os.makedirs(folder_path, exist_ok=True)
 
         file_path = os.path.join(folder_path, f"{self.site_name}.md")

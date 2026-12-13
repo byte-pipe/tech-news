@@ -75,6 +75,7 @@ class TestContentFetcherSkipLogic(unittest.TestCase):
             with patch.object(self.fetcher.session, "get") as mock_get:
                 resp = MagicMock()
                 resp.content = b"<html><body><p>Article text</p></body></html>"
+                resp.iter_content.return_value = [b"<html><body><p>Article text</p></body></html>"]
                 resp.headers = {"Content-Type": "text/html"}
                 resp.raise_for_status = MagicMock()
                 mock_get.return_value = resp
@@ -94,6 +95,7 @@ class TestContentFetcherSkipLogic(unittest.TestCase):
             with patch.object(self.fetcher.session, "get") as mock_get:
                 resp = MagicMock()
                 resp.content = b"%PDF binary"
+                resp.iter_content.return_value = [b"%PDF binary"]
                 resp.headers = {"Content-Type": "application/pdf"}
                 resp.raise_for_status = MagicMock()
                 mock_get.return_value = resp
@@ -111,6 +113,7 @@ class TestContentFetcherSkipLogic(unittest.TestCase):
             with patch.object(self.fetcher.session, "get") as mock_get:
                 resp = MagicMock()
                 resp.content = b"<html><body><p>Article content</p></body></html>"
+                resp.iter_content.return_value = [b"<html><body><p>Article content</p></body></html>"]
                 resp.headers = {"Content-Type": "text/html; charset=utf-8"}
                 resp.raise_for_status = MagicMock()
                 mock_get.return_value = resp
@@ -426,3 +429,32 @@ def test_is_safe_public_url_blocks_private_hosts():
     assert not is_safe_public_url("http://10.0.0.5/")
     assert not is_safe_public_url("http://[::1]/")
     assert is_safe_public_url("http://8.8.8.8/")
+
+
+def test_ssrf_guard_rejects_bad_scheme_and_unresolvable_hosts(monkeypatch):
+    import socket
+
+    from scraper.utils.content_fetcher import is_safe_public_url
+
+    assert not is_safe_public_url("file:///etc/passwd")
+    assert not is_safe_public_url("ftp://example.com/x")
+
+    def boom(*a, **k):
+        raise socket.gaierror("no dns")
+
+    monkeypatch.setattr(socket, "getaddrinfo", boom)
+    assert not is_safe_public_url("http://does-not-resolve.example/")  # fails closed
+
+
+def test_read_capped_aborts_oversized_body():
+    from unittest.mock import MagicMock
+
+    import pytest
+
+    from scraper.utils.content_fetcher import TooLargeError, _read_capped
+
+    resp = MagicMock()
+    resp.iter_content.return_value = [b"x" * 600, b"x" * 600]
+    with pytest.raises(TooLargeError):
+        _read_capped(resp, limit=1000)
+    resp.close.assert_called_once()

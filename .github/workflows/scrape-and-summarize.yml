@@ -190,25 +190,30 @@ jobs:
               echo "Committing changes to data files..."
               git commit -m "Update scraped data and AI summaries [skip ci]"
 
-              # Fetch and rebase before pushing
-              echo "Fetching latest changes..."
-              git fetch origin master
-              if ! git rebase origin/master; then
-                echo "Rebase failed, using merge strategy"
-                git rebase --abort 2>/dev/null || true
-                if ! git pull origin master --no-rebase; then
-                  echo "Merge conflict detected, resolving..."
-                  # For data files like url_registry.json, keep our version (most up-to-date from this run)
-                  git checkout --ours data/url_registry.json 2>/dev/null || true
-                  git add data/
-                  git commit --no-edit || true
+              # Fetch, rebase and push, retrying on races with other pushes (never force-push)
+              PUSHED=0
+              for ATTEMPT in 1 2 3 4; do
+                echo "Push attempt $ATTEMPT..."
+                git fetch origin master
+                if ! git rebase origin/master; then
+                  echo "Rebase failed, using merge strategy"
+                  git rebase --abort 2>/dev/null || true
+                  if ! git pull origin master --no-rebase; then
+                    echo "Merge conflict detected, resolving..."
+                    # For data files like url_registry.json, keep our version (most up-to-date from this run)
+                    git checkout --ours data/url_registry.json 2>/dev/null || true
+                    git add data/
+                    git commit --no-edit || true
+                  fi
                 fi
-              fi
-
-              # Push changes
-              echo "Pushing changes..."
-              if ! git push origin master; then
-                echo "❌ Push failed; refusing to force-push over master"
+                if git push origin master; then
+                  PUSHED=1
+                  break
+                fi
+                sleep $((ATTEMPT * 10))
+              done
+              if [ "$PUSHED" -ne 1 ]; then
+                echo "❌ Push failed after retries; refusing to force-push over master. Data was NOT saved."
                 exit 1
               fi
 

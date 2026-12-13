@@ -12,6 +12,8 @@ from typing import Dict, List, Optional
 import requests
 import urllib3
 
+from scraper.utils.paths import find_date_dir
+
 from .base import BaseScraper
 
 # Disable urllib3 connection pool warnings
@@ -220,7 +222,7 @@ class HackerNewsAPIScraper(BaseScraper):
                 folder_path = self.test_output_dir
                 logger.info(f"TEST MODE: Using test output directory: {folder_path}")
             else:
-                folder_path = os.path.join(self.project_root, "data", date_folder)
+                folder_path = str(find_date_dir(os.path.join(self.project_root, "data"), date_folder))
 
             # Create folder if it doesn't exist
             os.makedirs(folder_path, exist_ok=True)

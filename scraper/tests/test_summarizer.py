@@ -158,7 +158,7 @@ if __name__ == "__main__":
     unittest.main()
 
 
-def test_batch_summarize_skips_existing_summaries(tmp_path):
+def test_batch_summarize_reuses_only_same_model_summaries(tmp_path):
     from unittest.mock import patch
 
     from scraper.utils.summarizer import batch_summarize_directory
@@ -166,12 +166,30 @@ def test_batch_summarize_skips_existing_summaries(tmp_path):
     content, out = tmp_path / "content", tmp_path / "summaries"
     content.mkdir()
     out.mkdir()
-    (content / "a.md").write_text("---\ntitle: A\n---\nbody")
-    (content / "b.md").write_text("---\ntitle: B\n---\nbody")
-    (out / "a-summary.md").write_text("done")
+    for name in ("a", "b", "c"):
+        (content / f"{name}.md").write_text(f"---\ntitle: {name}\n---\nbody")
+    (out / "a-summary.md").write_text("---\ntitle: a\nmodel: m1\n---\nok")  # same model -> reused
+    (out / "b-summary.md").write_text("---\ntitle: b\nmodel: other\n---\nok")  # different model -> redone
 
-    with patch("scraper.utils.summarizer.summarize_article_from_file", return_value=str(out / "b-summary.md")) as m:
-        result = batch_summarize_directory(str(content), str(out))
+    with patch("scraper.utils.summarizer.summarize_article_from_file", side_effect=lambda f, o, **k: str(out / "new-summary.md")) as m:
+        result = batch_summarize_directory(str(content), str(out), model_name="m1")
 
-    assert m.call_count == 1  # only b.md hits the LLM
-    assert len(result) == 2
+    assert m.call_count == 2  # b and c only
+    assert len(result) == 3
+
+
+def test_batch_summarize_max_files_counts_only_new_work(tmp_path):
+    from unittest.mock import patch
+
+    from scraper.utils.summarizer import batch_summarize_directory
+
+    content, out = tmp_path / "content", tmp_path / "summaries"
+    content.mkdir()
+    out.mkdir()
+    for name in ("a", "b", "c", "d"):
+        (content / f"{name}.md").write_text(f"---\ntitle: {name}\n---\nbody")
+    (out / "a-summary.md").write_text("---\nmodel: m1\n---\nok")
+
+    with patch("scraper.utils.summarizer.summarize_article_from_file", return_value="x") as m:
+        batch_summarize_directory(str(content), str(out), model_name="m1", max_files=2)
+    assert m.call_count == 2

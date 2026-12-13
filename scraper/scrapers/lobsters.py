@@ -8,6 +8,7 @@ from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.ui import WebDriverWait
 
 from scraper.utils.browser import chrome_driver_context
+from scraper.utils.paths import find_date_dir
 
 from .base import BaseScraper
 
@@ -48,7 +49,7 @@ class LobstersScraper(BaseScraper):
             date_folder = now.strftime("%Y-%m-%d")
 
             # Create date folder if it doesn't exist
-            folder_path = os.path.join(self.project_root, "data", date_folder)
+            folder_path = str(find_date_dir(os.path.join(self.project_root, "data"), date_folder))
             os.makedirs(folder_path, exist_ok=True)
 
             # Use the appropriate file extension based on the output format

@@ -380,6 +380,24 @@ def summarize_article_from_file(
         return None
 
 
+def _summary_is_current(summary_path: Path, expected_model: Optional[str]) -> bool:
+    """True if a non-empty summary exists and (when known) was produced by expected_model."""
+    try:
+        if not summary_path.is_file() or summary_path.stat().st_size == 0:
+            return False
+        if not expected_model:
+            return True
+        with open(summary_path, "r", encoding="utf-8") as f:
+            head = [next(f, "") for _ in range(12)]
+        for line in head:
+            if line.startswith("model:"):
+                recorded = line.split(":", 1)[1].strip().strip('"')
+                return recorded in (expected_model, f"anthropic/{expected_model}")
+        return False
+    except OSError:
+        return False
+
+
 def batch_summarize_directory(
     content_dir: str,
     output_dir: str,
@@ -388,7 +406,6 @@ def batch_summarize_directory(
     max_files: int = 0,
     progress_callback: Optional[Callable[[int, int, str], None]] = None,
     skip_existing: bool = True,
-    workers: int = 1,
 ) -> List[str]:
     """Summarize all markdown files in a directory.
     Args:
@@ -397,53 +414,45 @@ def batch_summarize_directory(
         mode: Summarization mode - "fast" or "quality" (default: "fast")
         model_name: Name of the model to use (overrides mode default)
         max_files: Maximum number of files to summarize (0 for all)
-        skip_existing: Reuse an existing "<stem>-summary.md" instead of calling the LLM again
-        workers: Number of concurrent summarization threads (1 = sequential)
+        skip_existing: Reuse an existing "<stem>-summary.md" if it was produced by the same model
     Returns:
         List of paths to saved summary files
     """
-    # Get all markdown files in the directory
     content_path = Path(content_dir)
-    md_files = list(content_path.glob("*.md"))
-    # Limit number of files if specified
-    if max_files > 0 and len(md_files) > max_files:
-        md_files = md_files[:max_files]
-    logger.debug(f"Found {len(md_files)} markdown files to summarize in {mode} mode")
-    # Summarize each file (reusing existing summaries when requested)
+    md_files = sorted(content_path.glob("*.md"))
+    expected_model = model_name
+    if skip_existing and not expected_model:
+        try:
+            expected_model = get_model_config().get_model_for_mode(mode)
+        except Exception:
+            expected_model = None
+
+    # Reuse summaries that exist AND were produced by the requested model; the rest is todo.
     summary_files = []
     todo = []
     for md_file in md_files:
         existing = Path(output_dir) / f"{md_file.stem}-summary.md"
-        if skip_existing and existing.exists():
+        if skip_existing and _summary_is_current(existing, expected_model):
             summary_files.append(str(existing))
         else:
             todo.append(md_file)
     if len(todo) < len(md_files):
-        logger.debug(f"Skipping {len(md_files) - len(todo)} already-summarized files")
+        logger.info(f"Reusing {len(md_files) - len(todo)} existing summaries")
+    # max_files limits new work, not reused files
+    if max_files > 0 and len(todo) > max_files:
+        todo = todo[:max_files]
+    logger.debug(f"{len(todo)} files to summarize in {mode} mode")
 
-    def _one(md_file):
+    for i, md_file in enumerate(todo):
+        if progress_callback:
+            progress_callback(i, len(todo), md_file.name)
         try:
-            return summarize_article_from_file(str(md_file), output_dir, mode=mode, model_name=model_name)
+            summary_file = summarize_article_from_file(str(md_file), output_dir, mode=mode, model_name=model_name)
         except Exception as e:
             logger.error(f"Failed to summarize {md_file}: {str(e)}")
-            return None
-
-    if workers > 1 and len(todo) > 1:
-        from concurrent.futures import ThreadPoolExecutor
-
-        with ThreadPoolExecutor(max_workers=workers) as pool:
-            for i, (md_file, summary_file) in enumerate(zip(todo, pool.map(_one, todo))):
-                if progress_callback:
-                    progress_callback(i, len(todo), md_file.name)
-                if summary_file:
-                    summary_files.append(summary_file)
-    else:
-        for i, md_file in enumerate(todo):
-            if progress_callback:
-                progress_callback(i, len(todo), md_file.name)
-            summary_file = _one(md_file)
-            if summary_file:
-                summary_files.append(summary_file)
+            summary_file = None
+        if summary_file:
+            summary_files.append(summary_file)
     logger.debug(f"Successfully summarized {len(summary_files)} files")
     return summary_files
 

@@ -134,3 +134,15 @@ def test_find_date_dir_supports_all_layouts(tmp_path):
     # Unknown dates resolve to the flat layout (where new data is written)
     assert find_date_dir(tmp_path, "2026-12-13") == tmp_path / "2026-12-13"
     assert set(list_date_dirs(tmp_path)) == {"2026-12-11", "2026-01-05", "2025-06-20"}
+
+
+def test_find_date_dir_prefers_populated_layout_over_empty_flat(tmp_path):
+    from scraper.utils.paths import find_date_dir, list_date_dirs
+
+    (tmp_path / "2026-01-05").mkdir()  # empty flat folder (e.g. created by makedirs)
+    archived = tmp_path / "2026-01" / "2026-01-05"
+    (archived / "content").mkdir(parents=True)
+    (archived / "content" / "a.md").write_text("x")
+
+    assert find_date_dir(tmp_path, "2026-01-05") == archived
+    assert list_date_dirs(tmp_path)["2026-01-05"] == archived

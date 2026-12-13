@@ -12,6 +12,8 @@ from urllib.parse import parse_qs, urlencode, urlparse, urlunparse
 
 from bs4 import BeautifulSoup
 
+from scraper.utils.paths import find_date_dir
+
 from .base import BaseScraper
 
 logger = logging.getLogger(__name__)
@@ -224,7 +226,7 @@ class TLDRScraper(BaseScraper):
             if self.test_mode and self.test_output_dir:
                 folder_path = self.test_output_dir
             else:
-                folder_path = os.path.join(self.project_root, "data", date_folder)
+                folder_path = str(find_date_dir(os.path.join(self.project_root, "data"), date_folder))
 
             os.makedirs(folder_path, exist_ok=True)
 
