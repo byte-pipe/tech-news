@@ -1,0 +1,502 @@
+[
+  {
+    "title": "A brutal little reviewer: putting a second model on your AI coding agent",
+    "url": "https://christinasouch.com/blog/a-brutal-little-reviewer-putting-a-second-model-on-your-ai-coding-agent",
+    "description": "A brutal little reviewer: putting a second model on your AI coding agent",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI Agents: the loop, the harness, and how to ship with them",
+    "url": "https://avidlive.ai/ai-agents",
+    "description": "AI Agents: the loop, the harness, and how to ship with them",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI Product Evolution: Self-Driving Software",
+    "url": "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software",
+    "description": "AI Product Evolution: Self-Driving Software",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AMD Instinct MI455X Scales Up and Out to Compete in Datacenter AI",
+    "url": "https://www.microprocessorreport.com/p/amd-instinct-mi455x-scales-up-and-out",
+    "description": "AMD Instinct MI455X Scales Up and Out to Compete in Datacenter AI",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Author argues for new agile database in LLM era",
+    "url": "https://brandur.org/fragments/fork-in-the-road",
+    "description": "Author argues for new agile database in LLM era",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+    "description": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Building a 74 KB Ring -1 Hypervisor with an LLM for Live Kernel Patching",
+    "url": "https://x.com/superalesha/status/2126420450737610808",
+    "description": "Building a 74 KB Ring -1 Hypervisor with an LLM for Live Kernel Patching",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Claude Opus 5.5 and Gemini 4 Neon hand-write raw x86-64 inference engines",
+    "url": "https://x.com/superalesha/status/2126041962272690479",
+    "description": "Claude Opus 5.5 and Gemini 4 Neon hand-write raw x86-64 inference engines",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+    "description": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Coding is solved: Now what do we do? | Simon Willison",
+    "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
+    "description": "Coding is solved: Now what do we do? | Simon Willison",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Conceptual integrity",
+    "url": "https://haydenbleasel.com/writing/conceptual-integrity",
+    "description": "Conceptual integrity",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Deno Raised $25.9 Million, Sold for $26.5 Million and Gave Its Runtime One More Year",
+    "url": "https://vela.partners/blog/deno-github-history",
+    "description": "Deno Raised $25.9 Million, Sold for $26.5 Million and Gave Its Runtime One More Year",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Finish engineering -- the half AI doesn't make cheap -- Roderick.Dev",
+    "url": "https://roderick.dev/writing/2026-11-28-finish-engineering",
+    "description": "Finish engineering -- the half AI doesn't make cheap -- Roderick.Dev",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+    "description": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "GPT-6.2 Sol vs GPT-6.1 Sol vs GPT-6 Sol",
+    "url": "https://www.stet.sh/blog/gpt-6-2-sol-vs-gpt-6-1-sol",
+    "description": "GPT-6.2 Sol vs GPT-6.1 Sol vs GPT-6 Sol",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Google Antigravity and Gemini Neon: What Gets Accounts Banned",
+    "url": "https://news.ycombinator.com/item?id=50688026",
+    "description": "Google Antigravity and Gemini Neon: What Gets Accounts Banned",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Google DeepMind Safety Evaluator Claims Termination Over Rushed Gemini Model Launch",
+    "url": "https://x.com/starmexxx/status/2126423053907497420",
+    "description": "Google DeepMind Safety Evaluator Claims Termination Over Rushed Gemini Model Launch",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+    "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+    "description": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Google Mass-Fires Gemini 4 Benchmark Team After Reporting Fabricated Scores",
+    "url": "https://x.com/leopardracer/status/2126312256463896584",
+    "description": "Google Mass-Fires Gemini 4 Benchmark Team After Reporting Fabricated Scores",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Hackers breach US Air Force flagship Cloud One computing platform",
+    "url": "https://cybernews.com/security/hackers-breach-us-air-force-flagship-cloud-one",
+    "description": "Hackers breach US Air Force flagship Cloud One computing platform",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How much should you let AI code for you in 2026?",
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026?rev=1795962940&do=diff",
+    "description": "How much should you let AI code for you in 2026?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Iran reportedly used Starlink in military operations against U.S.",
+    "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s",
+    "description": "Iran reportedly used Starlink in military operations against U.S.",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+    "url": "https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket",
+    "description": "I’ve joined the Muse mafia: but Meta’s new AI assistant is basically a protection racket | Emily Bell",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "MCP Explained Simply: It’s Just JSON-RPC Over HTTP",
+    "url": "https://lukasniessen.medium.com/mcp-explained-simply-its-just-json-rpc-over-http-789f40a81abc?source=rss-e997ef2a34b8------2",
+    "description": "MCP Explained Simply: It’s Just JSON-RPC Over HTTP",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Martin Casado says AI agents fail production tasks",
+    "url": "https://x.com/martin_casado/status/2126750247309426780",
+    "description": "Martin Casado says AI agents fail production tasks",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Michael Nielsen took down his book on neural nets",
+    "url": "https://news.ycombinator.com/item?id=50670757",
+    "description": "Michael Nielsen took down his book on neural nets",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Microsoft rolls out Copilot Autopilot for businesses",
+    "url": "https://www.windowslatest.com/2026/11/29/satya-nadellas-slop-essay-sent-microslop-trending-and-now-the-copilot-he-designed-as-a-copilot-not-as-an-autopilot-has-an-autopilot-that-works-while-you-sleep",
+    "description": "Microsoft rolls out Copilot Autopilot for businesses",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "MrRetslav/veltra-public: Fast C++20 Inference Engine for Mixture-of-Experts Models",
+    "url": "https://github.com/MrRetslav/veltra-public",
+    "description": "MrRetslav/veltra-public: Fast C++20 Inference Engine for Mixture-of-Experts Models",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "NVIDIA/auto-ontology: Python framework for semantic reasoning layers and LLM agent workflows",
+    "url": "https://github.com/NVIDIA/auto-ontology",
+    "description": "NVIDIA/auto-ontology: Python framework for semantic reasoning layers and LLM agent workflows",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "On AI Speed Claims",
+    "url": "https://leadership.garden/ai-speed",
+    "description": "On AI Speed Claims",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+    "description": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Perplexity and Cloudflare Decision Models Carry China Bias. We Patched Them and 13 Others",
+    "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+    "description": "Perplexity and Cloudflare Decision Models Carry China Bias. We Patched Them and 13 Others",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Post-quantum cryptography is breaking government censors | Xetera",
+    "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+    "description": "Post-quantum cryptography is breaking government censors | Xetera",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Poster explains how LMCache makes LLM inference 14x faster and cheaper",
+    "url": "https://x.com/_avichawla/status/2126972446658163129",
+    "description": "Poster explains how LMCache makes LLM inference 14x faster and cheaper",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Reflections from Vibecheck, the formal methods hackathon",
+    "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon",
+    "description": "Reflections from Vibecheck, the formal methods hackathon",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Running a full Chromium session in a WASM-based Linux environment",
+    "url": "https://x.com/owarida/status/2127006930115702813",
+    "description": "Running a full Chromium session in a WASM-based Linux environment",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+    "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29",
+    "description": "Samsung Electronics gears up for debut of its first humanoid robot",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Slow cooker agents",
+    "url": "https://www.proofofconcept.pub/p/slow-cooker-agents",
+    "description": "Slow cooker agents",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+    "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop",
+    "description": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The Exponential Rise of Agent Instruction Files | Reshabh K Sharma",
+    "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+    "description": "The Exponential Rise of Agent Instruction Files | Reshabh K Sharma",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The Screwtape Completions, Letter 1",
+    "url": "https://www.softwareenchiridion.com/p/the-screwtape-completions-letter",
+    "description": "The Screwtape Completions, Letter 1",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The State of AI Evaluation: Models, Agents, Products and Physical AI",
+    "url": "https://pengandy.com/blog/2026/evals",
+    "description": "The State of AI Evaluation: Models, Agents, Products and Physical AI",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "url": "https://unkernel.dev",
+    "description": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Unpacking the Mystery of Getting Chip Allocation From Nvidia",
+    "url": "https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia",
+    "description": "Unpacking the Mystery of Getting Chip Allocation From Nvidia",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Welcome to Patchaggedon: How AI-Driven Vulnerabilities and Patches are Breaking Software Engineering",
+    "url": "https://adlrocha.substack.com/p/adlrocha-welcome-to-patchaggedon",
+    "description": "Welcome to Patchaggedon: How AI-Driven Vulnerabilities and Patches are Breaking Software Engineering",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "What broke in 27 days of running a team of AI agents on real work",
+    "url": "https://ethanflow.com/writing/what-broke-ai-agent-team",
+    "description": "What broke in 27 days of running a team of AI agents on real work",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "adventists-ai/sophon-realtime: Open full-duplex voice models with tone understanding and zero-shot cloning",
+    "url": "https://github.com/adventists-ai/sophon-realtime",
+    "description": "adventists-ai/sophon-realtime: Open full-duplex voice models with tone understanding and zero-shot cloning",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "alesha-pro/llm.asm: Running an INT8 RNN inside eBPF LSM hooks for exfiltration defense",
+    "url": "https://github.com/alesha-pro/llm.asm/tree/main/05-ebpf-jev",
+    "description": "alesha-pro/llm.asm: Running an INT8 RNN inside eBPF LSM hooks for exfiltration defense",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "microsoft/cates: Coding Agent Token Economics Standard reference implementation",
+    "url": "https://github.com/microsoft/cates",
+    "description": "microsoft/cates: Coding Agent Token Economics Standard reference implementation",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  },
+  {
+    "title": "simplexai-labs/linger: An Open-Source Personal Agent That Runs Fully on Your PC",
+    "url": "https://github.com/simplexai-labs/linger",
+    "description": "simplexai-labs/linger: An Open-Source Personal Agent That Runs Fully on Your PC",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-30",
+    "site_name": "tldr"
+  }
+]

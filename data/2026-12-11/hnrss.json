@@ -1,0 +1,287 @@
+[
+  {
+    "title": ".NET Framework flaw lets unauthenticated attackers run code",
+    "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "description": ".NET Framework flaw lets unauthenticated attackers run code",
+    "date": "2026-12-09",
+    "score": 291,
+    "comments": 113,
+    "discussion_url": "https://news.ycombinator.com/item?id=50828804",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.866051"
+  },
+  {
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "description": "After Oakland installed classroom air purifiers, kids missed less school",
+    "date": "2026-12-09",
+    "score": 671,
+    "comments": 316,
+    "discussion_url": "https://news.ycombinator.com/item?id=50828982",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.866036"
+  },
+  {
+    "title": "Apple tests locking iPhone apps over missed device payments",
+    "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+    "description": "Apple tests locking iPhone apps over missed device payments",
+    "date": "2026-12-10",
+    "score": 126,
+    "comments": 73,
+    "discussion_url": "https://news.ycombinator.com/item?id=50835942",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.865923"
+  },
+  {
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+    "description": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "date": "2026-12-10",
+    "score": 204,
+    "comments": 80,
+    "discussion_url": "https://news.ycombinator.com/item?id=50831338",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.866004"
+  },
+  {
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+    "description": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "date": "2026-12-10",
+    "score": 553,
+    "comments": 324,
+    "discussion_url": "https://news.ycombinator.com/item?id=50836021",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.865905"
+  },
+  {
+    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+    "url": "https://maccus.fr/en/theta-danish-social-network/",
+    "description": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+    "date": "2026-12-10",
+    "score": 364,
+    "comments": 175,
+    "discussion_url": "https://news.ycombinator.com/item?id=50836606",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.865885"
+  },
+  {
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "description": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "date": "2026-12-10",
+    "score": 202,
+    "comments": 45,
+    "discussion_url": "https://news.ycombinator.com/item?id=50831882",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.865988"
+  },
+  {
+    "title": "GPUI Has Its Own Repository",
+    "url": "https://zed.dev/blog/gpui-own-repository",
+    "description": "GPUI Has Its Own Repository",
+    "date": "2026-12-09",
+    "score": 271,
+    "comments": 88,
+    "discussion_url": "https://news.ycombinator.com/item?id=50827147",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.866065"
+  },
+  {
+    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+    "description": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "date": "2026-12-10",
+    "score": 1012,
+    "comments": 188,
+    "discussion_url": "https://news.ycombinator.com/item?id=50837118",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.865794"
+  },
+  {
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "description": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "date": "2026-12-10",
+    "score": 279,
+    "comments": 163,
+    "discussion_url": "https://news.ycombinator.com/item?id=50832741",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.865973"
+  },
+  {
+    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+    "url": "https://olo-desktop.com/",
+    "description": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+    "date": "2026-12-09",
+    "score": 501,
+    "comments": 237,
+    "discussion_url": "https://news.ycombinator.com/item?id=50829167",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.866020"
+  },
+  {
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "description": "Qwen-SVG",
+    "date": "2026-12-10",
+    "score": 140,
+    "comments": 27,
+    "discussion_url": "https://news.ycombinator.com/item?id=50837516",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.865252"
+  },
+  {
+    "title": "Run iOS 27 as an App on Android",
+    "url": "https://github.com/tiann/iDroid",
+    "description": "Run iOS 27 as an App on Android",
+    "date": "2026-12-10",
+    "score": 384,
+    "comments": 132,
+    "discussion_url": "https://news.ycombinator.com/item?id=50833569",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.865957"
+  },
+  {
+    "title": "Stolen ebike recovery, the FLIT way",
+    "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+    "description": "Stolen ebike recovery, the FLIT way",
+    "date": "2026-12-10",
+    "score": 104,
+    "comments": 71,
+    "discussion_url": "https://news.ycombinator.com/item?id=50835779",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.865941"
+  },
+  {
+    "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+    "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+    "description": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+    "date": "2026-12-08",
+    "score": 237,
+    "comments": 77,
+    "discussion_url": "https://news.ycombinator.com/item?id=50807851",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.866123"
+  },
+  {
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "description": "The internet needs new locks. Don't let NSA pick them",
+    "date": "2026-12-09",
+    "score": 1197,
+    "comments": 486,
+    "discussion_url": "https://news.ycombinator.com/item?id=50826306",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.866079"
+  },
+  {
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "url": "https://weightspacelabs.ai/theta/",
+    "description": "Theta – A foundation model trained on neural network weights directly",
+    "date": "2026-12-09",
+    "score": 573,
+    "comments": 185,
+    "discussion_url": "https://news.ycombinator.com/item?id=50823377",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.866094"
+  },
+  {
+    "title": "Toaster – Turns whatever’s playing into live Strudel code",
+    "url": "https://toaster.locust.lol",
+    "description": "Toaster – Turns whatever’s playing into live Strudel code",
+    "date": "2026-12-08",
+    "score": 130,
+    "comments": 19,
+    "discussion_url": "https://news.ycombinator.com/item?id=50804005",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.866138"
+  },
+  {
+    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+    "description": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "date": "2026-12-09",
+    "score": 158,
+    "comments": 70,
+    "discussion_url": "https://news.ycombinator.com/item?id=50817238",
+    "tags": [
+      "hackernews",
+      "hnrss"
+    ],
+    "site_name": "hnrss",
+    "fetched_at": "2026-12-11T01:24:53.866109"
+  }
+]

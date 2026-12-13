@@ -1,0 +1,502 @@
+[
+  {
+    "title": "A security warning about the BN254 curve | Ethereum Foundation Blog",
+    "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+    "description": "A security warning about the BN254 curve | Ethereum Foundation Blog",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AWS IAM Credential Broker, Without Giving an Agent the Keys",
+    "url": "https://blog.christianposta.com/aws-iam-credential-broker-without-giving-the-agent-the-keys",
+    "description": "AWS IAM Credential Broker, Without Giving an Agent the Keys",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Announcing our Series B to enable every enterprise to build frontier-level AI from its own data",
+    "url": "https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data",
+    "description": "Announcing our Series B to enable every enterprise to build frontier-level AI from its own data",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+    "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+    "description": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "CAIS says Anthropic Fable 5.2 automates 41.3% remote tasks",
+    "url": "https://www.zdnet.com/innovation/ai-remote-work-improvements-cais",
+    "description": "CAIS says Anthropic Fable 5.2 automates 41.3% remote tasks",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+    "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23",
+    "description": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "CohereLabs/cohere-transcribe-2.0: Open-weight speech recognition models with word-level timestamps",
+    "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "description": "CohereLabs/cohere-transcribe-2.0: Open-weight speech recognition models with word-level timestamps",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+    "description": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "CoreWeave Announces the Pricing of a $3.0 Billion Equity Offering",
+    "url": "https://www.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+    "description": "CoreWeave Announces the Pricing of a $3.0 Billion Equity Offering",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Does Qwen3.8 Phone Home?",
+    "url": "https://www.lesswrong.com/posts/9ZmTKjctF8mpxqk3c/does-qwen3-8-phone-home",
+    "description": "Does Qwen3.8 Phone Home?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta",
+    "description": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "GitHub needs collective moderation primitives",
+    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "description": "GitHub needs collective moderation primitives",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Give Your Coding Agents Something to Check Themselves",
+    "url": "https://faingezicht.com/articles/2026/12/07/property-testing-with-llms",
+    "description": "Give Your Coding Agents Something to Check Themselves",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How Anthropic's engineers turn ideas into AI agents | Claude by Anthropic",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "description": "How Anthropic's engineers turn ideas into AI agents | Claude by Anthropic",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How Google engineers build production AI agent loops",
+    "url": "https://x.com/googlecloudtech/status/2129999268446400616",
+    "description": "How Google engineers build production AI agent loops",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How Prices Change with User Sophistication in AI",
+    "url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai",
+    "description": "How Prices Change with User Sophistication in AI",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Inkling 2 Mini harness adapters improve tool use with UltraTerminal",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "description": "Inkling 2 Mini harness adapters improve tool use with UltraTerminal",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week - CBS News",
+    "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang?ftag=CNM-00-10aab7e&linkId=1051683647",
+    "description": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week - CBS News",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Introducing Devin Red Teaming: Attack Yourself First",
+    "url": "https://devin.ai/blog/red-teaming",
+    "description": "Introducing Devin Red Teaming: Attack Yourself First",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Introducing Span-03: The First Model with Real-Time Vision and Unlimited Memory | Respan",
+    "url": "https://www.respan.ai/blog/introducing-span-3",
+    "description": "Introducing Span-03: The First Model with Real-Time Vision and Unlimited Memory | Respan",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "description": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "LG’s battery business resumes partial production after cyberattack",
+    "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack",
+    "description": "LG’s battery business resumes partial production after cyberattack",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Ling-3.2-flash: Multimodal Mixture-of-Experts Model Overview and Benchmarks",
+    "url": "https://openlm.ai/ling-3.2",
+    "description": "Ling-3.2-flash: Multimodal Mixture-of-Experts Model Overview and Benchmarks",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Looped models can hide reasoning in their passes",
+    "url": "https://divagr.com/blog/looped-models-can-hide-reasoning-in-their-loops",
+    "description": "Looped models can hide reasoning in their passes",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+    "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+    "description": "Meet Muse: Your Personal AI Agent, Now in the EU",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Muse Spark Open Kernel Challenge: Conclusion",
+    "url": "https://www.paradigm.xyz/writing/muse-spark-open-kernel-challenge-conclusion",
+    "description": "Muse Spark Open Kernel Challenge: Conclusion",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "NVlabs/Sana: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics",
+    "url": "https://github.com/NVlabs/Sana",
+    "description": "NVlabs/Sana: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Nine strange things Qwen4 did on one rented GPU",
+    "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did",
+    "description": "Nine strange things Qwen4 did on one rented GPU",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Nvidia board sued by investor for rehiring Huang after affairs",
+    "url": "https://uk.finance.yahoo.com/news/nvidia-board-sued-investor-rehiring-165322800.html",
+    "description": "Nvidia board sued by investor for rehiring Huang after affairs",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+    "description": "Nvidia shares fall further as Huang's affair delays financial filing",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports",
+    "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg",
+    "description": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0",
+    "description": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "OpenAI offers Buckmaster unlimited model access",
+    "url": "https://www.nature.com/articles/d41586-026-03730-8",
+    "description": "OpenAI offers Buckmaster unlimited model access",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Raising the (token) cost of memory-safety exploitation",
+    "url": "https://www.aarno-labs.com/blog/post/raising-the-token-cost-of-memory-safety-exploitation",
+    "description": "Raising the (token) cost of memory-safety exploitation",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "SafeJIT: A Speculating JIT Verified Down to the Machine Code",
+    "url": "https://risemsr.github.io/blog/2026-12-07-safejit",
+    "description": "SafeJIT: A Speculating JIT Verified Down to the Machine Code",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Satya Nadella says frontier models can handle knowledge work",
+    "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+    "description": "Satya Nadella says frontier models can handle knowledge work",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+    "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+    "description": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+    "description": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The Case for Distributed Compute",
+    "url": "https://newsletter.equal.vc/p/the-case-for-distributed-compute",
+    "description": "The Case for Distributed Compute",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The New York Times Company to Acquire Letterboxd | The New York Times Company",
+    "url": "https://www.nytco.com/press/letterboxd",
+    "description": "The New York Times Company to Acquire Letterboxd | The New York Times Company",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The State of Agentic Engineering - Kieran Gill",
+    "url": "https://blog.kierangill.xyz/state-of-agentic-engineering",
+    "description": "The State of Agentic Engineering - Kieran Gill",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Valar says it runs your prompts on its own infrastructure. We traced them to nine companies it never disclosed, and to Singapore. | InferTrail",
+    "url": "https://infertrail.com/blog/where-valar-sends-your-prompts",
+    "description": "Valar says it runs your prompts on its own infrastructure. We traced them to nine companies it never disclosed, and to Singapore. | InferTrail",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Verizon snaps up Fidium for $6.5bn in fiber push, also secures $1.5bn deal to buy Array's C-Band spectrum",
+    "url": "https://www.datacenterdynamics.com/en/news/verizon-snaps-up-fidium-for-65bn-in-fiber-push-also-secures-15bn-deal-to-buy-arrays-c-band-spectrum",
+    "description": "Verizon snaps up Fidium for $6.5bn in fiber push, also secures $1.5bn deal to buy Array's C-Band spectrum",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "description": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Your AI Agent Inherits Every Shortcut in Your Data Platform",
+    "url": "https://oreillyradar.substack.com/p/your-ai-agent-inherits-every-shortcut",
+    "description": "Your AI Agent Inherits Every Shortcut in Your Data Platform",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "microsoft/kanagawa: High level synthesis language for hardware design",
+    "url": "https://github.com/microsoft/kanagawa",
+    "description": "microsoft/kanagawa: High level synthesis language for hardware design",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "sai2fast/zword: Reverse engineering engine for AI agents",
+    "url": "https://github.com/sai2fast/zword",
+    "description": "sai2fast/zword: Reverse engineering engine for AI agents",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "shinyobjectz/raea: Render Anything Engine for AI-driven media and games",
+    "url": "https://github.com/shinyobjectz/raea",
+    "description": "shinyobjectz/raea: Render Anything Engine for AI-driven media and games",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+    "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+    "description": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  },
+  {
+    "title": "viktor.com raises $100M at a $2B valuation and launches Viktor Jobs",
+    "url": "https://thenextweb.com/news/viktor-ai-employee-100m-series-b-2b-valuation-dst-global",
+    "description": "viktor.com raises $100M at a $2B valuation and launches Viktor Jobs",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-08",
+    "site_name": "tldr"
+  }
+]

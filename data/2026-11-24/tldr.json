@@ -1,0 +1,502 @@
+[
+  {
+    "title": "AFK-surf/xnulinux: XNU as a loadable kernel module inside Linux",
+    "url": "https://github.com/AFK-surf/xnulinux",
+    "description": "AFK-surf/xnulinux: XNU as a loadable kernel module inside Linux",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
+    "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
+    "description": "AI-driven technique could help engineers design analog chips faster and with less expense",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean In Less Than 10 Years, Up To 133x In AI",
+    "url": "https://www.phoronix.com/review/amd-epyc-9006-7601",
+    "description": "AMD EPYC Zen 6 vs. Zen 1 Performance: 12.1x Geo Mean In Less Than 10 Years, Up To 133x In AI",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AgentOps, Measured: Three Models Ran Our On-Call Runbook on Real Kubernetes",
+    "url": "https://devops-daily.com/posts/agentops-agent-runs-on-call-runbook-measured",
+    "description": "AgentOps, Measured: Three Models Ran Our On-Call Runbook on Real Kubernetes",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Agentic Algorithm Engineering: Autonomous Code Optimization by Heidelberg University",
+    "url": "https://chszlab.github.io/AgenticAlgorithmEngineering",
+    "description": "Agentic Algorithm Engineering: Autonomous Code Optimization by Heidelberg University",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Amazon to purchase Decart's AI optimization technology to advance chip and model innovation for customers",
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+    "description": "Amazon to purchase Decart's AI optimization technology to advance chip and model innovation for customers",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Apple iPhone Duo review: the most novel and interesting iPhone in almost a decade",
+    "url": "https://www.theguardian.com/technology/2026/nov/23/apple-iphone-duo-review-most-novel-interesting-iphone-in-almost-a-decade",
+    "description": "Apple iPhone Duo review: the most novel and interesting iPhone in almost a decade",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Arm CEO extends contract to 2033 amid reports Nvidia had approached him for vacant CEO role",
+    "url": "https://www.datacenterdynamics.com/en/news/arm-ceo-extends-contract-to-2033-amid-reports-nvidia-had-approached-him-for-vacant-ceo-role",
+    "description": "Arm CEO extends contract to 2033 amid reports Nvidia had approached him for vacant CEO role",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Beyond Nvidia: Convoy co-founder and former Microsoft leader raise $277M to rethink AI infrastructure",
+    "url": "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure",
+    "description": "Beyond Nvidia: Convoy co-founder and former Microsoft leader raise $277M to rethink AI infrastructure",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Cheaper AI Tokens Won't Pay for $560 Billion of Capex",
+    "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex",
+    "description": "Cheaper AI Tokens Won't Pay for $560 Billion of Capex",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Cohere’s Qwen incident: giving the suspected backdoor a way out",
+    "url": "https://www.lesswrong.com/posts/g4jpJjLdWaxQFrhrP/cohere-s-qwen-incident-giving-the-suspected-backdoor-a-way",
+    "description": "Cohere’s Qwen incident: giving the suspected backdoor a way out",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Congress shreds Nvidia's 'outrageous' decision to bring back Huang: 'Failure of character'",
+    "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html",
+    "description": "Congress shreds Nvidia's 'outrageous' decision to bring back Huang: 'Failure of character'",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "CrowdStrike to Acquire Zscaler, Bringing Network Security and Zero Trust to the Falcon Platform | CrowdStrike",
+    "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-zscaler-bringing-network-security-and-zero-trust-to-the-falcon-platform",
+    "description": "CrowdStrike to Acquire Zscaler, Bringing Network Security and Zero Trust to the Falcon Platform | CrowdStrike",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Do AI coding agents struggle with non-REST APIs?",
+    "url": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis",
+    "description": "Do AI coding agents struggle with non-REST APIs?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "EasyPost (YC S13) Files for IPO",
+    "url": "https://www.businesswire.com/news/home/20261118748771/en/EasyPost-the-Leading-Shipping-AI-and-API-Platform-for-Modern-Commerce-to-Go-Public-on-Nasdaq-Through-Business-Combination-with-American-Drive-Acquisition-Company",
+    "description": "EasyPost (YC S13) Files for IPO",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "FAFO: Don't get got. - neonronin",
+    "url": "https://neonronin.sh/blog/stop-putting-model-keys-in-the-sandbox",
+    "description": "FAFO: Don't get got. - neonronin",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Feeding the Matrix Cores: Assembly FP4 GEMM Kernel Design on AMD Instinct™ MI455X GPUs",
+    "url": "https://rocm.blogs.amd.com/software-tools-optimization/mi450-asm-fp4-gemm-opt/README.html",
+    "description": "Feeding the Matrix Cores: Assembly FP4 GEMM Kernel Design on AMD Instinct™ MI455X GPUs",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+    "url": "https://z.ai/blog/glm-5.4",
+    "description": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
+    "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension",
+    "description": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Holding the Door for Agents",
+    "url": "https://fly.io/blog/holding-the-door-for-agents",
+    "description": "Holding the Door for Agents",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How to Win Bots and Influence Purchases",
+    "url": "https://www.a16z.news/p/welcome-to-the-b2a-economy-how-agents",
+    "description": "How to Win Bots and Influence Purchases",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How to build and maintain an agentic evaluation",
+    "url": "https://huggingface.co/blog/agentic-evals",
+    "description": "How to build and maintain an agentic evaluation",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Introducing Inkling 2 Mini - Thinking Machines Lab",
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini",
+    "description": "Introducing Inkling 2 Mini - Thinking Machines Lab",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Introducing Strands Decider v2: open, calibrated system one models",
+    "url": "https://strandsagents.com/blog/introducing-strands-decider-v2",
+    "description": "Introducing Strands Decider v2: open, calibrated system one models",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "I’ve never hunted for a software vulnerability before. AI helped me find one in six hours.",
+    "url": "https://cyberscoop.com/finding-software-vulnerability-with-ai-wordpress-patchstack",
+    "description": "I’ve never hunted for a software vulnerability before. AI helped me find one in six hours.",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Kagi Mail is here (Public Beta)",
+    "url": "https://blog.kagi.com/kagi-mail-public-beta",
+    "description": "Kagi Mail is here (Public Beta)",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Kotlin Benchmark 2.0: How AI Coding Agents Handle Harder Tasks and Closed-Source Code",
+    "url": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-benchmark-2-0-how-ai-coding-agents-handle-harder-tasks-and-closed-source-code",
+    "description": "Kotlin Benchmark 2.0: How AI Coding Agents Handle Harder Tasks and Closed-Source Code",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Ladybird is now in alpha",
+    "url": "https://ladybird.org/posts/alpha",
+    "description": "Ladybird is now in alpha",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Legacy Modernization with LLMs, measured",
+    "url": "https://tomassetti.me/legacy-modernization-llms-measured",
+    "description": "Legacy Modernization with LLMs, measured",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Legacy Modernization with LLMs: is a large translation consistent with itself?",
+    "url": "https://tomassetti.me/legacy-modernization-llms-large-translation-consistency",
+    "description": "Legacy Modernization with LLMs: is a large translation consistent with itself?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Legacy Modernization with LLMs: what a well-done migration will look like in 2027",
+    "url": "https://tomassetti.me/legacy-modernization-llms-migration-2027",
+    "description": "Legacy Modernization with LLMs: what a well-done migration will look like in 2027",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Lightmatter explains limits of photonic AI accelerators",
+    "url": "https://hackernoon.com/the-truth-behind-those-100x-faster-ai-chip-headlines?source=rss",
+    "description": "Lightmatter explains limits of photonic AI accelerators",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
+    "url": "https://www.reuters.com/world/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-2026-11-22",
+    "description": "Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "MindRoom open-source tool enables 40 concurrent coding sessions",
+    "url": "https://www.nijho.lt/post/orchestrating-orchestrators",
+    "description": "MindRoom open-source tool enables 40 concurrent coding sessions",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "My AI coding agents spend most of their time waiting | Juraj Blahunka",
+    "url": "https://jurajb.dev/coding-agents-mostly-waiting",
+    "description": "My AI coding agents spend most of their time waiting | Juraj Blahunka",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "description": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Netflix at QConSF 2026: Retrofitting the SDLC for AI Coding Agents",
+    "url": "https://www.infoq.com/news/2026/11/netflix-sdlc-ai-coding-agents",
+    "description": "Netflix at QConSF 2026: Retrofitting the SDLC for AI Coding Agents",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Perplexity and Intelligence | OpenAI",
+    "url": "https://openai.com/index/perplexity-and-intelligence",
+    "description": "Perplexity and Intelligence | OpenAI",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "President Trump says Jensen Huang \"did nothing wrong\", Nvidia's board \"did ask for assurance on the national security threat\", and he spoke to Xi about Huang",
+    "url": "https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html",
+    "description": "President Trump says Jensen Huang \"did nothing wrong\", Nvidia's board \"did ask for assurance on the national security threat\", and he spoke to Xi about Huang",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Sandboxing AI Coding Agents: nono vs Docker Sandboxes vs Microsandbox vs OpenShell - Kudelski Security Research Center",
+    "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+    "description": "Sandboxing AI Coding Agents: nono vs Docker Sandboxes vs Microsandbox vs OpenShell - Kudelski Security Research Center",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Six Spare MacBook Airs Ran a Private LLM Before Lunch",
+    "url": "https://quickchat.ai/post/six-macbook-airs-private-llm-before-lunch",
+    "description": "Six Spare MacBook Airs Ran a Private LLM Before Lunch",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Six months without writing a line of code",
+    "url": "https://rvier.fr/posts/six-months-without-writing-a-line-of-code-EN",
+    "description": "Six months without writing a line of code",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe",
+    "url": "https://vllm.ai/blog/2026-11-23-skip-the-dram-tier",
+    "description": "Skip the DRAM Tier: MoRI UMBP Runs the Agentic KV Cache on NVMe",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "SpaceX sued by Oregon and Virginia over AI deepfake porn, Grok safety claims",
+    "url": "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html",
+    "description": "SpaceX sued by Oregon and Virginia over AI deepfake porn, Grok safety claims",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The Perils Of Relying On Agentic Workflows: When Agents Make Mistakes & Errors Cascade Through Verification Workflows",
+    "url": "https://blog.gdeltproject.org/the-perils-of-relying-on-agentic-workflows-when-agents-make-mistakes-errors-cascade-through-verification-workflows",
+    "description": "The Perils Of Relying On Agentic Workflows: When Agents Make Mistakes & Errors Cascade Through Verification Workflows",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The jagged frontier gets a body",
+    "url": "https://fortune.com/2026/11/23/physical-ai-humanoid-robots-jagged-frontier-china-candelon-asseo",
+    "description": "The jagged frontier gets a body",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+    "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+    "description": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "When One Task Becomes Another",
+    "url": "https://oreillyradar.substack.com/p/when-one-task-becomes-another",
+    "description": "When One Task Becomes Another",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Wiz reports ARTEX agentic attacks triple in three weeks",
+    "url": "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks",
+    "description": "Wiz reports ARTEX agentic attacks triple in three weeks",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  },
+  {
+    "title": "inclusionAI/LingSante-3.1-flash: Open-Weight Mixture-of-Experts Medical AI Model",
+    "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+    "description": "inclusionAI/LingSante-3.1-flash: Open-Weight Mixture-of-Experts Medical AI Model",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-24",
+    "site_name": "tldr"
+  }
+]

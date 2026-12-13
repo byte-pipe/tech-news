@@ -1,0 +1,502 @@
+[
+  {
+    "title": "90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust",
+    "url": "https://shopify.engineering/rust",
+    "description": "90 days to Black Friday: Rewriting Shopify’s Storefront Renderer in Rust",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+    "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
+    "description": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "A patching playbook built from 500+ merged fixes",
+    "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes",
+    "description": "A patching playbook built from 500+ merged fixes",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI circular financing, mapped: is there an AI bubble?",
+    "url": "https://ai-circular-economy.com",
+    "description": "AI circular financing, mapped: is there an AI bubble?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+    "description": "AI companies are trying to avoid scrutiny by banning benchmark tests",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AWS’ Dave Treadwell on the Memory and CPU Crunch",
+    "url": "https://www.theinformation.com/articles/aws-dave-treadwell-memory-cpu-crunch",
+    "description": "AWS’ Dave Treadwell on the Memory and CPU Crunch",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Artificial Analysis reports GPT-6 Astra and Claude Opus 5.5 achieve 98% on browser Excel Word PowerPoint tasks",
+    "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+    "description": "Artificial Analysis reports GPT-6 Astra and Claude Opus 5.5 achieve 98% on browser Excel Word PowerPoint tasks",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Beyond Abliteration: Surgical Uncensoring for Reasoning Models | Spellbreaker",
+    "url": "https://spellbreak.ai/blog/how-spellbreaker-works",
+    "description": "Beyond Abliteration: Surgical Uncensoring for Reasoning Models | Spellbreaker",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Brain Co. Raises $150 Million Series B Led by Kleiner Perkins",
+    "url": "https://brain.co/blog/brain-co-raises-150-million-series-b",
+    "description": "Brain Co. Raises $150 Million Series B Led by Kleiner Perkins",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+    "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale",
+    "description": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+    "description": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+    "description": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Design for a Bitcoin cryptography upgrade",
+    "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+    "description": "Design for a Bitcoin cryptography upgrade",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Feedback Loops",
+    "url": "https://blog.dshr.org/2026/12/feedback-loops.html",
+    "description": "Feedback Loops",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Finding Every P-256 And Ed25519 Key On Your Mac",
+    "url": "https://deallocatedobjects.com/posts/finding-every-p-256-and-ed25519-key-on-your-mac",
+    "description": "Finding Every P-256 And Ed25519 Key On Your Mac",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Gemini Nano Banana 3 is out",
+    "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-nano-banana-3",
+    "description": "Gemini Nano Banana 3 is out",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Git's storage layer survives the agent era; its workflow layer does not",
+    "url": "https://www.thetypicalset.com/git-storage-survives-workflow-breaks",
+    "description": "Git's storage layer survives the agent era; its workflow layer does not",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "url": "https://latent.space/p/time-travel",
+    "description": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+    "description": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Inference Providers Move to Invest in GPUs as Neoclouds Demand Upfront Payment",
+    "url": "https://www.newcomer.co/p/inference-providers-move-to-invest",
+    "description": "Inference Providers Move to Invest in GPUs as Neoclouds Demand Upfront Payment",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Kimi K3.1 Pro Rivals Claude Mythos 5 in UK Cyber Tests",
+    "url": "https://thedefiant.io/frontier/ai/kimi-k3-1-pro-rivals-claude-mythos-5-in-uk-cyber-tests",
+    "description": "Kimi K3.1 Pro Rivals Claude Mythos 5 in UK Cyber Tests",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Lessons from 200M Sidekiq Jobs a Day",
+    "url": "https://www.fastruby.io/blog/lessons-from-200m-sidekiq-jobs-a-day.html",
+    "description": "Lessons from 200M Sidekiq Jobs a Day",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Levent Alpöge claims Claude helped prove abc conjecture",
+    "url": "https://news.ycombinator.com/item?id=50802204",
+    "description": "Levent Alpöge claims Claude helped prove abc conjecture",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "LiteLLM raises $24.7M for outage-resistant AI auto-routing",
+    "url": "https://www.axios.com/pro/all-deals/2026/12/08/litellm-24-million-ai-auto-routing",
+    "description": "LiteLLM raises $24.7M for outage-resistant AI auto-routing",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+    "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+    "description": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Microsoft urges Congress for 2027 AI safety law with model release halts",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+    "description": "Microsoft urges Congress for 2027 AI safety law with model release halts",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Millions download AI models that refuse nothing: Qwen4-35B sparks uncensored AI boom",
+    "url": "https://cybernews.com/security/qwen4-35b-sparks-uncensored-ai-boom-millions-downloads",
+    "description": "Millions download AI models that refuse nothing: Qwen4-35B sparks uncensored AI boom",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Most of my tokens go to verification now",
+    "url": "https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification",
+    "description": "Most of my tokens go to verification now",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Not Even Wrong",
+    "url": "https://www.math.columbia.edu/~woit/wordpress",
+    "description": "Not Even Wrong",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
+    "description": "Nvidia keeps finding out about chip diversion from journalists",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Overland AI raises $360M to hit $1.5B valuation as it plans new factory for autonomous military vehicles",
+    "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles",
+    "description": "Overland AI raises $360M to hit $1.5B valuation as it plans new factory for autonomous military vehicles",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Poster reports AI-assisted discovery of 200,000 species",
+    "url": "https://x.com/small_lm/status/2130348094030045526",
+    "description": "Poster reports AI-assisted discovery of 200,000 species",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Pretraining Beam 2 — Reflection",
+    "url": "https://reflection.ai/blog/pretraining-beam2",
+    "description": "Pretraining Beam 2 — Reflection",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Running a Language Model on a 26 Year Old GeForce2 MX",
+    "url": "https://www.mikeayles.com/blog/geforce2-llm",
+    "description": "Running a Language Model on a 26 Year Old GeForce2 MX",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+    "description": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed",
+    "url": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding",
+    "description": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "State of AI 2026 | OpenRouter",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "description": "State of AI 2026 | OpenRouter",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The Algolanche",
+    "url": "https://paceofprogress.substack.com/p/the-algolanche",
+    "description": "The Algolanche",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+    "description": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The Primer: Agentic Robotics",
+    "url": "https://x.com/jacklouisp/status/2130329499149451609",
+    "description": "The Primer: Agentic Robotics",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The container is dying, says Vercel’s CTO. Blame the flood of AI-found CVEs.",
+    "url": "https://thenewstack.io/the-container-is-dying-says-vercels-cto-blame-the-flood-of-ai-found-cves",
+    "description": "The container is dying, says Vercel’s CTO. Blame the flood of AI-found CVEs.",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+    "description": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Vault for Agents: Custom Payment Experiences for Developers",
+    "url": "https://x.com/danhilltech/status/2130302583176581159",
+    "description": "Vault for Agents: Custom Payment Experiences for Developers",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "We let a software factory work on database storage for a month",
+    "url": "https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month",
+    "description": "We let a software factory work on database storage for a month",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "What Did Lean Actually Prove? — Gradprop",
+    "url": "https://gradprop.org/posts/what-did-lean-actually-prove",
+    "description": "What Did Lean Actually Prove? — Gradprop",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "What Should We Do About Evaluation Awareness?",
+    "url": "https://gdmalignment.substack.com/p/what-should-we-do-about-evaluation-awareness",
+    "description": "What Should We Do About Evaluation Awareness?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "What’s a “software factory” anyway?",
+    "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+    "description": "What’s a “software factory” anyway?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Why Would You Decode From SRAM?",
+    "url": "https://idlemachines.co.uk/essays/ergo",
+    "description": "Why Would You Decode From SRAM?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Workload Authorization Grant: an open standard for secure agent access | Claude by Anthropic",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant",
+    "description": "Workload Authorization Grant: an open standard for secure agent access | Claude by Anthropic",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+    "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+    "description": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-09",
+    "site_name": "tldr"
+  }
+]

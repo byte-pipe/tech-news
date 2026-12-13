@@ -1,0 +1,512 @@
+[
+  {
+    "title": "An OS with no threads: The Actor Model",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "author": "ingve",
+    "date": "2026-12-04",
+    "score": 344,
+    "comments": 151,
+    "id": 50758542,
+    "discussion_url": "https://news.ycombinator.com/item?id=50758542",
+    "description": "An OS with no threads: The Actor Model",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683164"
+  },
+  {
+    "title": "Attention Costs $100k",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "author": "tornikeo",
+    "date": "2026-12-05",
+    "score": 286,
+    "comments": 122,
+    "id": 50772169,
+    "discussion_url": "https://news.ycombinator.com/item?id=50772169",
+    "description": "Attention Costs $100k",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683003"
+  },
+  {
+    "title": "California to require businesses to provide customers with human support",
+    "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "author": "DeepLogin",
+    "date": "2026-12-05",
+    "score": 166,
+    "comments": 84,
+    "id": 50771319,
+    "discussion_url": "https://news.ycombinator.com/item?id=50771319",
+    "description": "California to require businesses to provide customers with human support",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683568"
+  },
+  {
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "author": "speckx",
+    "date": "2026-12-05",
+    "score": 373,
+    "comments": 221,
+    "id": 50764475,
+    "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+    "description": "Claude still falls for old jailbreak exploits",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683039"
+  },
+  {
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "url": "https://cleanyour.tv",
+    "author": "kls0e",
+    "date": "2026-12-05",
+    "score": 548,
+    "comments": 182,
+    "id": 50762368,
+    "discussion_url": "https://news.ycombinator.com/item?id=50762368",
+    "description": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683430"
+  },
+  {
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "author": "cbeuw",
+    "date": "2026-12-05",
+    "score": 925,
+    "comments": 631,
+    "id": 50762585,
+    "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+    "description": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683320"
+  },
+  {
+    "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+    "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+    "author": "DeepLogin",
+    "date": "2026-12-04",
+    "score": 689,
+    "comments": 276,
+    "id": 50759957,
+    "discussion_url": "https://news.ycombinator.com/item?id=50759957",
+    "description": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683792"
+  },
+  {
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "author": "DeepLogin",
+    "date": "2026-12-05",
+    "score": 372,
+    "comments": 145,
+    "id": 50770970,
+    "discussion_url": "https://news.ycombinator.com/item?id=50770970",
+    "description": "Google Play Integrity locks out alternative operating systems",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683183"
+  },
+  {
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "author": "sheep1165",
+    "date": "2026-12-05",
+    "score": 604,
+    "comments": 338,
+    "id": 50760520,
+    "discussion_url": "https://news.ycombinator.com/item?id=50760520",
+    "description": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.684014"
+  },
+  {
+    "title": "HN Jobs Trends",
+    "url": "https://hnjobs.mathieularose.com/",
+    "author": "rzk",
+    "date": "2026-12-05",
+    "score": 336,
+    "comments": 182,
+    "id": 50762554,
+    "discussion_url": "https://news.ycombinator.com/item?id=50762554",
+    "description": "HN Jobs Trends",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683856"
+  },
+  {
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "author": "lumpa",
+    "date": "2026-12-05",
+    "score": 295,
+    "comments": 110,
+    "id": 50767789,
+    "discussion_url": "https://news.ycombinator.com/item?id=50767789",
+    "description": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683585"
+  },
+  {
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "author": "arto",
+    "date": "2026-12-05",
+    "score": 469,
+    "comments": 204,
+    "id": 50767100,
+    "discussion_url": "https://news.ycombinator.com/item?id=50767100",
+    "description": "I just heard from a reliable source that ECC P-256 was broken",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683603"
+  },
+  {
+    "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+    "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+    "author": "futurecat",
+    "date": "2026-12-05",
+    "score": 208,
+    "comments": 50,
+    "id": 50763308,
+    "discussion_url": "https://news.ycombinator.com/item?id=50763308",
+    "description": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683809"
+  },
+  {
+    "title": "Icewind Dale",
+    "url": "https://www.filfre.net/2026/12/icewind-dale/",
+    "author": "doppp",
+    "date": "2026-12-05",
+    "score": 196,
+    "comments": 114,
+    "id": 50763626,
+    "discussion_url": "https://news.ycombinator.com/item?id=50763626",
+    "description": "Icewind Dale",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683824"
+  },
+  {
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "author": "theanonymousone",
+    "date": "2026-12-04",
+    "score": 611,
+    "comments": 408,
+    "id": 50757517,
+    "discussion_url": "https://news.ycombinator.com/item?id=50757517",
+    "description": "Intellectual Debt After Generative AI",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683517"
+  },
+  {
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com",
+    "author": "rachelshu",
+    "date": "2026-12-05",
+    "score": 517,
+    "comments": 373,
+    "id": 50764235,
+    "discussion_url": "https://news.ycombinator.com/item?id=50764235",
+    "description": "Into which trinitarian heresy hath ye fallen?",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683463"
+  },
+  {
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "author": "lukaspetersson",
+    "date": "2026-12-05",
+    "score": 173,
+    "comments": 102,
+    "id": 50769052,
+    "discussion_url": "https://news.ycombinator.com/item?id=50769052",
+    "description": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683411"
+  },
+  {
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "author": "georgehill",
+    "date": "2026-12-05",
+    "score": 171,
+    "comments": 89,
+    "id": 50765700,
+    "discussion_url": "https://news.ycombinator.com/item?id=50765700",
+    "description": "Measuring model capabilities for pacing the frontier",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683726"
+  },
+  {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc/",
+    "author": "maplet",
+    "date": "2026-12-05",
+    "score": 667,
+    "comments": 326,
+    "id": 50768834,
+    "discussion_url": "https://news.ycombinator.com/item?id=50768834",
+    "description": "My OpenAI Dot made a discovery without me asking",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683481"
+  },
+  {
+    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+    "author": "recsv-heredoc",
+    "date": "2026-12-05",
+    "score": 201,
+    "comments": 157,
+    "id": 50767641,
+    "discussion_url": "https://news.ycombinator.com/item?id=50767641",
+    "description": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.684098"
+  },
+  {
+    "title": "Open Source Volumetric Capture",
+    "url": "https://ritmps.github.io/chumps/",
+    "author": "bongoherbert",
+    "date": "2026-12-05",
+    "score": 163,
+    "comments": 2,
+    "id": 50764457,
+    "discussion_url": "https://news.ycombinator.com/item?id=50764457",
+    "description": "Open Source Volumetric Capture",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683499"
+  },
+  {
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "author": "shinryuu",
+    "date": "2026-12-05",
+    "score": 209,
+    "comments": 40,
+    "id": 50767519,
+    "discussion_url": "https://news.ycombinator.com/item?id=50767519",
+    "description": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683447"
+  },
+  {
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "author": "xhevahir",
+    "date": "2026-12-05",
+    "score": 216,
+    "comments": 138,
+    "id": 50769342,
+    "discussion_url": "https://news.ycombinator.com/item?id=50769342",
+    "description": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683104"
+  },
+  {
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+    "author": "abraham",
+    "date": "2026-12-05",
+    "score": 229,
+    "comments": 155,
+    "id": 50764602,
+    "discussion_url": "https://news.ycombinator.com/item?id=50764602",
+    "description": "Our next chapter: Thunderbird Technologies Corporation",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683776"
+  },
+  {
+    "title": "Plain Text Accounting",
+    "url": "https://plaintextaccounting.org/",
+    "author": "saikatsg",
+    "date": "2026-12-04",
+    "score": 190,
+    "comments": 71,
+    "id": 50756452,
+    "discussion_url": "https://news.ycombinator.com/item?id=50756452",
+    "description": "Plain Text Accounting",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.684065"
+  },
+  {
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+    "author": "gnabgib",
+    "date": "2026-12-05",
+    "score": 258,
+    "comments": 74,
+    "id": 50764364,
+    "discussion_url": "https://news.ycombinator.com/item?id=50764364",
+    "description": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683123"
+  },
+  {
+    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "url": "https://github.com/weavon/weavon",
+    "author": "deyvium",
+    "date": "2026-12-05",
+    "score": 324,
+    "comments": 143,
+    "id": 50762625,
+    "discussion_url": "https://news.ycombinator.com/item?id=50762625",
+    "description": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683280"
+  },
+  {
+    "title": "The spectrum between coding and vibe coding",
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+    "author": "dimonomid",
+    "date": "2026-12-05",
+    "score": 217,
+    "comments": 121,
+    "id": 50763084,
+    "discussion_url": "https://news.ycombinator.com/item?id=50763084",
+    "description": "The spectrum between coding and vibe coding",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683203"
+  },
+  {
+    "title": "Transferring human thoughts into Qwen",
+    "url": "https://ruxytrace.com/research/thought-transfer/",
+    "author": "pioborgelt",
+    "date": "2026-12-04",
+    "score": 251,
+    "comments": 129,
+    "id": 50745210,
+    "discussion_url": "https://news.ycombinator.com/item?id=50745210",
+    "description": "Transferring human thoughts into Qwen",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683910"
+  },
+  {
+    "title": "Wax: A User-Friendly Syntax for WebAssembly",
+    "url": "https://tarides.com/blog/2026-11-26-wax/",
+    "author": "theanonymousone",
+    "date": "2026-12-05",
+    "score": 205,
+    "comments": 50,
+    "id": 50761885,
+    "discussion_url": "https://news.ycombinator.com/item?id=50761885",
+    "description": "Wax: A User-Friendly Syntax for WebAssembly",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-12-06T00:08:01.683743"
+  }
+]

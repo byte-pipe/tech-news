@@ -1,0 +1,121 @@
+---
+title: The Internet Needs New Locks. Don't Let NSA Pick Them.
+url: https://soghoian.net/blog/internet-needs-new-locks/
+site_name: hackernews_api
+content_file: hackernews_api-the-internet-needs-new-locks-dont-let-nsa-pick-the
+fetched_at: '2026-12-11T01:24:41.416703'
+original_url: https://soghoian.net/blog/internet-needs-new-locks/
+author: charlieok
+date: '2026-12-10'
+published_date: '2026-12-09'
+description: AI is exposing cracks in the encryption that protects the internet. The replacements should be the strongest, openly vetted options available, not simply whatever NSA approves.
+tags:
+- hackernews
+- trending
+---
+
+AI has just exposed cracks in the encryption that protects the internet, and companies and governments everywhere now have to replace it. Upgrading will cost a fortune, and as AI speeds up codebreaking, it won't be the last time. Choosing the strongest options now can make future emergency replacements far less frequent. But the most influential advice on what to choose comes from NSA, an agency with a long history ofstaying quietabout weaknesses it knows about, and ofplanting its own. Its warnings come as hints, its current picks are often not the safest available, and it is now moving to keep the research behind them out of public view. Companies should look past NSA's list to the options independent cryptographers trust most.
+
+UpdatedDecember 9to include new detailsreported by The New York Times.
+
+## What NSA said, and what it didn't
+
+On December 2, 2026, theNSA advised an immediate transition to post-quantum cryptography, after AI companies briefed the U.S. government on weaknesses in deployed cryptography. On December 5, OpenAI and Anthropicconfirmedthat their researchers had found weaknesses in some of the cryptography that protects the internet. No US government agency has named which algorithms are vulnerable, only which ones are still safe. Press reports have started to fill in some of the gaps. According toThe New York Times, Anthropic researchers believe that it would cost hundreds of millions to billions of dollars to carry out the attack.
+
+NSA's list of approved algorithms only includes elliptic curves that are 384 bits or more, which cryptographers nowwidely readas a sign that 256-bit curves are broken or much weaker than we thought. Mozillasaysit understands there has been a substantial advance in codebreaking of at least one widely deployed public-key system, and names the most common 256-bit curve as weaker. Googleannouncedthat Chrome will stop trusting website encryption certificates that use that curve on March 15, 2027.
+
+The signs were there as far back as 2015. Researchers said then that NSA might have a faster way to work out the secret keys behind 256-bit elliptic-curve encryption, but without a smoking gun, few took the possibility seriously. Alfred Menezes, a veteran elliptic-curve cryptographer, nowspeculatesthat the signs fit an attack that would make the elliptic curves protecting most of today's web traffic and messaging trillions of times easier to break than they were designed to be.
+
+## Locking down the research will push it onto foreign AI
+
+The recent elliptic-curve findings won't be a one-off. They are an early sample of what AI-assisted research can do, and every new generation of models is more capable than the one before. NSA's response has been tolock the research down. At its request, Google, OpenAI and Anthropic havepaused AI-driven cryptography work, and the labs say they arewithholding their methodsand discovery timelines. NSA is also reportedly weighing rules that would require security clearances for cryptography research that uses frontier AI, give the agency a first look at significant codebreaking findings, and limit what commercial AI users can probe. Anthropic has sincebarred its customers, even vetted security professionals, from using its models to develop new or improved codebreaking methods.
+
+That may slow the frontier labs, but it won't stop the outside experts who relied on their tools. Cryptographers around the world are not going to shelve their research because NSA persuaded a handful of American companies to strip codebreaking features out of their products. AI has become a standard research tool, in cryptography as in every other field, and the best scientists will not go back to working without it. They will move to freely downloadable open-weight models, many of them Chinese, which tend to trail the frontier by months, not years. No US agency can stop researchers around the world from aiming those models at the same problems.
+
+That shift will harm national security in ways that Washington policymakers likely haven't considered. AI companies routinely use what people type into their chatbots and online services to train their next models. Mathematicians havealreadyraised concernsthat ideas they worked through in conversations with an AI company's chatbotmay have helped that companyclaim a major discovery of its own. Pushing the world's cryptographers, Americans included, onto those platforms would hand Chinese AI firms a steady supply of some of the most valuable expertise there is, which they could then use to make their models better at this kind of work. Researchers can limit that risk by downloading open-weight models and running them on their own computers, or by using American cloud companies that host the same Chinese models, so their work never reaches the firms that built them. But many will take the easier route of using the Chinese AI companies' services. For a policy meant to protect national security, that would be a self-inflicted wound.
+
+Allied governments also won't wait on Washington. Encryption protects their markets, power grids and armed forces just as much as America's. If the frontier labs shut out everyone without an NSA-granted clearance, including foreign agencies and independent researchers, those countries will presumably embraceopen-weight modelsinstead, whether Chinese, European or otherwise.
+
+## Choosing encryption is a bet on the future
+
+Many methods of encryption rest on two basic choices: which algorithm to use, and how large a key to use with it. Most algorithms come in a few key sizes. Choosing a larger key size makes the algorithm harder to attack, but it costs more in computation, bandwidth and battery, and sometimes requires more expensive hardware. On a busy web server or a cheap smart card, those costs add up.
+
+Few of these choices are made by the engineers building a product. They are made upstream: by standards organizations such as NIST and the IETF, which decide which algorithms and key sizes are allowed; by the designers of widely used protocols; and by the developers of encryption software libraries used by other developers to add pre-built encryption functionality to their software and hardware. These gatekeepers try to deliver a reasonable amount of security. They estimate how much work the best known attack would take, then add a safety margin for the even better attacks researchers are likely to find in the future. The goal is to require so much work that no computer that could ever be built would finish the job. For well-chosen encryption, a billion computers each making a billion guesses a second would need hundreds of times the age of the universe.
+
+It is a lot like designing a bridge. Engineers choose materials for the loads they expect, plus a safety margin. If the loads turn out heavier than anyone predicted, or the steel turns out weaker, the margin can vanish.
+
+Encryption fails in the same two ways. A new kind of computer can be built. For more than 30 years, it has been known that a large enough quantum computer would break most of today's public-key encryption; the only open question is when one will be built. Or cryptographers can find a shortcut: an attack far better than the best one previously known, which quietly shrinks the safety margin of every system built on that algorithm. The second kind of failure appears to be what happened here.
+
+## AI means encryption needs a bigger crumple zone
+
+AI-driven codebreaking may undermine the traditional way of choosing encryption. The gatekeepers have aimed for adequate security: enough margin to absorb the steady, predictable progress of codebreaking research, as each generation of attacks shaves a little more off an algorithm's strength. That worked when big mathematical breakthroughs arrived once a decade. If they start arriving every year or even every month, nobody can say which algorithm falls next.
+
+So the margin has to grow. Cars have crumple zones, deliberately engineered to absorb the force of a crash so the passengers survive. Encryption needs a far bigger one, for two reasons. It is insurance against breakthroughs no one can see coming. And replacing the cryptography the whole economy runs on is slow, costly and difficult. Building in the biggest margin possible now is far cheaper than scrambling to replace algorithms one at a time as each new AI model finds another weakness.
+
+Both reasons lead to the same conclusion: choose the most robust algorithms available, not merely adequate ones. That costs some speed today, with bigger keys and slower connection setup, but it buys protection that lasts longer and spares the global economy repeated, expensive migrations.
+
+History suggests the industry is slow to respond even when the cracks start to show. When cryptographers have suspected that NSA found a weakness, the entire technology ecosystem, from standards bodies and library maintainers to the companies shipping products, has usually kept using the suspect algorithms rather than moving to larger keys or abandoning them, because switching is expensive and there was never a smoking gun. That may be what happened with 256-bit curves after 2015.
+
+## After Snowden, the industry chose safer, bulk encryption
+
+Before Edward Snowden blew the whistle, internet companies simply weren't encrypting very much. Encryption was mostly reserved for logins and credit card numbers, partly because companies believed encrypting billions of connectionswould cost too much computing power. Google didn't even encrypt the traffic flowing between its own data centers, because it considered the fiber cables connecting its data centers to be safe. An NSA slide later published byThe Washington Postpointed to the spot where Google's encryption stopped, with a hand-drawn smiley face and the note that web encryption was "added and removed here!"
+
+In 2013, the Snowden disclosures showed NSA collecting data in bulk at enormous scale, including by tapping exactly those private fiber links. Googlesaid afterwardthat encrypting that traffic became a top priority, and much of the industry set out to encrypt everything. That required algorithms that deliver strong security at scale, which is why elliptic-curve cryptography, with its compact 256-bit keys, became so popular: it matches the security of older RSA encryption with much smaller keys and far less work. That made it practical to create a fresh key for every connection, so thata server key stolen later can't unlock traffic recorded earlier.
+
+Snowden alsochanged what kind of encryptionsecurity experts wanted. Out went complex, committee-designed technology: sprawling systems with many moving parts for an attacker to probe, and lots of configurable settings, some good, some bad and some very dangerous. Cryptographers call the dangerous ones footguns: features that make it easy to shoot yourself in the foot.
+
+In came opinionated encryption that ships in its most secure state and protects developers from their own mistakes. For example, many ciphers require the software to attach a fresh, never-repeated number to every message, a bit like the serial number on a check. If a programmer slips up and reuses one even once, an attacker canforge messages. Somenewer designsare built so that a repeat does little harm. A new generation of widely used tools, forVPNs,web browsing,messagingandfile encryption, now takes this opinionated approach, with few or no settings to get wrong.
+
+## NSA drops hints, and the market doesn't listen
+
+In 2005, NSA told government agencies and their defense contractors to adopt a new family of encryption,built on elliptic curves. Ten years later, in August 2015, itabruptly reversed course: companies that hadn't switched yet were told not to spend significant money doing so. Two cryptographers, Neal Koblitz and Alfred Menezes, wrote a whole paper,"A Riddle Wrapped in an Enigma", reading between the lines of NSA's announcement and cataloging the theories about what NSA knew. At the same time, NSA raised its minimum key sizes, retiring the 256-bit curves the rest of the industry was busy adopting.
+
+That was a warning, but one so oblique that almost nobody acted on it. Most companies and government agencies kept building on 256-bit curves for the next decade. They were included in many popular standards, includingthe one that secures web browsing, and because they offered high performance, they were usually the curves that got adopted. If the December advisory means what it appears to mean, they adopted what NSA was subtly signaling was weak.
+
+Part of the problem is the format. NSA issues its guidance as "use this," not "don't use that." NSA's standards list what is approved. It is left as an exercise for the reader to work out which widely used algorithms are missing from the list, including ones NIST still approves. That is no way to give the public clear advice. But part of the problem is also the audience. A warning buried in an approved list only reaches people who are looking for one.
+
+The format is likely deliberate, and a symptom of NSA's conflicting missions: it is charged both with protecting American communications and with breaking into everyone else's. NSA's defensive cybersecurity job is to protect classified systems, which are run by agencies and defense contractors subject to its rules. An approved list is all those organizations need. Everyone else in the world, the targets of NSA's offensive mission included, gets no clear warning that would push them to upgrade.
+
+## NSA has sabotaged an encryption standard before
+
+NSA has done worse than send quiet signals. It has actively undermined the security of a public standard, and that weakened standard spread widely through products used by American businesses and government agencies. We still don't know whom NSA meant to target. The case is the confusingly named Dual_EC_DRBG, an NSA-designed random number generator that NIST approved as a standard in 2006.
+
+Microsoft researchersflagged the possible backdoorin 2007, but didn't have a smoking gun proving it. Then, in 2013, aNew York Times/ProPublica reportquoted leaked NSA memos indicating that the agency had engineered the weakness and pushed the standard through.
+
+NSA got NIST to publish a standard with a backdoor. Even before that, it hadstruck a $10 million deal with RSAto make Dual_EC the default in its widely used encryption library, which other companies built into their own products. (Yes, that RSA: the company whose name is still on the security industry's biggest annual conference.) RSAdeniedknowingly weakening its products, though not the payment itself.
+
+Then there's Juniper, a big maker of corporate firewalls and VPNs. In 2008 it added Dual_EC to its products,reportedly because the Pentagon, NSA's parent agency and a major customer, insisted on it. Juniper latertold a researcheronly that it had added Dual_EC to meet a "customer requirement," and in 2020 admitted to Congress that it had never looked into why. Juniper didn't use the value published in the NIST standard, the one suspected of hiding NSA's backdoor; it swapped in a value of its own. Juniper hasnever explainedwhere that value came from. In 2012, according tothe academic analysis, hackers working for the Chinese government, investigatorsreportedly concluded, broke into Juniper's corporate systems and swapped a value of their own into the software Juniper distributed to customers, letting those hackers decrypt VPN traffic going over the internet. In effect, the US government helpfully got the backdoor installed, and China changed the locks.
+
+Nor is there any sign that NSA has stopped. After Snowden, a panel appointed by President Obamarecommendedthat the government never subvert or weaken commercial technology or encryption standards, but the White House never publicly adopted that advice. Instead, according to former officials who spoke toReuters, NSA wrote new internal rules for seeking backdoors, and a former senior NSA official said the effort continues because that kind of access is seen as too valuable to give up.
+
+When reporters working from Snowden's leaked files exposed NSA's manipulation of NIST to push a sabotaged standard, NIST's standing among cryptographers took a heavy blow, and NISTbrought in outside expertsto review how it writes encryption standards. NSA, by contrast, has never publicly explained what it did, or owned up to the serious damage it caused to American cybersecurity along the way. When Congressinvestigatedin 2018, NSA said it had written a "lessons learned" report about Dual_EC and the Juniper incident. It never turned the report over, and later said itcouldn't find it.
+
+A backdoor doesn't care who it was built for. This is why many cryptographers have long treated NSA as a skilled adversary rather than a neutral adviser: when it touches public standards, it has acted as a saboteur, deliberately breaking the protections everyone else relies on. Whether NSA is quietly sitting on flaws it already knows about or on flaws it planted itself, no one should rely on its recommendations alone.
+
+## NSA's quantum-resistant encryption pick is fast, but not the safest bet
+
+For the new, quantum-resistant way of setting up encrypted connections, NSA recommends an algorithm called ML-KEM, designed by a mostly European team of academic and industry cryptographers and standardized by NIST in 2024. On paper, that guidance covers only systems that store classified data. In practice it carries far more weight. Amid the scramble over AI-discovered flaws, NSA is one of the few bodies known to have been briefed on what the AI companies actually found, so its list looks like the only informed one, and vendors will adopt it. That would be a mistake. NSA now controls what the world gets to know about the AI companies' discoveries, and presumably about whatever its own codebreakers have found over the decades. Holding the most information does not make it a trustworthy guide, and an agency that has sat on what it knows before has not earned the right to be followed without question in a moment of panic.
+
+Some cryptographersdon't like NSA's choice. ML-KEM is fast and compact because its math follows a neat, repeating pattern, and codebreakers hunt for patterns. In late November, Anthropic researcherspublished new quantum attacksaimed at this kind of patterned math. They don't work against ML-KEM as deployed, but as a saying inside NSAgoes, attacks always get better; they never get worse.
+
+The more conservative alternative, FrodoKEM, developed mainly at Microsoft Research with academic collaborators, avoids that pattern. Germany's and France's national cybersecurity agenciesboth recommend itfor data that has to stay secret for a long time, and Germany's agency started the effort that made it aninternational standardin 2026, alongside ML-KEM. The main costs are size and speed: its keys are about 14 times larger, and it is somewhat slower, which adds some overhead to every secure connection. Those costs are worth paying as insurance against a second forced migration. In many settings, the extra size and time go unnoticed: encrypting backups and stored files, linking offices over a VPN, or protecting secrets that must stay safe for decades all involve setting up relatively few connections.
+
+The bigger obstacle today is support. No major web browser supports FrodoKEM, and only a handful of encryption libraries include it. That is a reason to start pushing for it now. Governments buying technology in bulk, and the companies that set the defaults in browsers and libraries, can make it routine well before the next forced migration.
+
+## Signatures: NSA skips the safest option
+
+Digital signatures prove that software updates, firmware and websites are genuine. NSA's main post-quantum pick, ML-DSA, designed by largely the same European-led team as ML-KEM, is built on the same structured math as ML-KEM and shares its risk.
+
+The safest option, SLH-DSA, designed by an international team of cryptographers, is built only from hash functions, the most thoroughly studied tools in cryptography. If the hash function holds, so does the signature. Its signatures are bigger and slower, but for signing software updates that hardly matters. NIST approved both in 2024, but NSA, which decides which of NIST's options the government's most sensitive systems must use, left SLH-DSA off its list.
+
+For software and firmware, NSA instead allows two older hash-based schemes, LMS and XMSS. Both are textbook footguns: the signer must never reuse an internal counter. A restored backup, a cloned server or a badly timed crash can do exactly that, and an attacker can then forge signatures. Cryptographers havewarned about this for years. SLH-DSA exists so thatnobody has to manage it.
+
+## Europe can set its own course
+
+Europe is in the middle of a broad push to depend less on American technology, from cloud computing, communications and payments to AI. Encryption belongs on that list. European officials and commentators often talk as if the continent has already lost the AI race for good, but in cryptography, Europe has a great story to tell. Much of the encryption the world runs on was invented by European experts. AES, the cipher that protects most of the world's stored and transmitted data, came from two Belgian cryptographers, and the hash function SHA-3 from a Belgian-Italian team; both won open NIST competitions. In the post-quantum contest the pattern held: ML-KEM, ML-DSA and SLH-DSA all came from teams based largely at European universities and companies, and two other NIST picks, Falcon and HQC, came from mostly French teams.
+
+When an algorithm comes out of a university or research lab and is picked apart in public, the designers' nationality matters far less than who decides which ones to trust. ML-KEM, for example, was designed mostly by Europeans, but that doesn't make it the safest choice. Algorithms built inside an intelligence agency are a different matter: there, who designed them, and why, can matter a great deal, as Dual_EC showed. What counts is that Europe also has capable defensive cybersecurity agencies that test and certify encryption, and they are already making their own calls. Germany's BSI, France's ANSSI and the Netherlands' NLNCSA have backed FrodoKEM as the conservative choice, and BSI started the effort to make it an international standard. Rather than decoding NSA's hints or adopting its picks wholesale in the rush that followed the recent AI discoveries, European governments and companies can publish their own list, with a bigger margin than NSA's, and much of the world is likely to follow.
+
+## Build the crumple zone now
+
+AI will keep finding cracks, so what replaces today's encryption matters, and that choice is harder than it should be. There is still no clear official account of what is actually broken, because NSA is keeping what it knows to itself. Its record of sabotage, and its habit of signaling through hints and lists rather than plain warnings, leave even experts guessing whether its advice is meant to protect them and what it is leaving unsaid. With no clearer answers coming, the safest course is to build in the biggest crumple zone we can, choosing the strongest, openly vetted options now rather than uncritically following NSA's list. That means fewer emergencies later, and less dependence on an agency whose guidance can't be taken at face value.

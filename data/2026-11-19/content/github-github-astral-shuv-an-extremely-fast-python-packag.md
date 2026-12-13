@@ -1,0 +1,570 @@
+---
+title: 'GitHub - astral-sh/uv: An extremely fast Python package and project manager, written in Rust. · GitHub'
+url: https://github.com/astral-sh/uv
+site_name: github
+content_file: github-github-astral-shuv-an-extremely-fast-python-packag
+fetched_at: '2026-11-19T00:41:44.869531'
+original_url: https://github.com/astral-sh/uv
+author: astral-sh
+description: An extremely fast Python package and project manager, written in Rust. - astral-sh/uv
+---
+
+main
+Branches
+Tags
+Go to file
+Code
+Open more actions menu
+
+## Latest commit
+
+ 
+
+## History
+
+11,408 Commits
+11,408 Commits
+
+## Folders and files
+
+Name
+Name
+Last commit message
+Last commit date
+.cargo
+.cargo
+ 
+ 
+.codex/
+skills/
+load-github-action-thread
+.codex/
+skills/
+load-github-action-thread
+ 
+ 
+.config
+.config
+ 
+ 
+.github
+.github
+ 
+ 
+agents
+agents
+ 
+ 
+assets
+assets
+ 
+ 
+changelogs
+changelogs
+ 
+ 
+crates
+crates
+ 
+ 
+docs
+docs
+ 
+ 
+python
+python
+ 
+ 
+scripts
+scripts
+ 
+ 
+test
+test
+ 
+ 
+.editorconfig
+.editorconfig
+ 
+ 
+.gitattributes
+.gitattributes
+ 
+ 
+.gitignore
+.gitignore
+ 
+ 
+.ignore
+.ignore
+ 
+ 
+.prettierignore
+.prettierignore
+ 
+ 
+.prettierrc
+.prettierrc
+ 
+ 
+.python-versions
+.python-versions
+ 
+ 
+AGENTS.md
+AGENTS.md
+ 
+ 
+BENCHMARKS.md
+BENCHMARKS.md
+ 
+ 
+CHANGELOG.md
+CHANGELOG.md
+ 
+ 
+CONTRIBUTING.md
+CONTRIBUTING.md
+ 
+ 
+Cargo.lock
+Cargo.lock
+ 
+ 
+Cargo.toml
+Cargo.toml
+ 
+ 
+Dockerfile
+Dockerfile
+ 
+ 
+LICENSE-APACHE
+LICENSE-APACHE
+ 
+ 
+LICENSE-MIT
+LICENSE-MIT
+ 
+ 
+README.md
+README.md
+ 
+ 
+SECURITY.md
+SECURITY.md
+ 
+ 
+STYLE.md
+STYLE.md
+ 
+ 
+_typos.toml
+_typos.toml
+ 
+ 
+clippy.toml
+clippy.toml
+ 
+ 
+dist-workspace.toml
+dist-workspace.toml
+ 
+ 
+hawk.toml
+hawk.toml
+ 
+ 
+mkdocs.yml
+mkdocs.yml
+ 
+ 
+pyproject.toml
+pyproject.toml
+ 
+ 
+ruff.toml
+ruff.toml
+ 
+ 
+rust-toolchain.toml
+rust-toolchain.toml
+ 
+ 
+rustfmt.toml
+rustfmt.toml
+ 
+ 
+uv.lock
+uv.lock
+ 
+ 
+uv.schema.json
+uv.schema.json
+ 
+ 
+View all files
+
+## Repository files navigation
+
+# uv
+
+An extremely fast Python package and project manager, written in Rust.
+
+InstallingTrio's dependencies with a warm cache.
+
+## Highlights
+
+* A single tool to replacepip,pip-tools,pipx,poetry,pyenv,twine,virtualenv, and
+more.
+* 10-100x fasterthanpip.
+* Providescomprehensive project management, with auniversal lockfile.
+* Runs scripts, with support forinline dependency metadata.
+* Installs and managesPython versions.
+* Runs and installstools published as Python packages.
+* Includes apip-compatible interfacefor a performance boost with a familiar
+CLI.
+* Supports Cargo-styleworkspacesfor
+scalable projects.
+* Disk-space efficient, with aglobal cachefor
+dependency deduplication.
+* Installable without Rust or Python viacurlorpip.
+* Supports macOS, Linux, and Windows.
+
+uv is backed byAstral, the creators ofRuffandty.
+
+## Installation
+
+Install uv with our standalone installers:
+
+#
+ On macOS and Linux.
+
+curl -LsSf https://astral.sh/uv/install.sh 
+|
+ sh
+
+#
+ On Windows.
+
+powershell -ExecutionPolicy ByPass -c 
+"
+irm https://astral.sh/uv/install.ps1 | iex
+"
+
+Or, fromPyPI:
+
+#
+ With pip.
+
+pip install uv
+
+#
+ Or pipx.
+
+pipx install uv
+
+If installed via the standalone installer, uv can update itself to the latest version:
+
+uv self update
+
+See theinstallation documentationfor
+details and alternative installation methods.
+
+## Documentation
+
+uv's documentation is available atdocs.astral.sh/uv.
+
+Additionally, the command line reference documentation can be viewed withuv help.
+
+## Features
+
+### Projects
+
+uv manages project dependencies and environments, with support for lockfiles, workspaces, and more,
+similar toryeorpoetry:
+
+$ 
+uv init example
+
+Initialized project `example` at `/home/user/example`
+
+$ 
+cd
+ example
+
+$ 
+uv add ruff
+
+Creating virtual environment at: .venv
+
+Resolved 2 packages in 170ms
+
+ Built example @ file:///home/user/example
+
+Prepared 2 packages in 627ms
+
+Installed 2 packages in 1ms
+
+ + example==0.1.0 (from file:///home/user/example)
+
+ + ruff==0.5.0
+
+$ 
+uv run ruff check
+
+All checks passed!
+
+$ 
+uv lock
+
+Resolved 2 packages in 0.33ms
+
+$ 
+uv sync
+
+Resolved 2 packages in 0.70ms
+
+Checked 1 package in 0.02ms
+
+See theproject documentationto get started.
+
+uv also supports building and publishing projects, even if they're not managed with uv. See thepublish guideto learn more.
+
+### Scripts
+
+uv manages dependencies and environments for single-file scripts.
+
+Create a new script and add inline metadata declaring its dependencies:
+
+$ 
+echo
+ 
+'
+import requests; print(requests.get("https://astral.sh"))
+'
+ 
+>
+ example.py
+
+$ 
+uv add --script example.py requests
+
+Updated `example.py`
+
+Then, run the script in an isolated virtual environment:
+
+$ 
+uv run example.py
+
+Reading inline script metadata from: example.py
+
+Installed 5 packages in 12ms
+
+<Response [200]>
+
+See thescripts documentationto get started.
+
+### Tools
+
+uv executes and installs command-line tools provided by Python packages, similar topipx.
+
+Run a tool in an ephemeral environment usinguvx(an alias foruv tool run):
+
+$ 
+uvx pycowsay 
+'
+hello world!
+'
+
+Resolved 1 package in 167ms
+
+Installed 1 package in 9ms
+
+ + pycowsay==0.0.0.2
+
+ """
+
+ ------------
+
+< hello world! >
+
+ ------------
+
+ \ ^__^
+
+ \ (oo)\_______
+
+ (__)\ )\/\
+
+ ||----w |
+
+ || ||
+
+Install a tool withuv tool install:
+
+$ 
+uv tool install ruff
+
+Resolved 1 package in 6ms
+
+Installed 1 package in 2ms
+
+ + ruff==0.5.0
+
+Installed 1 executable: ruff
+
+$ 
+ruff --version
+
+ruff 0.5.0
+
+See thetools documentationto get started.
+
+### Python versions
+
+uv installs Python and allows quickly switching between versions.
+
+Install multiple Python versions:
+
+$ 
+uv python install 3.12 3.13 3.14
+
+Installed 3 versions in 972ms
+
+ + cpython-3.12.12-macos-aarch64-none (python3.12)
+
+ + cpython-3.13.9-macos-aarch64-none (python3.13)
+
+ + cpython-3.14.0-macos-aarch64-none (python3.14)
+
+Download Python versions as needed:
+
+$ 
+uv venv --python 3.12.0
+
+Using Python 3.12.0
+
+Creating virtual environment at: .venv
+
+Activate with: source .venv/bin/activate
+
+$ 
+uv run --python pypy@3.8 -- python --version
+
+Python 3.8.16 (a9dbdca6fc3286b0addd2240f11d97d8e8de187a, Dec 29 2022, 11:45:30)
+
+[PyPy 7.3.11 with GCC Apple LLVM 13.1.6 (clang-1316.0.21.2.5)] on darwin
+
+Type "help", "copyright", "credits" or "license" for more information.
+
+>>>>
+
+Use a specific Python version in the current directory:
+
+$ 
+uv python pin 3.11
+
+Pinned `.python-version` to `3.11`
+
+See thePython installation documentationto get
+started.
+
+### The pip interface
+
+uv provides a drop-in replacement for commonpip,pip-tools, andvirtualenvcommands.
+
+uv extends their interfaces with advanced features, such as dependency version overrides,
+platform-independent resolutions, reproducible resolutions, alternative resolution strategies, and
+more.
+
+Migrate to uv without changing your existing workflows — and experience a 10-100x speedup — with theuv pipinterface.
+
+Compile requirements into a platform-independent requirements file:
+
+$ 
+uv pip compile requirements.in \
+
+ --universal \
+
+ --output-file requirements.txt
+
+Resolved 43 packages in 12ms
+
+Create a virtual environment:
+
+$ 
+uv venv
+
+Using Python 3.12.3
+
+Creating virtual environment at: .venv
+
+Activate with: source .venv/bin/activate
+
+Install the locked requirements:
+
+$ 
+uv pip sync requirements.txt
+
+Resolved 43 packages in 11ms
+
+Installed 43 packages in 208ms
+
+ + babel==2.15.0
+
+ + black==24.4.2
+
+ + certifi==2024.7.4
+
+ ...
+
+See thepip interface documentationto get started.
+
+## Contributing
+
+We are passionate about supporting contributors of all levels of experience and would love to see
+you get involved in the project. See thecontributing guideto get
+started.
+
+## FAQ
+
+#### How do you pronounce uv?
+
+It's pronounced as "you - vee" (/juː viː/)
+
+#### How should I stylize uv?
+
+Just "uv", please. See thestyle guidefor details.
+
+#### What platforms does uv support?
+
+See uv'splatform supportdocument.
+
+#### Is uv ready for production?
+
+Yes, uv is stable and widely used in production. See uv'sversioning policydocument for details.
+
+## Acknowledgements
+
+uv's dependency resolver usesPubGrubunder the hood. We're
+grateful to the PubGrub maintainers, especiallyJacob Finkelman, for
+their support.
+
+uv's Git implementation is based onCargo.
+
+Some of uv's optimizations are inspired by the great work we've seen inpnpm,Orogene, andBun. We've also
+learned a lot from Nathaniel J. Smith'sPosyand adapted itstrampolinefor Windows support.
+
+## License
+
+uv is licensed under either of
+
+* Apache License, Version 2.0, (LICENSE-APACHEorhttps://www.apache.org/licenses/LICENSE-2.0)
+* MIT license (LICENSE-MITorhttps://opensource.org/licenses/MIT)
+
+at your option.
+
+Unless you explicitly state otherwise, any contribution intentionally submitted for inclusion in uv
+by you, as defined in the Apache-2.0 license, shall be dually licensed as above, without any
+additional terms or conditions.

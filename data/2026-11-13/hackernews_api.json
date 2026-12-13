@@ -1,0 +1,512 @@
+[
+  {
+    "title": "\"Humble Bundle just killed most of their security through vibecoding\"",
+    "url": "https://forums.spacebattles.com/threads/humble-bundle-just-completely-killed-most-of-their-security-through-vibecoding.1346295/",
+    "author": "rdmuser",
+    "date": "2026-11-12",
+    "score": 332,
+    "comments": 205,
+    "id": 50463899,
+    "discussion_url": "https://news.ycombinator.com/item?id=50463899",
+    "description": "\"Humble Bundle just killed most of their security through vibecoding\"",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.759022"
+  },
+  {
+    "title": "93% of paint splatters are valid Perl programs (2019)",
+    "url": "https://www.mcmillen.dev/sigbovik/",
+    "author": "zenincognito",
+    "date": "2026-11-12",
+    "score": 555,
+    "comments": 76,
+    "id": 50459745,
+    "discussion_url": "https://news.ycombinator.com/item?id=50459745",
+    "description": "93% of paint splatters are valid Perl programs (2019)",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758991"
+  },
+  {
+    "title": "A general purpose Apple Silicon layer for x86-64 PCs",
+    "url": "https://github.com/tylertms/Stela",
+    "author": "iceboundrock",
+    "date": "2026-11-12",
+    "score": 133,
+    "comments": 56,
+    "id": 50460154,
+    "discussion_url": "https://news.ycombinator.com/item?id=50460154",
+    "description": "A general purpose Apple Silicon layer for x86-64 PCs",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.759149"
+  },
+  {
+    "title": "A live tree of systemd jobs on the boot console",
+    "url": "https://codeberg.org/wvhulle/bootvine",
+    "author": "orhunp_",
+    "date": "2026-11-10",
+    "score": 306,
+    "comments": 116,
+    "id": 50425017,
+    "discussion_url": "https://news.ycombinator.com/item?id=50425017",
+    "description": "A live tree of systemd jobs on the boot console",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758215"
+  },
+  {
+    "title": "AWS emulator",
+    "url": "https://github.com/aws/aws-emulator",
+    "author": "super_linear",
+    "date": "2026-11-12",
+    "score": 951,
+    "comments": 261,
+    "id": 50456631,
+    "discussion_url": "https://news.ycombinator.com/item?id=50456631",
+    "description": "AWS emulator",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758942"
+  },
+  {
+    "title": "Abandoned Quake 4 expansion finished by modders and now playable",
+    "url": "https://www.moddb.com/mods/openq4/downloads/openq4-0141-windows-x64",
+    "author": "klaussilveira",
+    "date": "2026-11-13",
+    "score": 168,
+    "comments": 60,
+    "id": 50467618,
+    "discussion_url": "https://news.ycombinator.com/item?id=50467618",
+    "description": "Abandoned Quake 4 expansion finished by modders and now playable",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758493"
+  },
+  {
+    "title": "Anthropic IPO",
+    "url": "https://ipo.anthropic.com/us/",
+    "author": "josephljohnston",
+    "date": "2026-11-12",
+    "score": 667,
+    "comments": 675,
+    "id": 50465829,
+    "discussion_url": "https://news.ycombinator.com/item?id=50465829",
+    "description": "Anthropic IPO",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758612"
+  },
+  {
+    "title": "Critical RCE Vulnerability in Apache HTTP Server",
+    "url": "https://www.wiz.io/blog/cve-2026-119618-rce-apache-http-server-vulnerability",
+    "author": "soheilpro",
+    "date": "2026-11-12",
+    "score": 341,
+    "comments": 185,
+    "id": 50462177,
+    "discussion_url": "https://news.ycombinator.com/item?id=50462177",
+    "description": "Critical RCE Vulnerability in Apache HTTP Server",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758386"
+  },
+  {
+    "title": "Emacs in the Age of Magic",
+    "url": "https://commandlinesystems.com/magic.txt",
+    "author": "ggcr",
+    "date": "2026-11-12",
+    "score": 299,
+    "comments": 148,
+    "id": 50458208,
+    "discussion_url": "https://news.ycombinator.com/item?id=50458208",
+    "description": "Emacs in the Age of Magic",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758958"
+  },
+  {
+    "title": "Faster Retrieval for Better, More Efficient RAG",
+    "url": "https://machinelearning.apple.com/research/faster-retrieval",
+    "author": "zerop",
+    "date": "2026-11-12",
+    "score": 228,
+    "comments": 38,
+    "id": 50455633,
+    "discussion_url": "https://news.ycombinator.com/item?id=50455633",
+    "description": "Faster Retrieval for Better, More Efficient RAG",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.759117"
+  },
+  {
+    "title": "Gemini 4 Hydrogen",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+    "author": "dvaplima",
+    "date": "2026-11-13",
+    "score": 193,
+    "comments": 120,
+    "id": 50471431,
+    "discussion_url": "https://news.ycombinator.com/item?id=50471431",
+    "description": "Gemini 4 Hydrogen",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758349"
+  },
+  {
+    "title": "I gave an agent a lakehouse and control of my garden",
+    "url": "https://jatorre.github.io/garden/",
+    "author": "jatorre",
+    "date": "2026-11-09",
+    "score": 127,
+    "comments": 63,
+    "id": 50415162,
+    "discussion_url": "https://news.ycombinator.com/item?id=50415162",
+    "description": "I gave an agent a lakehouse and control of my garden",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758925"
+  },
+  {
+    "title": "I'm Working on a FOSS Linux Pinbal Simulation Engine",
+    "url": "https://www.getlazarus.org/forums/topic/17/",
+    "author": "sysrpl",
+    "date": "2026-11-12",
+    "score": 111,
+    "comments": 36,
+    "id": 50463540,
+    "discussion_url": "https://news.ycombinator.com/item?id=50463540",
+    "description": "I'm Working on a FOSS Linux Pinbal Simulation Engine",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758829"
+  },
+  {
+    "title": "I'm making LLMs work on small and old devices",
+    "url": "https://github.com/hyperionaidev/smolmaxxing/",
+    "author": "mrashad74",
+    "date": "2026-11-13",
+    "score": 138,
+    "comments": 57,
+    "id": 50468888,
+    "discussion_url": "https://news.ycombinator.com/item?id=50468888",
+    "description": "I'm making LLMs work on small and old devices",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758510"
+  },
+  {
+    "title": "Jensen Huang resigns",
+    "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
+    "author": "lldb",
+    "date": "2026-11-13",
+    "score": 1876,
+    "comments": 1903,
+    "id": 50467087,
+    "discussion_url": "https://news.ycombinator.com/item?id=50467087",
+    "description": "Jensen Huang resigns",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758178"
+  },
+  {
+    "title": "Libreagi – Save OSS Models",
+    "url": "https://libreagi.com/",
+    "author": "satuke",
+    "date": "2026-11-13",
+    "score": 84,
+    "comments": 17,
+    "id": 50467439,
+    "discussion_url": "https://news.ycombinator.com/item?id=50467439",
+    "description": "Libreagi – Save OSS Models",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758459"
+  },
+  {
+    "title": "Lock Your GitHub Actions",
+    "url": "https://hugovk.dev/blog/2026/lock-github-actions/",
+    "author": "gslin",
+    "date": "2026-11-12",
+    "score": 321,
+    "comments": 63,
+    "id": 50459485,
+    "discussion_url": "https://news.ycombinator.com/item?id=50459485",
+    "description": "Lock Your GitHub Actions",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758877"
+  },
+  {
+    "title": "Making a €40 USB-C hub work as a Nintendo Switch 2 dock",
+    "url": "http://blog.nozomi.space/posts/sw2_dock/",
+    "author": "mkopec",
+    "date": "2026-11-10",
+    "score": 127,
+    "comments": 47,
+    "id": 50431971,
+    "discussion_url": "https://news.ycombinator.com/item?id=50431971",
+    "description": "Making a €40 USB-C hub work as a Nintendo Switch 2 dock",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758697"
+  },
+  {
+    "title": "Nintendo Takes Down Emulators and Firmware in Massive GitHub DMCA Sweep",
+    "url": "https://www.ign.com/articles/nintendo-takes-down-switch-emulators-and-mod-chip-firmware-in-massive-github-dmca-sweep",
+    "author": "CharlesW",
+    "date": "2026-11-13",
+    "score": 135,
+    "comments": 81,
+    "id": 50469994,
+    "discussion_url": "https://news.ycombinator.com/item?id=50469994",
+    "description": "Nintendo Takes Down Emulators and Firmware in Massive GitHub DMCA Sweep",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758475"
+  },
+  {
+    "title": "Our software engineering interviews are changing a little",
+    "url": "https://blog.janestreet.com/software-engineering-interviews-are-changing-a-little/",
+    "author": "maitland",
+    "date": "2026-11-13",
+    "score": 99,
+    "comments": 93,
+    "id": 50467297,
+    "discussion_url": "https://news.ycombinator.com/item?id=50467297",
+    "description": "Our software engineering interviews are changing a little",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758441"
+  },
+  {
+    "title": "Outlook is down, and so is Microsoft's status page",
+    "url": "https://gvwire.com/2026/11/12/microsoft-outlook-down-for-thousands-of-users-downdetector-shows/",
+    "author": "dkpk",
+    "date": "2026-11-13",
+    "score": 88,
+    "comments": 20,
+    "id": 50471731,
+    "discussion_url": "https://news.ycombinator.com/item?id=50471731",
+    "description": "Outlook is down, and so is Microsoft's status page",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758407"
+  },
+  {
+    "title": "Researchers discover rare star system that emits radio signals every 8 minutes",
+    "url": "https://www.curtin.edu.au/news/media-release/researchers-discover-rare-star-system-that-emits-radio-signals-every-eight-minutes/",
+    "author": "giuliomagnifico",
+    "date": "2026-11-12",
+    "score": 91,
+    "comments": 50,
+    "id": 50465453,
+    "discussion_url": "https://news.ycombinator.com/item?id=50465453",
+    "description": "Researchers discover rare star system that emits radio signals every 8 minutes",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758314"
+  },
+  {
+    "title": "Rust 1.100.0",
+    "url": "https://github.com/rust-lang/rust/releases/tag/1.100.0",
+    "author": "thesuperbigfrog",
+    "date": "2026-11-13",
+    "score": 113,
+    "comments": 17,
+    "id": 50471793,
+    "discussion_url": "https://news.ycombinator.com/item?id=50471793",
+    "description": "Rust 1.100.0",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758332"
+  },
+  {
+    "title": "Show HN: Aircad – Professional drafting and 3D modeling in the browser",
+    "url": "https://aircad.com",
+    "author": "peetle",
+    "date": "2026-11-11",
+    "score": 81,
+    "comments": 38,
+    "id": 50441350,
+    "discussion_url": "https://news.ycombinator.com/item?id=50441350",
+    "description": "Show HN: Aircad – Professional drafting and 3D modeling in the browser",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.759086"
+  },
+  {
+    "title": "Socratic Tutor",
+    "url": "https://github.com/janestreet/agent_skills/blob/master/socratic-tutor/SKILL.md",
+    "author": "tosh",
+    "date": "2026-11-10",
+    "score": 583,
+    "comments": 135,
+    "id": 50438261,
+    "discussion_url": "https://news.ycombinator.com/item?id=50438261",
+    "description": "Socratic Tutor",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758646"
+  },
+  {
+    "title": "Talking Zen 6 with Mike Clark at AMD In-Depth",
+    "url": "https://chipsandcheese.com/p/talking-zen-6-with-mike-clark-at",
+    "author": "dverlaeckt80",
+    "date": "2026-11-13",
+    "score": 126,
+    "comments": 1,
+    "id": 50467460,
+    "discussion_url": "https://news.ycombinator.com/item?id=50467460",
+    "description": "Talking Zen 6 with Mike Clark at AMD In-Depth",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758579"
+  },
+  {
+    "title": "The Utah Teapot",
+    "url": "https://graphics.cs.utah.edu/teapot/",
+    "author": "cobbal",
+    "date": "2026-11-12",
+    "score": 184,
+    "comments": 44,
+    "id": 50457618,
+    "discussion_url": "https://news.ycombinator.com/item?id=50457618",
+    "description": "The Utah Teapot",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.759071"
+  },
+  {
+    "title": "Tim Peters has died",
+    "url": "https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028",
+    "author": "ayhanfuat",
+    "date": "2026-11-11",
+    "score": 1379,
+    "comments": 175,
+    "id": 50450488,
+    "discussion_url": "https://news.ycombinator.com/item?id=50450488",
+    "description": "Tim Peters has died",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758845"
+  },
+  {
+    "title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+    "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+    "author": "herpderperator",
+    "date": "2026-11-12",
+    "score": 647,
+    "comments": 673,
+    "id": 50458900,
+    "discussion_url": "https://news.ycombinator.com/item?id=50458900",
+    "description": "United Airlines bans AI agents from booking flights on behalf of travelers",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758893"
+  },
+  {
+    "title": "Why Writing Correct Software Is Hard",
+    "url": "https://pron.github.io/posts/correctness-and-complexity",
+    "author": "AriFordsham",
+    "date": "2026-11-12",
+    "score": 298,
+    "comments": 129,
+    "id": 50465352,
+    "discussion_url": "https://news.ycombinator.com/item?id=50465352",
+    "description": "Why Writing Correct Software Is Hard",
+    "tags": [
+      "hackernews",
+      "trending"
+    ],
+    "site_name": "hackernews_api",
+    "fetched_at": "2026-11-13T06:00:18.758544"
+  }
+]

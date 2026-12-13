@@ -1,0 +1,220 @@
+---
+title: 'AI is coming for Santa’s job. How much is a human ho-ho-ho really worth? : Planet Money : NPR'
+url: https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth
+site_name: newsfeed
+content_file: newsfeed-ai-is-coming-for-santas-job-how-much-is-a-human-ho
+fetched_at: '2026-12-02T08:50:29.879652'
+original_url: https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth
+date: '2026-12-01'
+description: '"Elf Annie" built a business selling live phone calls with Santa. Now she''s facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?'
+tags:
+- npr
+---
+
+AI is coming for Santa’s job. How much is a human ho-ho-ho really worth? : Planet Money
+ 
+"Elf Annie" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?
+
+ 
+ NPR
+ 
+ 
+
+### Planet Money
+
+LISTEN & FOLLOW
+ 
+
+* NPR App
+* Apple Podcasts
+* Spotify
+* YouTube
+* Amazon Music
+* iHeart Radio
+* RSS link
+
+### Planet Money
+
+# AI is coming for Santa's job. How much is a human ho-ho-ho really worth?
+
+December 1, 2026
+6:30 AM ET
+
+Greg Rosalsky
+
+A human Santahide caption
+
+toggle caption
+
+i
+
+This first appeared in the Planet Money newsletter.You can sign up here.
+
+ 
+ 
+
+It's not every day you get an email from someone calling themselves "Elf Annie."
+
+ 
+
+I smiled as I pictured the message typed by nimble hands. But this elf's message was less than jolly. As I read on, I realized that her story put a Christmas twist on one of the central economic anxieties of our time.
+
+ 
+
+" I'm watching the Santa landscape, and I am seeing a ton of AI Santas out there," Elf Annie says.
+
+ 
+
+Elf Annie's legal name is Anne Gaskell. She's based in Sioux City, Iowa, not the North Pole. She founded and runsSanta Speaking Live, a company that sells live phone calls with human Santas. The problem? A bunch of competitors are now selling cheaper calls with AI Santa.
+
+As an entrepreneur, Elf Annie thinks AI Santa could roast her small business like a chestnut over an open fire. But as a mother of five, she is more concerned about what happens when a kid picks up the phone and a soulless AI chatbot cosplays as Santa Claus.
+
+ 
+
+It gives kids a whole new, much weirder reason to ask an age-old question: Is Santa real?
+
+ 
+
+The ironic thing is, back when the internet was taking America by storm, Elf Annie was the one shaking up the market for Santa.
+
+ 
+
+But now there's a new Santa coming to town. And he's powered by AI.
+
+ 
+
+Today in thePlanet Moneynewsletter: the Ghost of Christmas Future pays Elf Annie a visit. It shows her a world where AI can do the work her human Santas get paid to do. Like many other workers these days, her dial-up Santas confront the Scrooge of automation and hope that their human ho-ho-hos prevail.
+
+ 
+
+For Elf Annie, the economic question is this: If AI Santa can call a kid for a fraction of the price, how much more will parents pay for a human to play Santa?
+
+ 
+
+### How Elf Annie took Santa online
+
+ 
+
+Back in the early 2000s, Gaskell was a stay-at-home mom looking for a way to support her family. And she had an idea. The internet had taken off, and she saw a hole in the market for interactions with Santa.
+
+" I was just surprised that other people hadn't asked, 'Why is this not a personalized experience yet?'" Gaskell says. "He's supposed to be the all-knowing Santa. He sees you when you're sleeping. He knows when you're awake. He knows if you've been bad or good." Yet… a mall Santa typically knows next to nothing about the kids sitting on his lap.
+
+ 
+
+Even worse, Gaskell says, "when you go to these mall Santas, these children are terrified. They're screaming, sitting on Santa's lap. And I'm like, 'There's gotta be a better way we can do this.'"
+
+ 
+
+And so, in 2004, she launched her first business: Santa Speaking. Her seed capital? " I think they were called Visa and MasterCard," Gaskell says.
+
+ 
+
+Santa Speaking's business model is pretty simple: parents fill out a form on their website with personal details, like what kids are interested in, what they want for Christmas, and "are there little things that maybe Santa can mention to get them higher up on the nice list," Gaskell says. Parents schedule a date and time. Then, on the special day, a human playing Santa calls the family for a three-to-five-minute chat on the phone. Afterward, parents are given a recording of the call as a keepsake.
+
+ 
+
+Back in her company's early years, Gaskell relied on a call center in Omaha, Neb. Picture a bunch of Midwestern men in cubicles, all eating cookies and saying "ho, ho, ho" in their jolliest voices. Best. Call. Center. Ever.
+
+ 
+
+As phone technology advanced, though, Gaskell no longer needed a call center. Gaskell's Santas now call in from all over.
+
+ 
+
+"These are actors that truly sound like Santa Claus," she says. "I mean, we hire for jolly personalities, beautiful ho-ho-hos."
+
+ 
+
+Doing Santa by phone also gives Gaskell a much bigger pool of actors to hire from. You only need the voice. You don't need the beard or costume or a particular heavyset look. What Santa looks like is up to each kid's imagination and, unlike mall Santas, they know special details about the kids they speak to.
+
+In the mid-to-late 2000s, Gaskell's business became a media sensation. Then known as Santaspeaking.com, it was featured in outlets likeCNN, network morning shows,The Rachael Ray Show,The Associated PressandThe New York Times.
+
+ 
+
+A headlinefromThe Chicago Tribunein 2005 captured the essence of what was new and exciting about Gaskell's company: "Santa is open for business on the Internet." Finally, a website where it made sense to accept all cookies.
+
+ 
+
+Before AI Santa, there was "e-Santa." Gaskell was the disruptor when "e-commerce" was a buzzword. For a time, her business seemed like an unstoppable sleigh.
+
+ 
+
+But lately, e-Santa and his e-reindeer are nervously looking over their shoulders.
+
+ 
+
+### AI Santa is coming to town
+
+ 
+
+Gaskell says the first sign of trouble this Christmas season came when she checked where her business showed up in Google search results. A lot of parents find her company that way.
+
+ 
+
+"Our website is buried," Gaskell says. "Our search results are a lot further down than they were last year."
+
+ 
+
+Gaskell says that some of the results above hers are companies selling calls with AI Santa. And even more troubling for her business: they're charging much less.
+
+ 
+
+Like many other Christmas businesses, Santa Speaking has dynamic pricing, and it gets more expensive as Christmas approaches. Santa Speaking charges $44.95 for an "early bird" call from Nov. 27 to Dec. 7. That rises to $49.95 for calls from Dec. 8 to 20 and $64.95 for calls from Dec. 21 to 23. Want to get a call from Santa on Christmas Eve? That'll be $79.95.
+
+ 
+
+Compare that to AI Santa services.Santa Has a Message, for instance, offers a call with an "AI-powered Santa" for $14.95 if you book by Dec. 22. The price jumps to $24.95 if you book after that. Even at the higher price, a Christmas Eve call with AI Santa is more than $50 cheaper than a call with one of Elf Annie's human Santas.
+
+"I don't wanna say the sky is falling," Gaskell says. But she gets the appeal of a cheaper Santa. "Budgets are tight at Christmas."
+
+ 
+
+### What's a human Santa worth?
+
+ 
+
+It'd be one thing if Elf Annie sold visits with Santa in the flesh. Or even video calls, when a kid can see a real live person on a screen. But over the phone? Santa is a disembodied voice. So if AI can do a convincing ho-ho-ho or whatever, what's a parent getting for more than $50 extra on Christmas Eve?
+
+ 
+
+For one thing, Gaskell says, this is an absolutely special moment in your child's life. We're talking about core memories here. Do you really want to "outsource that to a computer"?
+
+ 
+
+And what if AI Santa glitches out or hallucinates? Imagine your kid screaming on Christmas Eve, "What's wrong with Santa?!"
+
+ 
+
+Then there's what happens when the onus is on Santa to keep the conversation going. Even kids who are talkers, Gaskell says, "clam up" when they interact with the legendary Santa Claus. "Our Santas know how to handle silent children," she says. They can carry on exciting conversations while "that quiet child's just sitting there enjoying the whole ride. I have no idea how AI Santa's gonna do that."
+
+ 
+
+When you go with Santa Speaking, you're getting a real live human being with emotions and social instincts and enough love for children and Christmas — or maybe enough bills to pay — that they're working around the holidays.
+
+ 
+
+"I think we are craving an authentic human experience," Gaskell says. "Part of my resistance to this is I know too much. I know how these phone calls go. I know the children and how nuanced they need to be."
+
+ 
+
+As I reportedearlier this year in thePlanet Moneynewsletter, Dana Suskind, author ofHuman Raised, worries that AI could crowd out the social interactions that kids need for their development. Sure, we're only talking about a few fun minutes on the phone or in front of a computer. However, if we're willing to outsource Santa to AI, what other conversations might we outsource?
+
+But maybe there's hope for human Santa.
+
+ 
+
+Alex Imas, an economist at the University of Chicago Booth School of Business who directs "AGI economics" at Google DeepMind, argues ina recent essaythat as AI proves capable of doing more and more work, a bigger share of human jobs could be in what he calls "the relational sector." In those jobs, the human connection is part of what people are paying for.
+
+ 
+
+Think like teachers, therapists, and, if Elf Annie is right, maybe Santas. It's easy to see the appeal of human Santa. Your kid can't sit on AI Santa's lap, at least not yet. But when it comes to phone calls, is a human ho-ho-ho really better at spreading Christmas cheer? Elf Annie is betting on it.
+
+ 
+
+Did you like this newsletter?You can subscribe here.
+
+NPR does not offer or accept money for coverage or interviews.Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.
+
+* Facebook
+* Flipboard
+* Email

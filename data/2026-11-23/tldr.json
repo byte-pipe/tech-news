@@ -1,0 +1,502 @@
+[
+  {
+    "title": "25 Ways to Make VLA Robots Faster",
+    "url": "https://www.turingpost.com/p/ways-to-make-vla-robots-faster",
+    "description": "25 Ways to Make VLA Robots Faster",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+    "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update",
+    "description": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI is building me a web browser",
+    "url": "https://blog.senko.net/ai-is-building-me-a-web-browser",
+    "description": "AI is building me a web browser",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI may have solved math’s greatest mystery. Can humans understand the answer?",
+    "url": "https://www.science.org/content/article/ai-may-have-solved-math-s-greatest-mystery-can-humans-understand-answer",
+    "description": "AI may have solved math’s greatest mystery. Can humans understand the answer?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AMD Has Its Own China Problem",
+    "url": "https://hntrbrk.com/investigations/amd-china",
+    "description": "AMD Has Its Own China Problem",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AURA: Audio-Driven Streaming Avatars in Real Time",
+    "url": "https://kyutai.org/blog/2026-11-20-aura",
+    "description": "AURA: Audio-Driven Streaming Avatars in Real Time",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Alessandro Masullo posts 940-page GRH proof draft",
+    "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh",
+    "description": "Alessandro Masullo posts 940-page GRH proof draft",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Anthropic Claude Opus 5.5 swarm scales better than GPT-6.2 Astra",
+    "url": "https://frontier.replit.com/throwing-headcount-at-the-problem",
+    "description": "Anthropic Claude Opus 5.5 swarm scales better than GPT-6.2 Astra",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
+    "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo",
+    "description": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Anthropic’s IPO Could Make More Than Half Its 5,300 Employees Millionaires, With ~600 Holding Stakes Worth Over $100 Million",
+    "url": "https://officechai.com/ai/anthropics-ipo-could-make-more-than-half-its-5300-employees-millionaires-with-600-holding-stakes-worth-over-100-million",
+    "description": "Anthropic’s IPO Could Make More Than Half Its 5,300 Employees Millionaires, With ~600 Holding Stakes Worth Over $100 Million",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Anthropic’s IPO could deliver $156 billion to charity",
+    "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity",
+    "description": "Anthropic’s IPO could deliver $156 billion to charity",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Bringing First-Class SGLang Serving to llm-d",
+    "url": "https://llm-d.ai/blog/serving-glm-5-2-sglang-tiered-kv-cache-on-llm-d",
+    "description": "Bringing First-Class SGLang Serving to llm-d",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Can a Model Be Differentially Private and Fair?",
+    "url": "https://pair.withgoogle.com/explorables/private-and-fair",
+    "description": "Can a Model Be Differentially Private and Fair?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Chairman Brian Mast Exercises Legislative Authority to Publicly Release AI Chip License Information for China | Republican Foreign Affairs Committee",
+    "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china",
+    "description": "Chairman Brian Mast Exercises Legislative Authority to Publicly Release AI Chip License Information for China | Republican Foreign Affairs Committee",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own | AWS Security Blog",
+    "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own",
+    "description": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own | AWS Security Blog",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Combatting adversarial distillation",
+    "url": "https://openai.com/index/combatting-adversarial-distillation",
+    "description": "Combatting adversarial distillation",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "DP, TP, PP and EP: How LLM Parallelism Actually Fits Together",
+    "url": "https://pub.towardsai.net/dp-tp-pp-and-ep-how-llm-parallelism-actually-fits-together-2cc4e611da72?source=rss----98111c9905da---4",
+    "description": "DP, TP, PP and EP: How LLM Parallelism Actually Fits Together",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Google Quantum AI shows contextuality up to 105 qubits",
+    "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer",
+    "description": "Google Quantum AI shows contextuality up to 105 qubits",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Google's latest search page redesign drops the search button, adds AI sidebar",
+    "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar",
+    "description": "Google's latest search page redesign drops the search button, adds AI sidebar",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+    "description": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How to Build Evals for an AI Agent, Starting From Its Traces",
+    "url": "https://hitl.systems/articles/how-to-build-evals-from-agent-traces",
+    "description": "How to Build Evals for an AI Agent, Starting From Its Traces",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "I Changed My Opinion On MCP",
+    "url": "https://frantic.im/mcp",
+    "description": "I Changed My Opinion On MCP",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "I am now a button pusher",
+    "url": "https://dev.profullstack.com/~anthony/blog/278-post.html",
+    "description": "I am now a button pusher",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Introducing Inkling 2 Mini - Thinking Machines Lab",
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini",
+    "description": "Introducing Inkling 2 Mini - Thinking Machines Lab",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Introducing RDMA over USB4® on Windows: run larger local AI models across PCs | Microsoft Community Hub",
+    "url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%c2%ae-on-windows-run-larger-local-ai-models-across-pcs/4574602",
+    "description": "Introducing RDMA over USB4® on Windows: run larger local AI models across PCs | Microsoft Community Hub",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Intuit to sell Mailchimp to Bending Spoons for $3.68 billion",
+    "url": "https://www.cnbc.com/2026/11/19/intuit-mailchimp-sale-bending-spoons.html",
+    "description": "Intuit to sell Mailchimp to Bending Spoons for $3.68 billion",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Let Gemini tackle repetitive chores on your Mac",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac",
+    "description": "Let Gemini tackle repetitive chores on your Mac",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
+    "url": "https://www.reuters.com/world/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-2026-11-22",
+    "description": "Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "LookAtMyQuant 2 compresses Gemma 4 E2B with 12× lower KL",
+    "url": "https://lookatmyquant.pages.dev",
+    "description": "LookAtMyQuant 2 compresses Gemma 4 E2B with 12× lower KL",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+    "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+    "description": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Multilingual Voice Agent QA: The Test Harness That Catches Accent Drift Before Customers Do",
+    "url": "https://pub.towardsai.net/multilingual-voice-agent-qa-the-test-harness-that-catches-accent-drift-before-customers-do-b5e776969e6a?source=rss----98111c9905da---4",
+    "description": "Multilingual Voice Agent QA: The Test Harness That Catches Accent Drift Before Customers Do",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Nscale slows hiring and curtails spending ahead of planned $35bn IPO",
+    "url": "https://www.ft.com/content/98f5aa90-5581-45ed-8e9b-d72217c56df8",
+    "description": "Nscale slows hiring and curtails spending ahead of planned $35bn IPO",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Nvidia gets subpoena from California AG in China chip probe",
+    "url": "https://www.cnbc.com/2026/11/19/nvidia-california-bonta-subpoena-china-chips.html",
+    "description": "Nvidia gets subpoena from California AG in China chip probe",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Practical cryptanalysis with MiniMax Cyber - MiniMax Research | MiniMax",
+    "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimax-cyber",
+    "description": "Practical cryptanalysis with MiniMax Cyber - MiniMax Research | MiniMax",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "RoCE and NVIDIA Quantum InfiniBand, and their quantified tradeoffs",
+    "url": "https://lambda.com/blog/roce-and-nvidia-quantum-infiniband-and-their-quantified-tradeoffs",
+    "description": "RoCE and NVIDIA Quantum InfiniBand, and their quantified tradeoffs",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Signal blocks Siri and Gemini screenshots on iOS 27 and Android",
+    "url": "https://signal.org/blog/protecting-your-privacy",
+    "description": "Signal blocks Siri and Gemini screenshots on iOS 27 and Android",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "SpaceX lenders don’t want Elon Musk launching their collateral into space",
+    "url": "https://arstechnica.com/space/2026/11/spacex-lenders-dont-want-elon-musk-launching-their-collateral-into-space",
+    "description": "SpaceX lenders don’t want Elon Musk launching their collateral into space",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Take-Two shatters sales record as 'GTA VI' launches to massive fanfare",
+    "url": "https://www.cnbc.com/2026/11/20/take-two-sales-as-gta-vi-launches-to-massive-fanfare.html",
+    "description": "Take-Two shatters sales record as 'GTA VI' launches to massive fanfare",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Tech suppliers hike AI server prices up to 45% months after deals are signed",
+    "url": "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f?syn-25a6b1a6=1",
+    "description": "Tech suppliers hike AI server prices up to 45% months after deals are signed",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
+    "url": "https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view",
+    "description": "Tesla launches FSD v15, targets its biggest weaknesses, from signs to potholes",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The AI infrastructure paradox: over-ordering and under-building",
+    "url": "https://www.techradar.com/pro/the-ai-infrastructure-paradox-over-ordering-and-under-building",
+    "description": "The AI infrastructure paradox: over-ordering and under-building",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The Attention Tax: What AI Agents Really Cost",
+    "url": "https://www.vccafe.com/approval-tax-ai-agent-costs",
+    "description": "The Attention Tax: What AI Agents Really Cost",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The Most Important Charts in AI are Wrong",
+    "url": "https://www.rameznaam.com/p/the-most-important-charts-in-ai-are",
+    "description": "The Most Important Charts in AI are Wrong",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The Tech Download: Anthropic charmed Wall Street. But one big uncertainty hangs over the business",
+    "url": "https://www.cnbc.com/2026/11/20/tech-download-anthropic-compute-access.html",
+    "description": "The Tech Download: Anthropic charmed Wall Street. But one big uncertainty hangs over the business",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Trump vows to stop U.S. companies from building data centers abroad",
+    "url": "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html",
+    "description": "Trump vows to stop U.S. companies from building data centers abroad",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Vibecoding an inference chip",
+    "url": "https://ankitg.me/blog/vibecoding-inference-chip",
+    "description": "Vibecoding an inference chip",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Why China Won AI Video",
+    "url": "https://manassaloi.com/2026/11/21/why-china-won-ai-video.html",
+    "description": "Why China Won AI Video",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Why models believe in skepticism",
+    "url": "https://www.lesswrong.com/posts/r2aAGgfFcFfRikEdb/why-models-believe-in-skepticism",
+    "description": "Why models believe in skepticism",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Zscaler stock jumps 18% on report that CrowdStrike in talks to buy security vendor",
+    "url": "https://www.cnbc.com/2026/11/20/zscaler-crowdstrike-deal.html",
+    "description": "Zscaler stock jumps 18% on report that CrowdStrike in talks to buy security vendor",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  },
+  {
+    "title": "tristanbuckmaster/navier-stokes: Lean 4 formalization for finite-time blow-up in Navier-Stokes",
+    "url": "https://github.com/tristanbuckmaster/navier-stokes",
+    "description": "tristanbuckmaster/navier-stokes: Lean 4 formalization for finite-time blow-up in Navier-Stokes",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-11-23",
+    "site_name": "tldr"
+  }
+]

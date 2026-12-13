@@ -1,0 +1,47 @@
+---
+title: BugMeNot has closed
+url: https://www.bugmenot.com/
+site_name: hackernews_api
+content_file: hackernews_api-bugmenot-has-closed
+fetched_at: '2026-11-18T06:00:23.114807'
+original_url: https://www.bugmenot.com/
+author: lode
+date: '2026-11-17'
+description: BugMeNot has closed
+tags:
+- hackernews
+- trending
+---
+
+# BugMeNot has closed.
+
+Thanks to everyone who envisioned a better internet.
+
+ 
+ 
+
+DXXR KAKD QMDZ QJPV UQSG
+DWRM HXCO TGVL TLWE RHIP
+NJPA ZKNZ SCVP RJWD XRFT
+YRMH YUJI PEBD YOOS YNVE
+SLGB OEJM HYIV AMMW TMWE
+CYFI DLGD JWBT DWCJ OAWA
+AUZO VKCK PZXN VNJA KXCH
+GCHT MEZS IERW LCMH LZQE
+ZSNJ MIKN XLEG QIEW UBES
+CWBQ XFAS KZWY CKKA RCNK
+RMPO JGBI JQZB OGFD EVDY
+UNID WMQB WNMS SAAQ JUGV
+AUIH WKRK LADI LCMH OCSF
+NGBW CYNM MATG SOKF RCPH
+PIDY DTYA NXWZ QBMW ZOUG
+YSSM TJTM PLXV MEDB QHPK
+IBWR NDHS SJIP PALV QFMQ
+QKKE ZSZA AWNK SLNS HZWV
+YRMJ ESQT BSSA WMRA QEGP
+VPUJ DPQU WLDH TJJN NYAC
+PJHS EWKL PJUA HNWW DLDG
+UNID WMQB OVTC VCKH PXMX
+WSSK RAEU IUGH RKLB MHJY
+VOJE JFUT RGDF ZHHX UPCS
+QMRD WOJM PYJB ZHHX MXIF
