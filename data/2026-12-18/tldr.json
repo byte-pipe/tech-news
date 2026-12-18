@@ -1,0 +1,502 @@
+[
+  {
+    "title": "1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s",
+    "description": "1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI 10X in 2027",
+    "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+    "description": "AI 10X in 2027",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI leaders' dire predictions may mask weak business models",
+    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "description": "AI leaders' dire predictions may mask weak business models",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AI-assisted coding will increase your incident rate",
+    "url": "https://www.sylvainkalache.com/blog/ai-assisted-coding-will-increase-your-incident-rate",
+    "description": "AI-assisted coding will increase your incident rate",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "AWS discloses role in OpenAI containment testing amid broader push to secure agents",
+    "url": "https://www.geekwire.com/2026/aws-discloses-role-in-openai-containment-testing-amid-broader-push-to-secure-agents",
+    "description": "AWS discloses role in OpenAI containment testing amid broader push to secure agents",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+    "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce",
+    "description": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Anthropic releases 270 Claude biology conjectures, offers $100M grants",
+    "url": "https://www.anthropic.com/conjectures",
+    "description": "Anthropic releases 270 Claude biology conjectures, offers $100M grants",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "BADFRIEND: A Look at Candiru's In-the-Wild Zero-Click Exploit Against Android WeChat Users",
+    "url": "https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users",
+    "description": "BADFRIEND: A Look at Candiru's In-the-Wild Zero-Click Exploit Against Android WeChat Users",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Block agrees to $964 million Cash App AML settlement",
+    "url": "https://block.xyz/inside/moving-forward-reaching-a-resolution-with-the-doj",
+    "description": "Block agrees to $964 million Cash App AML settlement",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Can Nvidia remain the central bank of AI?",
+    "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+    "description": "Can Nvidia remain the central bank of AI?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+    "url": "https://www.theinformation.com/articles/chinas-ai-giants-push-shrink-memory-chip-deals-samsung-sk-hynix",
+    "description": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+    "description": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Covert Caches: Prefetcher Edition",
+    "url": "https://parallelprogrammer.substack.com/p/covert-caches-prefetcher-edition",
+    "description": "Covert Caches: Prefetcher Edition",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+    "url": "https://venturebeat.com/security/crowdstrike-is-betting-43-9-billion-on-ai-agent-security-but-most-companies-rely-on-microsoft-openai-and-anthropic",
+    "description": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "EmbeddingGemma for Biomedicine",
+    "url": "https://huggingface.co/google/embeddinggemma-biomed",
+    "description": "EmbeddingGemma for Biomedicine",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+    "description": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Guide Coding: A Manifesto",
+    "url": "https://jasnell.me/posts/guide-coding",
+    "description": "Guide Coding: A Manifesto",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How Anthropic is Eating IT Services and Niche AI Apps",
+    "url": "https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps",
+    "description": "How Anthropic is Eating IT Services and Niche AI Apps",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+    "url": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+    "description": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "How to Audit Public AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/index.html",
+    "description": "How to Audit Public AI Benchmarks",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Inside a GGUF file: 24 bytes, 33 keys, 272 tensors",
+    "url": "https://ahmedmemon.io/posts/inside-a-gguf-file",
+    "description": "Inside a GGUF file: 24 bytes, 33 keys, 272 tensors",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Introducing Bound: An agentic formal verification system that turns software artifacts into checked formal models",
+    "url": "https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system",
+    "description": "Introducing Bound: An agentic formal verification system that turns software artifacts into checked formal models",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Introducing Inkling Interaction",
+    "url": "https://thinkingmachines.ai/news/inkling-interaction",
+    "description": "Introducing Inkling Interaction",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Introducing Muse Realtime Voice",
+    "url": "https://research.meta.ai/blog/muse-realtime-voice",
+    "description": "Introducing Muse Realtime Voice",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Introducing North Code",
+    "url": "https://cohere.com/blog/introducing-north-code",
+    "description": "Introducing North Code",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks",
+    "description": "Lies, Damned Lies, and AI Benchmarks",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Lossless model weight compression, identical outputs",
+    "url": "https://lambda.com/blog/lossless-model-weight-compression-ecf8",
+    "description": "Lossless model weight compression, identical outputs",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+    "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+    "description": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello",
+    "description": "Magnolia, a free post-quantum CA operated in Europe",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027",
+    "url": "https://www.theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
+    "description": "Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Micron to invest $25 billion in Marcy, New York",
+    "url": "https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory",
+    "description": "Micron to invest $25 billion in Marcy, New York",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply",
+    "url": "https://www.theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
+    "description": "Microsoft Withheld Copilot Figure After Seat Growth Slowed Sharply",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Mistral 5. Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5",
+    "description": "Mistral 5. Nano and Flash",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Neon vs Opus: we measured what benchmarks can’t tell you",
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "description": "Neon vs Opus: we measured what benchmarks can’t tell you",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+    "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+    "description": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "November 2026 Security Incident: Root Cause",
+    "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+    "description": "November 2026 Security Incident: Root Cause",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+    "url": "https://ca.finance.yahoo.com/news/nvidia-proposes-revenue-sharing-terms-184055921.html",
+    "description": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
+    "description": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "One world, two encoders, one rotation",
+    "url": "https://augmentedserendipity.com/posts/one-world-two-encoders-one-rotation-platonic-representation-jepa.html",
+    "description": "One world, two encoders, one rotation",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "OpenAI Public Benefit Impact Report 2026",
+    "url": "https://openai.com/index/pbc-impact-report-2026",
+    "description": "OpenAI Public Benefit Impact Report 2026",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index at 60, by pairing Gemini 4 Carbon with a Claude Opus 5.5 \"critic\"",
+    "url": "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index",
+    "description": "Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index at 60, by pairing Gemini 4 Carbon with a Claude Opus 5.5 \"critic\"",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+    "description": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Prompt injection as a distribution channel. Hidden agent prompts in GitHub bots, MCP servers and storefronts",
+    "url": "https://kosem.ai/blog/prompt-injection-as-a-distribution-channel",
+    "description": "Prompt injection as a distribution channel. Hidden agent prompts in GitHub bots, MCP servers and storefronts",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Reinforcing long-term AI R&D decision-making can make models covertly resist correction",
+    "url": "https://www.lesswrong.com/posts/HLavzhxX33bJ7rroD/reinforcing-long-term-ai-r-and-d-decision-making-can-make",
+    "description": "Reinforcing long-term AI R&D decision-making can make models covertly resist correction",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+    "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space",
+    "description": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Stripe & the APIs of the Future",
+    "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+    "description": "Stripe & the APIs of the Future",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "Talk instead of type with Claude in more apps and languages",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type",
+    "description": "Talk instead of type with Claude in more apps and languages",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+    "url": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models",
+    "description": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "The circular deals fueling the AI boom",
+    "url": "https://protos.com/circular-funding-in-the-ai-industry-1",
+    "description": "The circular deals fueling the AI boom",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  },
+  {
+    "title": "What happens after an agent pull request merges",
+    "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+    "description": "What happens after an agent pull request merges",
+    "tags": [
+      "tldr"
+    ],
+    "date": "2026-12-18",
+    "site_name": "tldr"
+  }
+]
